@@ -1,0 +1,43 @@
+{
+  "id": "alympiade",
+  "name": "Alympiade",
+  "official_url": "https://www.machtmathe.de/",
+  "category": "mathematik",
+  "category_changed": false,
+  "category_note": "",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "team",
+    "region": "international",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "Klasse 10–13",
+    "notes": "Teams von 3–4 Schüler:innen; 7-stündige Bearbeitungszeit; primär NRW und Niedersachsen"
+  },
+  "prize": {
+    "label": "Sachpreise (Buchpreise) beim Landesfinale; Internationale Finalteilnahme für die Besten",
+    "types": ["sachpreis", "reise"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Schulrunde", "prize": "Urkunden für alle teilnehmenden Teams"},
+      {"round": "Landesfinale Soest", "prize": "Buchpreise für die 8 besten Alympiade-Teams"},
+      {"round": "Internationales Finale (Niederlande)", "prize": "Reise zur internationalen Endrunde in den Niederlanden für die 2 besten Teams; Wettbewerb gegen Teams aus NL, DK, JP, HR"}
+    ]
+  },
+  "funnel": [
+    {"name": "Schulrunde", "count": null},
+    {"name": "Landesfinale", "count": null},
+    {"name": "Internationales Finale", "count": null}
+  ],
+  "deadline": {"date": "2026-11", "text": "Schulrunde findet im November 2026 statt (genaues Datum noch nicht bekannt)"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Die Alympiade ist ein jährlicher Mathematikwettbewerb für Teams aus 3–4 Schüler:innen der Jahrgangsstufen 10–13, bei dem modellierungsbasierte, anwendungsorientierte Aufgaben in 7 Stunden bearbeitet werden. Hauptsächlich in NRW und Niedersachsen; das Landesfinale findet in Soest statt. Die zwei besten Teams qualifizieren sich für das internationale Finale in den Niederlanden.",
+  "sources": [
+    "https://www.machtmathe.de/",
+    "https://www.machtmathe.de/faq.html",
+    "https://www.schulministerium.nrw/macht-mathe-internationale-mathematik-wettbewerbe-alympiade-und-b-tag"
+  ],
+  "corrections": ["keine wesentlichen Abweichungen vom Seed; Team-Modus ergänzt; internationale Dimension (Finale NL) präzisiert"],
+  "confidence": "medium"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "treffen-junger-autorinnen",
+  "name": "Treffen junger Autor*innen",
+  "official_url": "https://www.berlinerfestspiele.de/treffen-junge-szene/treffen-junger-autorinnen",
+  "category": "sprache",
+  "category_changed": false,
+  "category_note": "Literatur- und Schreibwettbewerb fuer junge Autor:innen.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "einzel",
+    "region": "de",
+    "effort": 2,
+    "audience": ["schueler", "studierende", "junge_erwachsene"],
+    "grade_label": "11-21 Jahre",
+    "notes": "Gedichte, Theaterstuecke, Kurzgeschichten, Slam Poetry, Spoken Word und experimentelle Sprache; Thema und Stil frei."
+  },
+  "prize": {
+    "label": "Einladung zum fuenftaegigen Festival in Berlin; Longlist-Feedback; 20 weitere Autor:innen erhalten Buchscheck und Literaturzeitschriften-Abo",
+    "types": ["reise", "sachpreis", "mentoring", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Bewerbung", "prize": "Texte bis 15. Juli 2026 einreichen"},
+      {"round": "Longlist", "prize": "Persoenliches Juryfeedback fuer Longlist-Autor:innen"},
+      {"round": "Preistraeger:innen", "prize": "Einladung zum fuenftaegigen Festival 26.-30. November 2026 in Berlin mit Lesung, Workshops und Austausch"},
+      {"round": "Weitere Auszeichnungen", "prize": "20 weitere Autor:innen erhalten Buchscheck und Jahresabo einer Literaturzeitschrift"}
+    ]
+  },
+  "funnel": [
+    {"name": "Bewerbung", "count": null},
+    {"name": "Longlist", "count": null},
+    {"name": "Festival-Preistraeger:innen", "count": null},
+    {"name": "Weitere Buchscheck/Abo-Preise", "count": 20}
+  ],
+  "deadline": {"date": "2026-07-15", "text": "Bewerbungsschluss 15. Juli 2026; Treffen 26.-30. November 2026 in Berlin"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Das Treffen junger Autor*innen ist der Bundeswettbewerb der Berliner Festspiele fuer junge Schreibende. Gesucht werden eigenstaendige Texte aller Formen; die Gewinner:innen reisen zum Festival nach Berlin und lesen vor Publikum.",
+  "age_min": 11,
+  "age_max": 21,
+  "team_size": {"min": 1, "max": 1},
+  "fit_suppress": ["startup", "business_model", "entrepreneurship", "pitch", "hardware", "sensor", "engineering"],
+  "facets": {
+    "themen": ["sprache", "literatur", "schreiben", "theater"],
+    "formate": ["projekt", "kreativ", "praesentation"],
+    "reifegrad": ["idee", "konzept", "prototyp"],
+    "kosten": "kostenlos",
+    "praesenz": ["praesenz"]
+  },
+  "sources": [
+    "https://www.berlinerfestspiele.de/treffen-junge-szene/treffen-junger-autorinnen",
+    "https://www.berlinerfestspiele.de/treffen-junge-szene/treffen-junger-autorinnen/das-treffen/bewerbung",
+    "https://www.schulministerium.nrw/treffen-junger-autorinnen",
+    "https://www.literaturbuero-rlp.de/2026/treffen-junger-autorinnen-2026/"
+  ],
+  "corrections": [
+    "Bewerbungsschluss 15. Juli 2026, Festivaldaten und Alter 11-21 ergaenzt",
+    "Longlist-Feedback, Buchscheck und Literaturzeitschriften-Abo ergaenzt",
+    "Aufwand von hoch auf mittel gesetzt, weil einzelne Textarbeit statt mehrmonatiger Projektpflicht"
+  ],
+  "confidence": "high"
+}

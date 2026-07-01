@@ -1,0 +1,38 @@
+{
+  "id": "dr-hans-riegel-fachpreise",
+  "name": "Dr. Hans Riegel-Fachpreise",
+  "official_url": "https://www.hans-riegel-fachpreise.com/",
+  "category": "forschung",
+  "category_changed": false,
+  "category_note": "MINT-Facharbeiten und Seminararbeiten; Forschung ist die beste Hauptkategorie.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "einzel",
+    "region": "de",
+    "effort": 3,
+    "audience": ["schueler"],
+    "grade_label": "Sekundarstufe II",
+    "notes": "Prämiert werden wissenschaftliche MINT-Facharbeiten an Partneruniversitäten."
+  },
+  "prize": {
+    "label": "Geldpreise und Kontakt zu Universitäten für ausgezeichnete MINT-Arbeiten",
+    "types": ["geld", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Einreichung", "prize": "MINT-Facharbeit oder Seminararbeit an der zuständigen Partneruniversität einreichen"},
+      {"round": "Preisverleihung", "prize": "Geldpreise für die besten Arbeiten je Fach und Standort"}
+    ]
+  },
+  "funnel": [
+    {"name": "Facharbeit", "count": null},
+    {"name": "Einreichung an Partneruni", "count": null},
+    {"name": "Preisverleihung", "count": null}
+  ],
+  "deadline": {"date": null, "text": "Einreichungsfristen je Partneruniversität"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Die Dr. Hans Riegel-Fachpreise zeichnen sehr gute wissenschaftliche MINT-Arbeiten von Schüler:innen aus. Sie passen zu bereits ausgearbeiteten Forschungs-, Daten-, Experimental- oder Technikprojekten mit schriftlicher Tiefe.",
+  "sources": ["https://www.hans-riegel-fachpreise.com/"],
+  "corrections": ["neu ergänzt", "als MINT-Forschungsprojekt mit Uni-Netzwerk eingeordnet"],
+  "confidence": "medium"
+}

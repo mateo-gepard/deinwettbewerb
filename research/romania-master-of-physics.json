@@ -1,0 +1,101 @@
+{
+  "id": "romania-master-of-physics",
+  "name": "Romanian Master of Physics",
+  "official_url": "https://rmph.lbi.ro/",
+  "category": "forschung",
+  "category_changed": false,
+  "category_note": "Europaweite/internationale Erweiterung fuer den 300er-Ausbau.",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "einzel",
+    "region": "international",
+    "effort": 3,
+    "audience": [
+      "schueler"
+    ],
+    "grade_label": "Oberstufen-Schueler:innen in leistungsstarken Physikteams",
+    "notes": "Batch-1-Erweiterung; aktuelle Ausschreibungsdetails immer auf offizieller Seite pruefen."
+  },
+  "prize": {
+    "label": "Medaillen, internationale Physik-Erfahrung und Team-Netzwerk",
+    "types": [
+      "sachpreis",
+      "netzwerk",
+      "reise"
+    ],
+    "total_value_eur": null,
+    "per_round": [
+      {
+        "round": "Jury scoring",
+        "prize": "Medaillen, internationale Physik-Erfahrung und Team-Netzwerk"
+      },
+      {
+        "round": "Medals",
+        "prize": "Medaillen, internationale Physik-Erfahrung und Team-Netzwerk"
+      }
+    ]
+  },
+  "funnel": [
+    {
+      "name": "Team invitation/selection",
+      "count": null
+    },
+    {
+      "name": "Theory/practical contest",
+      "count": null
+    },
+    {
+      "name": "Jury scoring",
+      "count": null
+    },
+    {
+      "name": "Medals",
+      "count": null
+    }
+  ],
+  "deadline": {
+    "date": null,
+    "text": "Teilnahme ueber eingeladene/laenderbasierte Teams; aktuelle Ausgabe pruefen"
+  },
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Romanian Master of Physics ist ein internationaler Physikwettbewerb fuer leistungsstarke Schueler:innen. Er ist besonders relevant fuer Olympiade- und Nationalteam-Profile.",
+  "team_size": {
+    "min": 1,
+    "max": 1
+  },
+  "facets": {
+    "themen": [
+      "physik",
+      "naturwissenschaft",
+      "experiment"
+    ],
+    "formate": [
+      "aufgaben",
+      "olympiade",
+      "experiment"
+    ],
+    "reifegrad": [
+      "keine_idee",
+      "idee"
+    ],
+    "kosten": "gering",
+    "praesenz": [
+      "praesenz"
+    ],
+    "regionScope": "international",
+    "teamGroesse": {
+      "min": 1,
+      "max": 1
+    }
+  },
+  "fit_suppress": [],
+  "sources": [
+    "https://rmph.lbi.ro/"
+  ],
+  "corrections": [
+    "Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe",
+    "Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+  ],
+  "confidence": "medium"
+}

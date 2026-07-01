@@ -1,0 +1,42 @@
+{
+  "id": "math-plus-adventskalender",
+  "name": "MATH+ Adventskalender",
+  "official_url": "https://www.mathekalender.de/wp/de/home-page-deutsch/",
+  "category": "mathematik",
+  "category_changed": false,
+  "category_note": "",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "beides",
+    "region": "international",
+    "effort": 1,
+    "audience": ["schueler", "studierende"],
+    "grade_label": "ab Klasse 10",
+    "notes": "Auch für Studierende, Lehrkräfte und alle Interessierten offen; Einzel- und Klassenspiel möglich"
+  },
+  "prize": {
+    "label": "Feierliche Auszeichnung bei Preisverleihung an der FU Berlin; keine Geldpreise bekannt",
+    "types": ["sachpreis"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Advent-Aufgaben (24 Türchen)", "prize": "Ranglistenplatz; Top-Teilnehmende erhalten Auszeichnungen"},
+      {"round": "Preisfeier FU Berlin", "prize": "Feierliche Auszeichnung im Audimax der FU Berlin (2026: 23. Januar 2026, ca. 650 Gewinner*innen)"}
+    ]
+  },
+  "funnel": [
+    {"name": "Gesamt-Teilnahme", "count": 5862}
+  ],
+  "deadline": {"date": "2026-12-24", "text": "Adventskalender läuft 1.–24. Dezember; Registrierung ab 1. November"},
+  "participants_total": 5862,
+  "participants_final": 650,
+  "blurb": "Der MATH+ Adventskalender ist ein digitaler Wettbewerb des Berliner Exzellenzclusters MATH+, bei dem vom 1. bis 24. Dezember täglich eine neue Mathematikaufgabe aus der aktuellen Forschung erscheint. Teilnehmende aus über 50 Ländern können im Einzel- oder Klassenspiel antreten. Die besten Lösenden werden im Januar zur Preisverleihung an der FU Berlin eingeladen.",
+  "sources": [
+    "https://www.mathekalender.de/wp/de/home-page-deutsch/"
+  ],
+  "corrections": [
+    "Name präzisiert: 'MATH+ Adventskalender' (statt 'MATH+ Advent Calendar')",
+    "Teilnehmerzahl ergänzt: ca. 5.862 (aus 54 Ländern, Stand 2022)",
+    "Preisverleihung 2026: 23. Januar 2026, Audimax FU Berlin, ca. 650 Gewinner"
+  ],
+  "confidence": "high"
+}

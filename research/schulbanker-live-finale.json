@@ -1,0 +1,41 @@
+{
+  "id": "schulbanker-live-finale",
+  "name": "SCHULBANKER Live-Finale",
+  "official_url": "https://schulbanker.de/",
+  "category": "wirtschaft",
+  "category_changed": false,
+  "category_note": "",
+  "labels": {
+    "kind": "business",
+    "modus": "team",
+    "region": "de",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "Klasse 9–13 (14–21 Jahre)",
+    "notes": "Variante von schulbanker; Teams 3–6 Personen; auch Österreich, Schweiz, EU zugelassen; 28. Runde 2025/26"
+  },
+  "prize": {
+    "label": "Geldpreise für Schule (4.000/3.000/2.000 €) + Teamprämien (500/400/300 €)",
+    "types": ["geld"],
+    "total_value_eur": 4000,
+    "per_round": [
+      {"round": "Planspielphase (10. Nov. 2025 – 16. Feb. 2026)", "prize": "Kein Geldpreis; virtuelle Banksteuerung; Qualifikation fürs Live-Finale via Ranking"},
+      {"round": "Live-Finale Berlin (25.–26. April 2026) + Preisverleihung 27. April", "prize": "1. Platz: 4.000 € (Schule) + 500 € (Team); 2. Platz: 3.000 € + 400 €; 3. Platz: 2.000 € + 300 €"}
+    ]
+  },
+  "funnel": [
+    {"name": "Planspielphase (769 Teams)", "count": 3189},
+    {"name": "Live-Finale Berlin (Top-Teams)", "count": null}
+  ],
+  "deadline": {"date": "2026-02-16", "text": "Planspielphase endet 16. Feb. 2026; Live-Finale 25.–27. April 2026 in Berlin"},
+  "participants_total": 3189,
+  "participants_final": null,
+  "blurb": "Beim SCHULBANKER-Planspiel übernehmen Teams von 3–6 Schülerinnen und Schülern über vier Monate die Leitung einer virtuellen Bank. Die besten Teams der Planspielphase qualifizieren sich für das Live-Finale in Berlin, bei dem Geldpreise bis zu 4.000 € für die Schule vergeben werden.",
+  "sources": [
+    "https://schulbanker.de/",
+    "https://bankenverband.de/finanzbildung/finale-des-bankenplanspiels-schulbanker-team-nexus-connect-sichert-sich-platz-1",
+    "https://www.bildung-mv.de/aktuelles/schulbanker-2025-2026/"
+  ],
+  "corrections": ["Geldpreise konkretisiert: Schule 4.000/3.000/2.000 €; Team 500/400/300 €; Planspielphase-Zeitraum ergänzt (Nov. 2025–Feb. 2026); Live-Finale-Datum 25.–27. April 2026 Berlin ergänzt; Teilnehmerzahl 3.189/769 Teams ergänzt"],
+  "confidence": "high"
+}

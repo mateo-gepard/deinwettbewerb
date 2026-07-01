@@ -1,0 +1,102 @@
+{
+  "id": "lions-international-peace-poster-contest",
+  "name": "Lions International Peace Poster Contest",
+  "official_url": "https://www.lionsclubs.org/en/start-our-approach/youth/peace-poster",
+  "category": "kunst",
+  "category_changed": false,
+  "category_note": "Europaweite/internationale Erweiterung fuer den 300er-Ausbau.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "einzel",
+    "region": "international",
+    "effort": 1,
+    "audience": [
+      "schueler"
+    ],
+    "grade_label": "Kinder/Jugendliche im Altersfenster der Lions-Regeln",
+    "notes": "Aktuelle Teilnahmebedingungen und Fristen immer auf der offiziellen Seite pruefen."
+  },
+  "prize": {
+    "label": "Awards, Anerkennung und Netzwerk je Ausgabe",
+    "types": [
+      "sachpreis",
+      "netzwerk"
+    ],
+    "total_value_eur": null,
+    "per_round": [
+      {
+        "round": "Registrierung",
+        "prize": "Awards, Anerkennung und Netzwerk je Ausgabe"
+      },
+      {
+        "round": "Projektarbeit/Einreichung",
+        "prize": "Awards, Anerkennung und Netzwerk je Ausgabe"
+      },
+      {
+        "round": "Jury/Awards",
+        "prize": "Awards, Anerkennung und Netzwerk je Ausgabe"
+      }
+    ]
+  },
+  "funnel": [
+    {
+      "name": "Registrierung",
+      "count": null
+    },
+    {
+      "name": "Projektarbeit/Einreichung",
+      "count": null
+    },
+    {
+      "name": "Jury/Awards",
+      "count": null
+    }
+  ],
+  "deadline": {
+    "date": null,
+    "text": "Ausschreibung/Frist je Ausgabe; aktuelle offizielle Seite pruefen"
+  },
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Internationaler Posterwettbewerb zum Thema Frieden.",
+  "team_size": {
+    "min": 1,
+    "max": 1
+  },
+  "facets": {
+    "themen": [
+      "kunst",
+      "frieden",
+      "poster",
+      "gesellschaft"
+    ],
+    "formate": [
+      "kunstwerk",
+      "einreichung"
+    ],
+    "reifegrad": [
+      "idee",
+      "konzept",
+      "prototyp"
+    ],
+    "kosten": "unbekannt",
+    "praesenz": [
+      "online",
+      "hybrid"
+    ],
+    "regionScope": "international",
+    "teamGroesse": {
+      "min": 1,
+      "max": 1
+    }
+  },
+  "fit_suppress": [],
+  "sources": [
+    "https://www.lionsclubs.org/en/start-our-approach/youth/peace-poster"
+  ],
+  "corrections": [
+    "Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe",
+    "Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+  ],
+  "confidence": "medium"
+}

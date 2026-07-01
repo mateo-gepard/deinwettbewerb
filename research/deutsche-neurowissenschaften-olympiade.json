@@ -1,0 +1,46 @@
+{
+  "id": "deutsche-neurowissenschaften-olympiade",
+  "name": "Deutsche Neurowissenschaften-Olympiade",
+  "official_url": "https://neurowissenschaften-olympiade.de/",
+  "category": "forschung",
+  "category_changed": false,
+  "category_note": "Biologie/Medizin mit klarem Forschungsbezug.",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "einzel",
+    "region": "international",
+    "effort": 3,
+    "audience": ["schueler"],
+    "grade_label": "Klassen 8–13",
+    "notes": "Regionalwettbewerbe, nationales Finale und Qualifikation zur International Brain Bee."
+  },
+  "prize": {
+    "label": "DNO-Sieger: Qualifikation zur International Brain Bee; Reise/Unterkunft für internationale Teilnahme, kleinere Preise für Platz 2 und 3",
+    "types": ["reise", "sachpreis", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Regionalwettbewerb", "prize": "Top-Platzierte qualifizieren sich für das nationale Finale"},
+      {"round": "Nationales Finale", "prize": "1. Platz qualifiziert sich für die International Brain Bee; kleinere Preise für weitere Platzierte"},
+      {"round": "International Brain Bee", "prize": "Internationale Teilnahme; Reisekosten/Unterkunft für Gewinner:in und Begleitung laut Wettbewerbsbeschreibung"}
+    ]
+  },
+  "funnel": [
+    {"name": "Regionalwettbewerb", "count": null},
+    {"name": "Nationales Finale", "count": null},
+    {"name": "International Brain Bee", "count": 1}
+  ],
+  "deadline": {
+    "date": "2027-03-14",
+    "text": "Regionalwettbewerbe typischerweise im März; Registrierung über die jeweilige Region"
+  },
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Die Deutsche Neurowissenschaften-Olympiade ist ein englischsprachiger Wettbewerb für Schüler:innen mit Interesse am Gehirn und an Neurowissenschaften. Teilnehmende treten regional an, die Besten erreichen das nationale Finale und können Deutschland bei der International Brain Bee vertreten.",
+  "sources": [
+    "https://neurowissenschaften-olympiade.de/",
+    "https://www.bildungsserver.de/wettbewerb.html?wettbewerbe_id=3463",
+    "https://en.wikipedia.org/wiki/Deutsche_Neurowissenschaften-Olympiade"
+  ],
+  "corrections": ["neu in lokalen Zusatzdatensatz aufgenommen"],
+  "confidence": "medium"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "first-lego-league-explore",
+  "name": "FIRST LEGO League Explore",
+  "official_url": "https://www.first-lego-league.org/de/angebote/explore",
+  "category": "technik",
+  "category_changed": false,
+  "category_note": "",
+  "labels": {
+    "kind": "projekt",
+    "modus": "team",
+    "region": "international",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "6–10 Jahre (Grundschule)",
+    "notes": "Teams von 2–6 Kindern; auch Klassenformat (bis 24 SuS) möglich; mind. 12-wöchiger Programmdurchlauf; Teilnahmegebühr fällt an (199 € Team / 635 € Klasse)"
+  },
+  "prize": {
+    "label": "Medaillen und Urkunden für alle Ausstellungs-Teilnehmenden; 9 Kategorienpreise; keine Geldpreise",
+    "types": ["sachpreis"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Forschungsprojekt (mind. 12 Wochen)", "prize": "Eigenes LEGO-Modell, Forschungsposter und Teamarbeit werden entwickelt"},
+      {"round": "Regionale Ausstellung", "prize": "Medaillen für alle Teilnehmenden; Urkunden; Bewertung in 9 Anerkennungskategorien (z. B. 'Fleißiges Lernen', 'Einzigartiger Teamgeist'); kein Ranking/Ranglistenpreis"}
+    ]
+  },
+  "funnel": null,
+  "deadline": {"date": null, "text": "Anmeldung ab Ende April/Anfang Mai; spätestens 4 Wochen vor der regionalen Ausstellung"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "FIRST LEGO League Explore richtet sich an Kinder im Alter von 6–10 Jahren, die in Teams von 2–6 Personen ein LEGO-Modell bauen und ein Forschungsposter zu einem Jahresthema erarbeiten. Das Programm läuft mindestens 12 Wochen und endet mit einer regionalen Ausstellung, bei der alle teilnehmenden Teams Medaillen und Urkunden erhalten. Im Gegensatz zur FLL Challenge gibt es kein direktes Weiterkommen in übergeordnete Runden.",
+  "sources": [
+    "https://www.first-lego-league.org/de/angebote/explore"
+  ],
+  "corrections": [
+    "Teilnahmealter präzisiert: 6–10 Jahre (Grundschulkinder), kein Klassenstufenformat",
+    "Kosten ergänzt: 199 € (Team) bzw. 635 € (Klassenformat) zzgl. Versand",
+    "Keine nationalen Teilnehmerzahlen öffentlich verfügbar",
+    "Kein Geldpreis; Preisformat ist Medaillen + Urkunden + 9 Anerkennungskategorien"
+  ],
+  "confidence": "high"
+}

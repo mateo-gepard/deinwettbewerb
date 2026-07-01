@@ -1,0 +1,56 @@
+{
+  "id": "manga-wettbewerb-der-djg-berlin",
+  "name": "Manga-Wettbewerb der Deutsch-Japanischen Gesellschaft Berlin",
+  "official_url": "https://www.djg-berlin.de/wettbewerb/",
+  "category": "kunst",
+  "category_changed": false,
+  "category_note": "Manga-/Zeichenwettbewerb mit Japanbezug.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "beides",
+    "region": "de",
+    "effort": 2,
+    "audience": ["schueler", "studierende", "junge_erwachsene"],
+    "grade_label": "Drei Alterskategorien: unter 13, 13-17, ab 18 Jahre",
+    "notes": "Einzel- oder Gruppenbeitraege; 11. Wettbewerb 2026 zum Thema Wer ist da? - Die fantastische Welt der Yokai."
+  },
+  "prize": {
+    "label": "Mehrere Preise in drei Alterskategorien, Sonderpreise und Ausstellung; Hauptpreis/Sonderpreise je Unterstuetzer",
+    "types": ["sachpreis", "reise", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Einreichung", "prize": "Manga-Beitrag als Kopie oder digital gemaess Teilnahmebedingungen"},
+      {"round": "Jury", "prize": "Bewertung in drei Alterskategorien"},
+      {"round": "Preisverleihung / Ausstellung", "prize": "Mehrere prämierte Plaetze je Kategorie, Sonderpreise von Unterstuetzern und Nutzung praemierter Kopien fuer Ausstellungen"}
+    ]
+  },
+  "funnel": [
+    {"name": "Einreichung", "count": null},
+    {"name": "Jury", "count": null},
+    {"name": "Preistraeger:innen", "count": null}
+  ],
+  "deadline": {"date": "2026-08-31", "text": "11. Manga-Wettbewerb 2026: Einsendeschluss 31. August 2026"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Der Manga-Wettbewerb der Deutsch-Japanischen Gesellschaft Berlin foerdert Manga als Kunstform und laedt Zeichner:innen verschiedener Altersgruppen ein. 2026 lautet das Thema Wer ist da? - Die fantastische Welt der Yokai.",
+  "team_size": {"min": 1, "max": null},
+  "fit_suppress": ["startup", "business_model", "entrepreneurship", "pitch", "hardware", "sensor", "engineering"],
+  "facets": {
+    "themen": ["kunst", "manga", "comic", "japan"],
+    "formate": ["projekt", "kreativ"],
+    "reifegrad": ["idee", "konzept", "prototyp"],
+    "kosten": "kostenlos",
+    "praesenz": ["hybrid"]
+  },
+  "sources": [
+    "https://www.djg-berlin.de/wettbewerb/",
+    "https://www.djg-berlin.de/wp-content/uploads/2026/04/11.Manga-Wettbewerb_DJG-Berlin_2026_Ausschreibungstext.pdf",
+    "https://schulportal.brandenburg.de/angebote/schuelerwettbewerbe/manga-wettbewerb"
+  ],
+  "corrections": [
+    "Einsendeschluss 31. August 2026 ergaenzt",
+    "Drei Alterskategorien und Gruppenmoeglichkeit ergaenzt",
+    "Preisarten auf Sach-/Sonderpreise und Ausstellung konkretisiert"
+  ],
+  "confidence": "high"
+}

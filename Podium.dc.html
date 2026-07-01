@@ -1,0 +1,1638 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    *{ box-sizing:border-box; }
+    html{ scroll-behavior:smooth; }
+    body{ margin:0; background:#F2EEE4; -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility; }
+    ::selection{ background:#2438D6; color:#fff; }
+    @keyframes pdmMarquee { from{ transform:translateX(0);} to{ transform:translateX(-50%);} }
+    @keyframes pdmRise { from{ transform:translateY(24px);} to{ transform:translateY(0);} }
+    @keyframes pdmFade { from{ opacity:0; transform:translateY(14px);} to{ opacity:1; transform:translateY(0);} }
+    @keyframes pdmPop { 0%{ transform:scale(.6); opacity:0;} 60%{ transform:scale(1.08);} 100%{ transform:scale(1); opacity:1;} }
+    @keyframes pdmSpin { to{ transform:rotate(360deg);} }
+    @keyframes pdmFunnel { from{ transform:scaleX(.2); opacity:0;} to{ transform:scaleX(1); opacity:1;} }
+    @keyframes pdmBlink { 0%,100%{ opacity:1;} 50%{ opacity:.25;} }
+    @keyframes pdmFloat { 0%,100%{ transform:translateY(0) rotate(-3deg);} 50%{ transform:translateY(-10px) rotate(-3deg);} }
+    @keyframes pdmDraw { from{ stroke-dashoffset:150.8;} }
+    @keyframes softEnter { from{ opacity:0; transform:translateY(18px) scale(.985);} to{ opacity:1; transform:translateY(0) scale(1);} }
+    @keyframes softGlow { 0%,100%{ box-shadow:0 18px 46px rgba(36,56,214,.18);} 50%{ box-shadow:0 22px 58px rgba(224,165,44,.20);} }
+    @keyframes choicePop { 0%{ transform:scale(.96);} 60%{ transform:scale(1.025);} 100%{ transform:scale(1);} }
+    .pdmSoftBg{ background:radial-gradient(circle at 12% 8%, rgba(255,214,111,.38), transparent 26%), radial-gradient(circle at 88% 16%, rgba(170,197,255,.42), transparent 25%), linear-gradient(180deg,#F8F3EA 0%,#F2EEE4 100%); }
+    .pdmGlass{ background:rgba(251,249,242,.72); backdrop-filter:blur(18px); -webkit-backdrop-filter:blur(18px); border:1px solid rgba(24,22,18,.13); box-shadow:0 20px 55px rgba(24,22,18,.10); }
+    .pdmQuestionCard{ animation:softEnter .34s ease both; }
+    .pdmQuestionHero{ background:linear-gradient(135deg,#181612 0%,#25221C 55%,#2438D6 145%); box-shadow:0 24px 70px rgba(24,22,18,.24); }
+    .pdmChoiceCard{ transition:transform .16s ease, box-shadow .16s ease, border-color .16s ease, background .16s ease; }
+    .pdmChoiceCard:hover{ transform:translateY(-4px); box-shadow:0 16px 34px rgba(24,22,18,.12); }
+    .pdmChoiceCard:active{ animation:choicePop .22s ease; }
+    .pdmPrimaryGlow{ background:linear-gradient(135deg,#2438D6 0%,#6E7BFF 52%,#E0A52C 135%) !important; border:0 !important; box-shadow:0 12px 32px rgba(36,56,214,.30), 0 0 0 1.5px #181612 inset !important; animation:softGlow 3.8s ease-in-out infinite; }
+    .pdmBentoGrid{ display:grid; grid-template-columns:1.15fr .85fr; gap:10px; }
+    .pdmBentoTile{ border:1px solid rgba(24,22,18,.14); border-radius:14px; background:rgba(255,255,255,.46); padding:12px; }
+    .pdmBentoWide{ grid-column:1/-1; }
+    .pdmQuizShell{ display:grid; grid-template-columns:minmax(0,1fr) 304px; gap:28px; align-items:start; }
+    .pdmQuizSide{ position:sticky; top:92px; }
+    .pdmHeaderInner{ max-width:1200px; margin:0 auto; padding:13px 26px; display:flex; align-items:center; gap:20px; }
+    .pdmHero{
+      position:relative; max-width:1200px; margin:0 auto; padding:64px 26px 30px;
+      display:grid; grid-template-columns:1.15fr 0.85fr; gap:48px; align-items:center;
+    }
+    .pdmResultFilterBar{ top:88px !important; }
+    @media (max-width: 920px){
+      .pdmQuizShell{ grid-template-columns:1fr; }
+      .pdmQuizSide{ position:static; order:-1; }
+      .pdmStepText{ display:none; }
+      .pdmQuizNav{ position:sticky; bottom:0; margin-left:-18px; margin-right:-18px; padding:14px 18px !important; background:rgba(242,238,228,0.94); backdrop-filter:blur(10px); }
+    }
+    @media (max-width: 760px){
+      .pdmHeaderInner{ padding:10px 14px !important; gap:8px !important; flex-wrap:wrap; }
+      .pdmBrand{ flex:1 1 100%; margin-right:0 !important; }
+      .pdmBrand span{ font-size:20px !important; }
+      .pdmTopNav{ order:2; flex:1 1 auto; min-width:0; max-width:calc(100vw - 122px); overflow-x:auto; gap:2px !important; padding-bottom:2px; scrollbar-width:none; }
+      .pdmTopNav::-webkit-scrollbar{ display:none; }
+      .pdmTopNav > span{ padding:7px 8px !important; font-size:13px !important; white-space:nowrap; }
+      .pdmHeaderCta{ order:3; flex:none; margin-left:auto; padding:8px 12px !important; font-size:13px !important; box-shadow:none !important; }
+      .pdmHero{ grid-template-columns:1fr !important; padding:34px 16px 22px !important; gap:28px !important; }
+      .pdmHeroVisual{ min-height:0 !important; width:100%; max-width:360px; margin:0 auto; padding:26px 12px 48px; }
+      .pdmHeroFloat{ top:0 !important; right:4px !important; animation:none !important; transform:scale(.84) rotate(-3deg) !important; transform-origin:top right; }
+      .pdmHeroPhase{ left:2px !important; bottom:0 !important; max-width:185px !important; transform:rotate(-3deg) !important; }
+      .pdmDetailGrid{ grid-template-columns:1fr !important; gap:18px !important; }
+      .pdmDashStats{ flex-wrap:wrap; width:100%; }
+      .pdmDashStats > div{ flex:1 1 96px; min-width:96px; padding:11px 12px !important; }
+      .pdmTimelineTrack{ height:auto !important; margin-top:14px !important; padding-top:4px; }
+      .pdmTimelineLine, .pdmTimelineDot, .pdmTimelineLabel{ display:none !important; }
+      .pdmTimelinePin{ position:relative !important; left:auto !important; bottom:auto !important; transform:none !important; width:100% !important; margin-top:10px; align-items:stretch !important; }
+      .pdmTimelinePin > div:first-child{ width:100%; }
+      .pdmTrackerHead{ flex-wrap:wrap; }
+      .pdmTrackerMeta{ width:100%; justify-content:space-between; }
+      .pdmResultFilterBar{ position:static !important; }
+      .pdmBentoGrid{ grid-template-columns:1fr; }
+    }
+    @media (max-width: 420px){
+      .pdmTopNav{ max-width:calc(100vw - 112px); }
+      .pdmHeroVisual{ max-width:330px; padding-left:6px; padding-right:6px; }
+      .pdmHeroPhase{ max-width:170px !important; }
+    }
+  </style>
+</helmet>
+
+<div style="position:relative; min-height:100vh; background:#F2EEE4; font-family:'Hanken Grotesk',sans-serif; color:#181612; overflow-x:hidden;">
+
+  <header style="position:sticky; top:0; z-index:40; backdrop-filter:blur(12px); background:rgba(242,238,228,0.96); border-bottom:1.5px solid #181612;">
+    <div class="pdmHeaderInner">
+      <div class="pdmBrand" onClick="{{ goLanding }}" style="display:flex; align-items:center; gap:11px; cursor:pointer; margin-right:auto;">
+        <svg width="30" height="28" viewBox="0 0 30 28" style="display:block;">
+          <rect x="1" y="15" width="8.5" height="12" rx="1.5" fill="#181612"></rect>
+          <rect x="10.75" y="7" width="8.5" height="20" rx="1.5" fill="#181612"></rect>
+          <rect x="6" y="2.5" width="8.5" height="3.4" rx="1.7" fill="#E0A52C"></rect>
+          <rect x="20.5" y="11" width="8.5" height="16" rx="1.5" fill="#2438D6"></rect>
+        </svg>
+        <span style="font-family:'Bricolage Grotesque',sans-serif; font-weight:800; font-size:22px; letter-spacing:-0.02em;">DeinWettbewerb</span>
+      </div>
+      <nav class="pdmTopNav" style="display:flex; align-items:center; gap:4px;">
+        <span onClick="{{ goLanding }}" style="font-family:'Hanken Grotesk'; font-weight:600; font-size:14px; padding:8px 13px; border-radius:9px; cursor:pointer; color:{{ navHome }};">Start</span>
+        <span onClick="{{ goBrowse }}" style="font-family:'Hanken Grotesk'; font-weight:600; font-size:14px; padding:8px 13px; border-radius:9px; cursor:pointer; color:{{ navBrowse }};">Stöbern</span>
+        <span onClick="{{ goDashboard }}" style="display:inline-flex; align-items:center; gap:7px; font-family:'Hanken Grotesk'; font-weight:600; font-size:14px; padding:8px 13px; border-radius:9px; cursor:pointer; color:{{ navDash }};">Mein Plan<span style="font-family:'Space Mono'; font-size:11px; font-weight:700; background:#181612; color:#F2EEE4; border-radius:20px; padding:1px 7px;">{{ savedCount }}</span></span>
+      </nav>
+      <button class="pdmHeaderCta" onClick="{{ startQuiz }}" style="font-family:'Hanken Grotesk'; font-weight:700; font-size:14px; color:#F2EEE4; background:#2438D6; border:1.5px solid #181612; border-radius:10px; padding:9px 17px; cursor:pointer; box-shadow:3px 3px 0 #181612; transition:transform .14s, box-shadow .14s;" style-hover="transform:translate(-1px,-1px); box-shadow:4px 4px 0 #181612;">Match finden</button>
+    </div>
+  </header>
+
+  <main style="position:relative; z-index:2;">
+
+    <sc-if value="{{ isLanding }}" hint-placeholder-val="{{ true }}">
+    <div>
+      <section class="pdmHero">
+        <div style="animation:pdmRise .6s ease both;">
+          <div style="display:inline-flex; align-items:center; gap:9px; border:1.5px solid #181612; border-radius:30px; padding:6px 14px 6px 8px; background:#FBF9F2; margin-bottom:24px; overflow:hidden;">
+            <span style="font-family:'Space Mono'; font-size:11px; font-weight:700; background:#E0A52C; color:#181612; border-radius:20px; padding:2px 9px;">NEU</span>
+            <span style="font-family:'Space Mono'; font-size:11.5px; letter-spacing:0.02em; color:#5A554A;">300 Wettbewerbe · Schüler & Studierende</span>
+          </div>
+          <h1 style="margin:0; font-family:'Bricolage Grotesque',sans-serif; font-weight:800; font-size:clamp(42px,5.6vw,72px); line-height:0.98; letter-spacing:-0.03em; text-wrap:balance;">Finde den Wettbewerb,<br>der dich <span style="position:relative; white-space:nowrap; color:#2438D6;">gewinnen<svg width="100%" height="12" viewBox="0 0 200 12" preserveAspectRatio="none" style="position:absolute; left:0; bottom:-4px;"><path d="M2 8 C50 2 150 2 198 7" fill="none" stroke="#E0A52C" stroke-width="4" stroke-linecap="round"></path></svg></span> lässt.</h1>
+          <p style="margin:24px 0 0; font-family:'Hanken Grotesk'; font-size:18px; line-height:1.5; color:#4A463C; max-width:30em;">Von der Mathe-Olympiade bis StartupTeens: Beantworte ein paar Fragen, und DeinWettbewerb matcht deine Idee oder dein Interesse mit den passendsten Wettbewerben — inkl. Match-Score, Preisen und allen Phasen.</p>
+          <div style="display:flex; flex-wrap:wrap; gap:13px; margin-top:30px;">
+            <button onClick="{{ startQuiz }}" style="display:inline-flex; align-items:center; gap:10px; font-family:'Hanken Grotesk'; font-weight:700; font-size:16px; color:#F2EEE4; background:#181612; border:1.5px solid #181612; border-radius:12px; padding:15px 24px; cursor:pointer; box-shadow:4px 4px 0 #2438D6; transition:transform .15s, box-shadow .15s;" style-hover="transform:translate(-2px,-2px); box-shadow:6px 6px 0 #2438D6;">Quiz starten <svg width="18" height="14" viewBox="0 0 18 14" fill="none" stroke="#F2EEE4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 7h15M10 1l6 6-6 6"/></svg></button>
+            <button onClick="{{ goBrowse }}" style="font-family:'Hanken Grotesk'; font-weight:700; font-size:16px; color:#181612; background:#FBF9F2; border:1.5px solid #181612; border-radius:12px; padding:15px 24px; cursor:pointer; transition:background .15s;" style-hover="background:#ECE6D6;">Einfach stöbern</button>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:22px; margin-top:34px;">
+            <div style="display:flex; flex-direction:column;"><span style="font-family:'Bricolage Grotesque'; font-weight:800; font-size:26px;">9</span><span style="font-family:'Space Mono'; font-size:10.5px; letter-spacing:0.08em; text-transform:uppercase; color:#8C8676;">Themenfelder</span></div>
+            <div style="width:1.5px; background:rgba(24,22,18,0.18);"></div>
+            <div style="display:flex; flex-direction:column;"><span style="font-family:'Bricolage Grotesque'; font-weight:800; font-size:26px;">DE · EU</span><span style="font-family:'Space Mono'; font-size:10.5px; letter-spacing:0.08em; text-transform:uppercase; color:#8C8676;">Reichweite</span></div>
+            <div style="width:1.5px; background:rgba(24,22,18,0.18);"></div>
+            <div style="display:flex; flex-direction:column;"><span style="font-family:'Bricolage Grotesque'; font-weight:800; font-size:26px;">€ & Reisen</span><span style="font-family:'Space Mono'; font-size:10.5px; letter-spacing:0.08em; text-transform:uppercase; color:#8C8676;">Was du gewinnst</span></div>
+          </div>
+        </div>
+        <div class="pdmHeroVisual" style="position:relative; min-height:440px; border-radius:28px;">
+          <div class="pdmHeroFloat" style="position:absolute; top:6%; right:-2%; z-index:3; animation:pdmFloat 5s ease-in-out infinite;">
+            <div style="display:flex; flex-direction:column; align-items:center; gap:3px; background:#181612; border:1.5px solid #181612; border-radius:18px; padding:15px 19px; box-shadow:6px 6px 0 rgba(36,56,214,0.35); overflow:hidden;">
+              <span style="font-family:'Bricolage Grotesque'; font-weight:800; font-size:22px; color:#E0A52C; line-height:1.05; text-align:center;">Top-Treffer</span>
+              <span style="font-family:'Space Mono'; font-size:9px; letter-spacing:0.18em; color:#F2EEE4;">DEIN MATCH</span>
+            </div>
+          </div>
+          <div style="position:relative; z-index:2;">
+            <sc-for list="{{ heroCard }}" as="c" hint-placeholder-count="1">
+              <dc-import name="CompetitionCard" comp="{{ c }}" hint-size="100%,430px"></dc-import>
+            </sc-for>
+          </div>
+          <div class="pdmHeroPhase" style="position:absolute; bottom:-7%; left:-6%; z-index:6; transform:rotate(-5deg); background:#FBF9F2; border:1.5px solid #181612; border-radius:14px; padding:11px 15px; box-shadow:4px 4px 0 #181612; max-width:210px;">
+            <span style="font-family:'Space Mono'; font-size:10px; letter-spacing:0.12em; color:#8C8676;">PHASEN</span>
+            <div style="display:flex; align-items:flex-end; gap:5px; margin-top:7px; height:34px;">
+              <div style="flex:1; height:100%; background:#2438D6; border-radius:3px;"></div>
+              <div style="flex:1; height:62%; background:#2438D6; opacity:.7; border-radius:3px;"></div>
+              <div style="flex:1; height:34%; background:#2438D6; opacity:.45; border-radius:3px;"></div>
+              <div style="flex:1; height:16%; background:#E0A52C; border-radius:3px;"></div>
+            </div>
+            <span style="display:block; margin-top:7px; font-family:'Hanken Grotesk'; font-size:12px; font-weight:600;">Regional → Bund → International</span>
+          </div>
+        </div>
+      </section>
+
+
+      <section style="max-width:1200px; margin:0 auto; padding:60px 26px 20px;">
+        <div style="display:flex; align-items:baseline; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-bottom:26px;">
+          <h2 style="margin:0; font-family:'Bricolage Grotesque'; font-weight:700; font-size:clamp(26px,3vw,36px); letter-spacing:-0.02em;">So funktioniert DeinWettbewerb</h2>
+          <span style="font-family:'Space Mono'; font-size:12px; letter-spacing:0.06em; color:#8C8676;">/ 03 SCHRITTE</span>
+        </div>
+        <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:18px;">
+          <sc-for list="{{ howSteps }}" as="s" hint-placeholder-count="3">
+            <div style="position:relative; background:#FBF9F2; border:1.5px solid #181612; border-radius:16px; padding:24px 22px; overflow:hidden;">
+              <span style="position:absolute; top:-14px; right:6px; font-family:'Bricolage Grotesque'; font-weight:800; font-size:96px; color:rgba(24,22,18,0.06); line-height:1;">{{ s.n }}</span>
+              <div style="position:relative; z-index:2;">
+                <div style="width:46px; height:46px; border:1.5px solid #181612; border-radius:12px; background:{{ s.tint }}; display:flex; align-items:center; justify-content:center; margin-bottom:16px;">{{ s.icon }}</div>
+                <h3 style="margin:0 0 7px; font-family:'Bricolage Grotesque'; font-weight:700; font-size:19px;">{{ s.title }}</h3>
+                <p style="margin:0; font-family:'Hanken Grotesk'; font-size:14px; line-height:1.5; color:#5A554A;">{{ s.text }}</p>
+              </div>
+            </div>
+          </sc-for>
+        </div>
+      </section>
+
+      <section style="max-width:1200px; margin:0 auto; padding:54px 26px 92px;">
+        <div style="display:flex; align-items:baseline; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-bottom:22px;">
+          <div>
+            <span style="font-family:'Space Mono'; font-size:12px; letter-spacing:0.1em; color:#2438D6;">NEUN FELDER</span>
+            <h2 style="margin:4px 0 0; font-family:'Bricolage Grotesque'; font-weight:700; font-size:clamp(26px,3vw,36px); letter-spacing:-0.02em;">Stöbere nach Feld</h2>
+          </div>
+          <span onClick="{{ goBrowse }}" style="font-family:'Hanken Grotesk'; font-weight:700; font-size:14px; color:#2438D6; cursor:pointer;">Alle ansehen →</span>
+        </div>
+        <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px;">
+          <sc-for list="{{ legend }}" as="cat" hint-placeholder-count="8">
+            <div onClick="{{ cat.go }}" style="position:relative; overflow:hidden; display:flex; flex-direction:column; justify-content:space-between; min-height:152px; background:#FBF9F2; border:1.5px solid #181612; border-radius:16px; padding:16px 17px; cursor:pointer; box-shadow:3px 3px 0 #181612;">
+              <div style="position:absolute; right:-8px; bottom:-20px; opacity:0.12; transform:scale(4.8); transform-origin:bottom right; pointer-events:none;">{{ cat.icon }}</div>
+              <div style="position:relative; z-index:2; display:flex; align-items:center; justify-content:space-between;">
+                <div style="width:42px; height:42px; border-radius:12px; background:{{ cat.tint }}; border:1.5px solid #181612; display:flex; align-items:center; justify-content:center;">{{ cat.icon }}</div>
+                <span style="font-family:'Space Mono'; font-size:12px; font-weight:700; color:#181612; background:#F2EEE4; border:1.5px solid #181612; border-radius:20px; padding:3px 10px;">{{ cat.count }}</span>
+              </div>
+              <div style="position:relative; z-index:2;">
+                <span style="display:block; font-family:'Bricolage Grotesque'; font-weight:700; font-size:17px; line-height:1.08; letter-spacing:-0.01em;">{{ cat.label }}</span>
+                <span style="display:inline-flex; align-items:center; gap:6px; margin-top:7px; font-family:'Hanken Grotesk'; font-size:13px; font-weight:700; color:{{ cat.accent }};">Entdecken <svg width="15" height="11" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6h13M9 1l5 5-5 5"/></svg></span>
+              </div>
+            </div>
+          </sc-for>
+        </div>
+      </section>
+
+
+      <footer style="border-top:1.5px solid #181612; background:#181612; color:#C9C3B4;">
+        <div style="max-width:1200px; margin:0 auto; padding:34px 26px; display:flex; flex-wrap:wrap; gap:20px; align-items:center; justify-content:space-between;">
+          <div style="display:flex; align-items:center; gap:11px;">
+            <svg width="26" height="24" viewBox="0 0 30 28"><rect x="1" y="15" width="8.5" height="12" rx="1.5" fill="#F2EEE4"></rect><rect x="10.75" y="7" width="8.5" height="20" rx="1.5" fill="#F2EEE4"></rect><rect x="6" y="2.5" width="8.5" height="3.4" rx="1.7" fill="#E0A52C"></rect><rect x="20.5" y="11" width="8.5" height="16" rx="1.5" fill="#2438D6"></rect></svg>
+            <span style="font-family:'Bricolage Grotesque'; font-weight:800; font-size:18px; color:#F2EEE4;">DeinWettbewerb</span>
+          </div>
+          <span style="font-family:'Space Mono'; font-size:11px; letter-spacing:0.04em; max-width:42em; line-height:1.6;">Demo-Prototyp. Wettbewerbsnamen sind real; Fristen, Preise & Teilnehmerzahlen sind illustrativ und können abweichen. Immer offizielle Quellen prüfen.</span>
+        </div>
+      </footer>
+    </div>
+    </sc-if>
+
+    <sc-if value="{{ isQuiz }}" hint-placeholder-val="{{ false }}">
+    <div data-screen-label="Quiz" class="pdmSoftBg" style="max-width:1120px; margin:0 auto; padding:28px 26px 92px; border-radius:0 0 32px 32px;">
+
+      <div style="display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-bottom:22px;">
+        <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+          <span style="font-family:'Space Mono'; font-size:11px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#2438D6; background:#E3E6FB; border:1.5px solid #181612; border-radius:30px; padding:7px 12px;">Match-Quiz</span>
+          <span style="font-family:'Space Mono'; font-size:11px; letter-spacing:0.08em; color:#8C8676;">{{ qStepLabel }}</span>
+        </div>
+        <div style="display:flex; align-items:center; gap:9px; font-family:'Space Mono'; font-size:11px; color:#5A554A;">
+          <span style="width:8px; height:8px; border-radius:50%; background:{{ qTopDot }};"></span>{{ qSignalText }}
+        </div>
+      </div>
+
+      <div style="height:10px; border:1.5px solid #181612; border-radius:30px; background:#FBF9F2; overflow:hidden; box-shadow:2px 2px 0 #181612; margin-bottom:18px;">
+        <div style="height:100%; width:{{ qProgress }}%; background:#2438D6; border-radius:30px;"></div>
+      </div>
+
+      <div style="display:flex; gap:7px; margin-bottom:34px;">
+        <sc-for list="{{ qStepList }}" as="st" hint-placeholder-count="7">
+          <div onClick="{{ st.jump }}" style="flex:1; display:flex; flex-direction:column; gap:9px; cursor:{{ st.cursor }}; opacity:{{ st.stepOpacity }};">
+            <div style="height:5px; border-radius:20px; background:{{ st.barBg }};"></div>
+            <div style="display:flex; align-items:center; justify-content:center; gap:7px;">
+              <span style="width:24px; height:24px; border-radius:50%; flex:none; display:flex; align-items:center; justify-content:center; background:{{ st.dotBg }}; border:1.5px solid {{ st.dotBd }}; color:{{ st.dotColor }}; font-family:'Space Mono'; font-size:10.5px; font-weight:700;">{{ st.num }}</span>
+              <span class="pdmStepText" style="font-family:'Hanken Grotesk'; font-size:11.5px; font-weight:700; color:{{ st.labelColor }}; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">{{ st.kicker }}</span>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+
+      <div class="pdmQuizShell">
+        <div class="pdmQuestionCard" style="min-width:0;">
+          <div class="pdmQuestionHero" style="position:relative; min-height:168px; display:flex; align-items:flex-end; color:#F2EEE4; border:1.5px solid #181612; border-radius:24px; padding:28px 30px; overflow:hidden;">
+            <span style="position:absolute; right:14px; bottom:-42px; font-family:'Bricolage Grotesque'; font-weight:800; font-size:170px; line-height:1; color:rgba(242,238,228,0.07); pointer-events:none;">{{ qNum }}</span>
+            <div style="position:relative; z-index:1; max-width:42em;">
+              <span style="display:inline-flex; align-items:center; gap:8px; font-family:'Space Mono'; font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#E0A52C;">{{ qCur.kicker }}</span>
+              <h2 style="margin:8px 0 0; font-family:'Bricolage Grotesque'; font-weight:800; font-size:clamp(30px,4.4vw,48px); line-height:1.02; letter-spacing:-0.025em; text-wrap:balance;">{{ qCur.title }}</h2>
+              <p style="margin:12px 0 0; font-family:'Hanken Grotesk'; font-size:16px; line-height:1.45; color:#C9C3B4; max-width:34em;">{{ qCur.help }}</p>
+            </div>
+          </div>
+
+          <div style="margin-top:24px;">
+
+        <sc-if value="{{ qStep0 }}" hint-placeholder-val="{{ false }}">
+          <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px;">
+            <sc-for list="{{ roleOptions }}" as="o" hint-placeholder-count="3">
+              <div class="pdmChoiceCard" onClick="{{ o.choose }}" style="position:relative; overflow:hidden; background:{{ o.bg }}; border:2px solid {{ o.bd }}; border-radius:18px; padding:24px 22px; cursor:pointer;">
+                <sc-if value="{{ o.selected }}" hint-placeholder-val="{{ false }}"><span style="position:absolute; top:13px; right:13px; width:24px; height:24px; border-radius:50%; background:{{ o.bd }}; display:flex; align-items:center; justify-content:center;"><svg width="13" height="10" viewBox="0 0 13 10" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M1 5l3.4 3.2L12 1"/></svg></span></sc-if>
+                <span style="display:block; font-family:'Bricolage Grotesque'; font-weight:700; font-size:21px; letter-spacing:-0.01em; padding-right:22px;">{{ o.label }}</span>
+                <span style="display:block; margin-top:5px; font-family:'Hanken Grotesk'; font-size:13.5px; color:#5A554A;">{{ o.sub }}</span>
+              </div>
+            </sc-for>
+          </div>
+          <div style="margin-top:24px; border-top:1.5px dashed rgba(24,22,18,0.18); padding-top:20px;">
+            <span style="font-family:'Space Mono'; font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#8C8676;">In welche Klasse gehst du? · {{ qGradeHint }}</span>
+            <div style="display:flex; flex-wrap:wrap; gap:9px; margin-top:13px;">
+              <sc-for list="{{ gradeOptions }}" as="o" hint-placeholder-count="11">
+                <div class="pdmChoiceCard" onClick="{{ o.choose }}" style="min-width:44px; text-align:center; font-family:'Bricolage Grotesque'; font-weight:700; font-size:16px; background:{{ o.bg }}; border:2px solid {{ o.bd }}; border-radius:11px; padding:9px 12px; cursor:pointer;">{{ o.label }}</div>
+              </sc-for>
+            </div>
+            <span style="display:block; margin-top:10px; font-family:'Hanken Grotesk'; font-size:12.5px; color:#7A7363;">Damit blenden wir Wettbewerbe aus, für die du zu jung oder zu alt bist. Studierende lassen es einfach frei.</span>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ qStep1 }}" hint-placeholder-val="{{ false }}">
+          <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(158px,1fr)); gap:12px;">
+            <sc-for list="{{ interestOptions }}" as="o" hint-placeholder-count="8">
+              <div class="pdmChoiceCard" onClick="{{ o.choose }}" style="position:relative; overflow:hidden; display:flex; flex-direction:column; gap:12px; background:{{ o.bg }}; border:2px solid {{ o.bd }}; border-radius:15px; padding:16px; cursor:pointer;">
+                <div style="width:42px; height:42px; border-radius:11px; background:#FBF9F2; border:1.5px solid {{ o.bd }}; display:flex; align-items:center; justify-content:center;">{{ o.icon }}</div>
+                <span style="font-family:'Bricolage Grotesque'; font-weight:700; font-size:15.5px; line-height:1.08; letter-spacing:-0.01em;">{{ o.short }}</span>
+                <sc-if value="{{ o.selected }}" hint-placeholder-val="{{ false }}"><span style="position:absolute; top:11px; right:11px; width:22px; height:22px; border-radius:50%; background:{{ o.bd }}; display:flex; align-items:center; justify-content:center;"><svg width="12" height="9" viewBox="0 0 12 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M1 4.5l3.2 3L11 1"/></svg></span></sc-if>
+              </div>
+            </sc-for>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ qStep2 }}" hint-placeholder-val="{{ false }}">
+          <div>
+            <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; max-width:560px;">
+              <div class="pdmChoiceCard" onClick="{{ setHasProjectYes }}" style="position:relative; overflow:hidden; background:{{ qProjBgYes }}; border:2px solid {{ qProjBdYes }}; border-radius:18px; padding:22px; cursor:pointer;">
+                <span style="display:block; font-family:'Bricolage Grotesque'; font-weight:700; font-size:20px;">Ja, hab ich</span>
+                <span style="display:block; margin-top:5px; font-family:'Hanken Grotesk'; font-size:13.5px; color:#5A554A;">Projekt oder konkrete Idee</span>
+              </div>
+              <div class="pdmChoiceCard" onClick="{{ setHasProjectNo }}" style="position:relative; overflow:hidden; background:{{ qProjBgNo }}; border:2px solid {{ qProjBdNo }}; border-radius:18px; padding:22px; cursor:pointer;">
+                <span style="display:block; font-family:'Bricolage Grotesque'; font-weight:700; font-size:20px;">Noch nicht</span>
+                <span style="display:block; margin-top:5px; font-family:'Hanken Grotesk'; font-size:13.5px; color:#5A554A;">Einfach Lust auf Wettbewerb</span>
+              </div>
+            </div>
+            <sc-if value="{{ qHasProjectYes }}" hint-placeholder-val="{{ false }}">
+              <div style="margin-top:28px;">
+                <span style="font-family:'Space Mono'; font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#8C8676;">Wie weit ist es? · eins wählen</span>
+                <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:12px; margin-top:14px;">
+                  <sc-for list="{{ stageOptions }}" as="o" hint-placeholder-count="3">
+                    <div class="pdmChoiceCard" onClick="{{ o.choose }}" style="position:relative; overflow:hidden; background:{{ o.bg }}; border:2px solid {{ o.bd }}; border-radius:15px; padding:17px 18px; cursor:pointer;">
+                      <sc-if value="{{ o.selected }}" hint-placeholder-val="{{ false }}"><span style="position:absolute; top:11px; right:11px; width:20px; height:20px; border-radius:50%; background:{{ o.bd }}; display:flex; align-items:center; justify-content:center;"><svg width="11" height="8" viewBox="0 0 12 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M1 4.5l3.2 3L11 1"/></svg></span></sc-if>
+                      <span style="display:block; font-family:'Bricolage Grotesque'; font-weight:700; font-size:17px; padding-right:20px;">{{ o.label }}</span>
+                      <span style="display:block; margin-top:4px; font-family:'Hanken Grotesk'; font-size:12.5px; line-height:1.3; color:#5A554A;">{{ o.sub }}</span>
+                    </div>
+                  </sc-for>
+                </div>
+              </div>
+            </sc-if>
+            <sc-if value="{{ qHasProjectNo }}" hint-placeholder-val="{{ false }}">
+              <div style="margin-top:22px; background:#FBF9F2; border:1.5px dashed rgba(24,22,18,0.42); border-radius:15px; padding:16px 18px;">
+                <span style="display:block; font-family:'Bricolage Grotesque'; font-weight:700; font-size:17px;">Alles gut.</span>
+                <span style="display:block; margin-top:4px; font-family:'Hanken Grotesk'; font-size:13.5px; color:#5A554A;">Dann gewichten wir Einsteigerformate, Aufgabenrunden und schnelle Erfolgserlebnisse stärker.</span>
+              </div>
+            </sc-if>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ qStep3 }}" hint-placeholder-val="{{ false }}">
+          <div>
+            <span style="font-family:'Space Mono'; font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#8C8676;">{{ qProjectPrompt }}</span>
+            <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:14px;">
+              <sc-for list="{{ projectOptions }}" as="o" hint-placeholder-count="13">
+                <span class="pdmChoiceCard" onClick="{{ o.choose }}" style="display:inline-flex; align-items:center; gap:9px; background:{{ o.bg }}; border:2px solid {{ o.bd }}; border-radius:30px; padding:10px 17px; cursor:pointer; font-family:'Hanken Grotesk'; font-weight:600; font-size:14px;">
+                  <span style="width:11px; height:11px; border-radius:50%; background:{{ o.color }}; flex:none;"></span>{{ o.label }}
+                </span>
+              </sc-for>
+            </div>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ qStep4 }}" hint-placeholder-val="{{ false }}">
+          <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px;">
+            <sc-for list="{{ outcomeOptions }}" as="o" hint-placeholder-count="6">
+              <div class="pdmChoiceCard" onClick="{{ o.choose }}" style="position:relative; overflow:hidden; background:{{ o.bg }}; border:2px solid {{ o.bd }}; border-radius:15px; padding:17px 18px; cursor:pointer;">
+                <sc-if value="{{ o.selected }}" hint-placeholder-val="{{ false }}"><span style="position:absolute; top:11px; right:11px; width:20px; height:20px; border-radius:50%; background:{{ o.bd }}; display:flex; align-items:center; justify-content:center;"><svg width="11" height="8" viewBox="0 0 12 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M1 4.5l3.2 3L11 1"/></svg></span></sc-if>
+                <span style="display:block; font-family:'Bricolage Grotesque'; font-weight:700; font-size:17px; padding-right:20px;">{{ o.label }}</span>
+                <span style="display:block; margin-top:4px; font-family:'Hanken Grotesk'; font-size:12.5px; line-height:1.3; color:#5A554A;">{{ o.sub }}</span>
+              </div>
+            </sc-for>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ qStep5 }}" hint-placeholder-val="{{ false }}">
+          <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px;">
+            <sc-for list="{{ formatOptions }}" as="o" hint-placeholder-count="6">
+              <div class="pdmChoiceCard" onClick="{{ o.choose }}" style="position:relative; overflow:hidden; background:{{ o.bg }}; border:2px solid {{ o.bd }}; border-radius:15px; padding:17px 18px; cursor:pointer;">
+                <sc-if value="{{ o.selected }}" hint-placeholder-val="{{ false }}"><span style="position:absolute; top:11px; right:11px; width:20px; height:20px; border-radius:50%; background:{{ o.bd }}; display:flex; align-items:center; justify-content:center;"><svg width="11" height="8" viewBox="0 0 12 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M1 4.5l3.2 3L11 1"/></svg></span></sc-if>
+                <span style="display:block; font-family:'Bricolage Grotesque'; font-weight:700; font-size:17px; padding-right:20px;">{{ o.label }}</span>
+                <span style="display:block; margin-top:4px; font-family:'Hanken Grotesk'; font-size:12.5px; line-height:1.3; color:#5A554A;">{{ o.sub }}</span>
+              </div>
+            </sc-for>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ qStep6 }}" hint-placeholder-val="{{ false }}">
+          <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:24px 22px;">
+            <div>
+              <span style="font-family:'Space Mono'; font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#8C8676;">Modus</span>
+              <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin-top:12px;">
+                <sc-for list="{{ modusOptions }}" as="o" hint-placeholder-count="3">
+                  <div class="pdmChoiceCard" onClick="{{ o.choose }}" style="position:relative; overflow:hidden; background:{{ o.bg }}; border:2px solid {{ o.bd }}; border-radius:15px; padding:16px 18px; cursor:pointer;">
+                    <sc-if value="{{ o.selected }}" hint-placeholder-val="{{ false }}"><span style="position:absolute; top:11px; right:11px; width:20px; height:20px; border-radius:50%; background:{{ o.bd }}; display:flex; align-items:center; justify-content:center;"><svg width="11" height="8" viewBox="0 0 12 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M1 4.5l3.2 3L11 1"/></svg></span></sc-if>
+                    <span style="display:block; font-family:'Bricolage Grotesque'; font-weight:700; font-size:17px;">{{ o.label }}</span>
+                    <span style="display:block; margin-top:3px; font-family:'Hanken Grotesk'; font-size:12.5px; color:#5A554A;">{{ o.sub }}</span>
+                  </div>
+                </sc-for>
+              </div>
+            </div>
+            <div>
+              <span style="font-family:'Space Mono'; font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#8C8676;">Aufwand</span>
+              <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin-top:12px;">
+                <sc-for list="{{ effortOptions }}" as="o" hint-placeholder-count="3">
+                  <div class="pdmChoiceCard" onClick="{{ o.choose }}" style="position:relative; overflow:hidden; background:{{ o.bg }}; border:2px solid {{ o.bd }}; border-radius:15px; padding:16px 18px; cursor:pointer;">
+                    <sc-if value="{{ o.selected }}" hint-placeholder-val="{{ false }}"><span style="position:absolute; top:11px; right:11px; width:20px; height:20px; border-radius:50%; background:{{ o.bd }}; display:flex; align-items:center; justify-content:center;"><svg width="11" height="8" viewBox="0 0 12 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M1 4.5l3.2 3L11 1"/></svg></span></sc-if>
+                    <span style="display:block; font-family:'Bricolage Grotesque'; font-weight:700; font-size:17px;">{{ o.label }}</span>
+                    <span style="display:block; margin-top:3px; font-family:'Hanken Grotesk'; font-size:12.5px; color:#5A554A;">{{ o.sub }}</span>
+                  </div>
+                </sc-for>
+              </div>
+            </div>
+            <div>
+              <span style="font-family:'Space Mono'; font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#8C8676;">Reichweite</span>
+              <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; margin-top:12px;">
+                <sc-for list="{{ regionOptions }}" as="o" hint-placeholder-count="2">
+                  <div class="pdmChoiceCard" onClick="{{ o.choose }}" style="position:relative; overflow:hidden; background:{{ o.bg }}; border:2px solid {{ o.bd }}; border-radius:15px; padding:16px 18px; cursor:pointer;">
+                    <sc-if value="{{ o.selected }}" hint-placeholder-val="{{ false }}"><span style="position:absolute; top:11px; right:11px; width:20px; height:20px; border-radius:50%; background:{{ o.bd }}; display:flex; align-items:center; justify-content:center;"><svg width="11" height="8" viewBox="0 0 12 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M1 4.5l3.2 3L11 1"/></svg></span></sc-if>
+                    <span style="display:block; font-family:'Bricolage Grotesque'; font-weight:700; font-size:17px;">{{ o.label }}</span>
+                    <span style="display:block; margin-top:3px; font-family:'Hanken Grotesk'; font-size:12.5px; color:#5A554A;">{{ o.sub }}</span>
+                  </div>
+                </sc-for>
+              </div>
+            </div>
+            <div style="grid-column:1/-1;">
+              <span style="font-family:'Space Mono'; font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#8C8676;">Worauf hast du Lust? · mehrfach</span>
+              <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:14px;">
+                <sc-for list="{{ prizeOptions }}" as="o" hint-placeholder-count="6">
+                  <span class="pdmChoiceCard" onClick="{{ o.choose }}" style="display:inline-flex; align-items:center; gap:8px; background:{{ o.bg }}; border:2px solid {{ o.bd }}; border-radius:30px; padding:10px 17px; cursor:pointer; font-family:'Hanken Grotesk'; font-weight:600; font-size:14px;">{{ o.label }}</span>
+                </sc-for>
+              </div>
+            </div>
+            <div style="grid-column:1/-1;">
+              <span style="font-family:'Space Mono'; font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#8C8676;">Bundesland · optional, für regionale Wettbewerbe</span>
+              <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:14px;">
+                <sc-for list="{{ bundeslandOptions }}" as="o" hint-placeholder-count="17">
+                  <span class="pdmChoiceCard" onClick="{{ o.choose }}" style="display:inline-flex; align-items:center; background:{{ o.bg }}; border:2px solid {{ o.bd }}; border-radius:30px; padding:8px 14px; cursor:pointer; font-family:'Hanken Grotesk'; font-weight:600; font-size:13px;">{{ o.label }}</span>
+                </sc-for>
+              </div>
+            </div>
+          </div>
+        </sc-if>
+
+      </div>
+
+      <div class="pdmQuizNav" style="display:flex; align-items:center; justify-content:space-between; gap:14px; margin-top:34px; padding-top:20px; border-top:1.5px solid #181612;">
+        <button onClick="{{ quizPrev }}" style="font-family:'Hanken Grotesk'; font-weight:700; font-size:15px; color:#181612; background:transparent; border:1.5px solid #181612; border-radius:11px; padding:12px 20px; cursor:pointer; transition:background .14s;" style-hover="background:#ECE6D6;">{{ quizBackLabel }}</button>
+        <span style="font-family:'Space Mono'; font-size:11.5px; letter-spacing:0.06em; color:{{ qNeedColor }}; text-align:center;">{{ qNeedText }}</span>
+        <button class="pdmPrimaryGlow" onClick="{{ quizNext }}" style="display:inline-flex; align-items:center; gap:9px; font-family:'Hanken Grotesk'; font-weight:700; font-size:15px; color:#F2EEE4; border-radius:13px; padding:13px 23px; cursor:pointer; opacity:{{ nextDisabledOpacity }}; pointer-events:{{ nextDisabledEvents }}; transition:transform .14s, box-shadow .14s;" style-hover="transform:translateY(-2px);">{{ nextLabel }} <svg width="17" height="13" viewBox="0 0 18 14" fill="none" stroke="#F2EEE4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 7h15M10 1l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+
+    <aside class="pdmQuizSide pdmGlass" style="border-radius:22px; padding:18px;">
+      <div style="display:flex; align-items:center; justify-content:space-between; gap:10px;">
+        <span style="font-family:'Space Mono'; font-size:10px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#8C8676;">Profil</span>
+        <span style="font-family:'Space Mono'; font-size:10px; font-weight:700; color:#2438D6;">{{ qStepLabel }}</span>
+      </div>
+      <div style="height:8px; border-radius:20px; background:rgba(24,22,18,0.12); overflow:hidden; margin-top:12px;">
+        <div style="height:100%; width:{{ qProgress }}%; background:#2438D6; border-radius:20px;"></div>
+      </div>
+      <div style="margin-top:18px;">
+        <h3 style="margin:0; font-family:'Bricolage Grotesque'; font-weight:800; font-size:23px; line-height:1.02; letter-spacing:-0.015em;">{{ qSideTitle }}</h3>
+        <p style="margin:8px 0 0; font-family:'Hanken Grotesk'; font-size:13.5px; line-height:1.42; color:#5A554A;">{{ qSideText }}</p>
+      </div>
+      <div style="margin-top:18px; padding-top:16px; border-top:1.5px dashed rgba(24,22,18,0.22);">
+        <span style="font-family:'Space Mono'; font-size:10px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:#8C8676;">Auswahl</span>
+        <div style="display:flex; flex-wrap:wrap; gap:7px; margin-top:10px;">
+          <sc-for list="{{ qProfileChips }}" as="chip" hint-placeholder-count="5">
+            <span style="font-family:'Hanken Grotesk'; font-weight:700; font-size:12px; line-height:1.1; color:#181612; background:{{ chip.bg }}; border:1.5px solid {{ chip.bd }}; border-radius:20px; padding:5px 9px;">{{ chip.label }}</span>
+          </sc-for>
+          <sc-if value="{{ qProfileEmpty }}" hint-placeholder-val="{{ false }}">
+            <span style="font-family:'Hanken Grotesk'; font-size:13px; color:#8C8676;">Noch keine Auswahl</span>
+          </sc-if>
+        </div>
+      </div>
+      <div style="margin-top:18px; padding-top:14px; border-top:1.5px solid rgba(24,22,18,0.14);">
+        <span style="font-family:'Space Mono'; font-size:10px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:#8C8676;">Status</span>
+        <p style="margin:7px 0 0; font-family:'Hanken Grotesk'; font-size:13px; line-height:1.42; color:#5A554A;">{{ qStatusText }}</p>
+      </div>
+    </aside>
+  </div>
+
+    </div>
+    </sc-if>
+    <sc-if value="{{ isMatching }}" hint-placeholder-val="{{ false }}">
+    <div data-screen-label="Matching" style="position:relative; min-height:calc(100vh - 66px); display:flex; flex-direction:column; align-items:center; justify-content:center; padding:50px 26px; text-align:center; overflow:hidden;">
+      <span style="position:relative; z-index:1; font-family:'Space Mono'; font-size:11px; font-weight:700; letter-spacing:0.22em; color:#8C8676;">DEINE MATCH-DNA</span>
+      <h2 style="position:relative; z-index:1; margin:10px 0 28px; font-family:'Bricolage Grotesque'; font-weight:800; font-size:clamp(26px,4vw,42px); letter-spacing:-0.025em;">Wir bauen deine Treffer</h2>
+      <div style="position:relative; z-index:1; width:min(560px,90vw); background:#FBF9F2; border:1.5px solid #181612; border-radius:24px; padding:24px; box-shadow:6px 6px 0 #181612;">
+        <div style="display:flex; align-items:flex-end; justify-content:space-between; gap:14px; margin-bottom:11px;">
+          <span style="display:inline-flex; align-items:center; gap:9px; font-family:'Space Mono',monospace; font-size:13px; color:#5A554A; text-align:left;">{{ scanLabel }}</span>
+          <span style="font-family:'Bricolage Grotesque',sans-serif; font-weight:800; font-size:38px; line-height:0.9; color:#181612; font-variant-numeric:tabular-nums; flex:none;">{{ matchPct }}<span style="font-size:20px; color:#2438D6;">%</span></span>
+        </div>
+        <div style="height:16px; border-radius:11px; background:rgba(24,22,18,0.08); border:1.5px solid #181612; box-shadow:3px 3px 0 #181612; overflow:hidden;">
+          <div style="height:100%; width:{{ matchPct }}%; background:#2438D6; border-radius:0; transition:width .22s ease;"></div>
+        </div>
+      </div>
+      <div style="position:relative; z-index:1; margin-top:36px; width:min(640px,92vw); overflow:hidden; -webkit-mask-image:linear-gradient(90deg,transparent,#000 13%,#000 87%,transparent); mask-image:linear-gradient(90deg,transparent,#000 13%,#000 87%,transparent);">
+        <div style="display:flex; gap:9px; width:max-content; animation:pdmMarquee 20s linear infinite;">
+          <sc-for list="{{ scanChips }}" as="ch" hint-placeholder-count="12">
+            <span style="display:inline-flex; align-items:center; gap:7px; font-family:'Hanken Grotesk'; font-weight:600; font-size:12px; color:#5A554A; background:#FBF9F2; border:1.5px solid rgba(24,22,18,0.16); border-radius:30px; padding:6px 13px; white-space:nowrap;"><span style="width:7px; height:7px; border-radius:50%; background:{{ ch.color }}; flex:none;"></span>{{ ch.name }}</span>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+    </sc-if>
+    <sc-if value="{{ isResults }}" hint-placeholder-val="{{ false }}">
+    <div data-screen-label="Ergebnisse" style="padding-bottom:96px;">
+
+      <section style="background:#181612; color:#F2EEE4;">
+        <div style="max-width:1200px; margin:0 auto; padding:30px 26px 26px; display:flex; align-items:flex-start; justify-content:space-between; gap:24px; flex-wrap:wrap;">
+          <div style="max-width:40em;">
+            <span style="font-family:'Space Mono'; font-size:11px; font-weight:700; letter-spacing:0.16em; color:#E0A52C;">DEINE TREFFER</span>
+            <h1 style="margin:8px 0 0; font-family:'Bricolage Grotesque'; font-weight:800; font-size:clamp(30px,4.4vw,46px); line-height:1.0; letter-spacing:-0.03em;">{{ resultStrongCount }} {{ resultStrongPlural }}<span style="color:#9A9484; font-weight:700;"> · {{ resultTotalCount }} im Filter</span></h1>
+            <div style="margin-top:14px; display:flex; flex-wrap:wrap; align-items:center; gap:7px;">
+              <span style="font-family:'Space Mono'; font-size:10px; letter-spacing:0.1em; color:#9A9484;">PROFIL</span>
+              <sc-for list="{{ resultProfileChips }}" as="p" hint-placeholder-count="4">
+                <span style="font-family:'Hanken Grotesk'; font-weight:600; font-size:12.5px; background:rgba(242,238,228,0.1); border:1px solid rgba(242,238,228,0.25); border-radius:20px; padding:4px 11px;">{{ p }}</span>
+              </sc-for>
+              <span onClick="{{ editProfile }}" style="font-family:'Hanken Grotesk'; font-weight:700; font-size:12.5px; color:#181612; background:#E0A52C; border-radius:20px; padding:5px 12px; cursor:pointer;">Profil anpassen</span>
+            </div>
+          </div>
+          <button onClick="{{ retakeQuiz }}" style="font-family:'Hanken Grotesk'; font-weight:700; font-size:14px; color:#181612; background:#F2EEE4; border:1.5px solid #F2EEE4; border-radius:11px; padding:11px 17px; cursor:pointer; transition:transform .14s; flex:none;" style-hover="transform:translateY(-2px);">Neu starten</button>
+        </div>
+      </section>
+
+      <section class="pdmResultFilterBar" style="position:sticky; top:0; z-index:30; background:rgba(242,238,228,0.96); backdrop-filter:blur(6px); border-bottom:1.5px solid #181612;">
+        <div style="max-width:1200px; margin:0 auto; padding:13px 26px;">
+          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:10px;">
+            <div style="position:relative; flex:1; min-width:180px;">
+              <input data-focus-key="resultsearch" value="{{ queryVal }}" oninput="{{ onQuery }}" placeholder="Suche: Name, Thema, Veranstalter …" style="width:100%; box-sizing:border-box; font-family:'Hanken Grotesk'; font-size:14px; color:#181612; background:#FBF9F2; border:1.5px solid #181612; border-radius:11px; padding:10px 14px;">
+            </div>
+            <span onClick="{{ toggleFilters }}" style="display:inline-flex; align-items:center; gap:8px; background:{{ filtersBtnBg }}; color:{{ filtersBtnColor }}; border:1.5px solid #181612; border-radius:11px; padding:10px 15px; cursor:pointer; font-family:'Hanken Grotesk'; font-weight:700; font-size:13.5px;">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 5h18M6 12h12M10 19h4"/></svg>{{ filtersToggleLabel }}
+              <span style="background:#E0A52C; color:#181612; border-radius:20px; min-width:18px; text-align:center; padding:0 5px; font-family:'Space Mono'; font-size:10px; font-weight:700;">{{ activeCount }}</span>
+            </span>
+            <div style="display:inline-flex; border:1.5px solid #181612; border-radius:11px; overflow:hidden;">
+              <span onClick="{{ setViewGrid }}" style="background:{{ gridBg }}; color:{{ gridColor }}; padding:10px 12px; cursor:pointer; display:inline-flex;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span>
+              <span onClick="{{ setViewList }}" style="background:{{ listBg }}; color:{{ listColor }}; padding:10px 12px; cursor:pointer; display:inline-flex; border-left:1.5px solid #181612;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg></span>
+            </div>
+            <div style="display:inline-flex; align-items:center; gap:6px;">
+              <sc-for list="{{ sortOptions }}" as="o" hint-placeholder-count="3">
+                <span onClick="{{ o.set }}" style="background:{{ o.chipBg }}; color:{{ o.chipColor }}; border:1.5px solid #181612; border-radius:9px; padding:8px 11px; cursor:pointer; font-family:'Hanken Grotesk'; font-weight:600; font-size:12.5px;">{{ o.label }}</span>
+              </sc-for>
+            </div>
+          </div>
+
+          <sc-if value="{{ filtersOpen }}" hint-placeholder-val="{{ false }}">
+            <div style="margin-top:12px; padding-top:12px; border-top:1.5px dashed rgba(24,22,18,0.2); display:flex; flex-direction:column; gap:11px;">
+              <div style="display:flex; flex-wrap:wrap; gap:7px;">
+                <sc-for list="{{ filterChips }}" as="f" hint-placeholder-count="6">
+                  <span onClick="{{ f.select }}" style="display:inline-flex; align-items:center; gap:6px; background:{{ f.chipBg }}; color:{{ f.chipColor }}; border:1.5px solid {{ f.chipBd }}; border-radius:30px; padding:6px 11px; cursor:pointer; font-family:'Hanken Grotesk'; font-weight:600; font-size:12.5px;">
+                    <sc-if value="{{ f.icon }}" hint-placeholder-val="{{ false }}">{{ f.icon }}</sc-if>{{ f.label }}
+                    <span style="background:{{ f.countBg }}; color:{{ f.countColor }}; border-radius:20px; padding:1px 6px; font-family:'Space Mono'; font-size:9.5px; font-weight:700;">{{ f.count }}</span>
+                  </span>
+                </sc-for>
+              </div>
+              <sc-for list="{{ filterGroups }}" as="g" hint-placeholder-count="6">
+                <div style="display:flex; flex-wrap:wrap; align-items:baseline; gap:8px;">
+                  <span style="font-family:'Space Mono'; font-size:10px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:#8C8676; min-width:88px;">{{ g.label }}</span>
+                  <sc-for list="{{ g.opts }}" as="o" hint-placeholder-count="4">
+                    <span onClick="{{ o.toggle }}" style="display:inline-flex; align-items:center; gap:6px; background:{{ o.chipBg }}; color:{{ o.chipColor }}; border:1.5px solid {{ o.chipBd }}; border-radius:8px; padding:5px 10px; cursor:pointer; font-family:'Hanken Grotesk'; font-weight:600; font-size:12.5px;">{{ o.label }}<span style="font-family:'Space Mono'; font-size:9.5px; opacity:0.6;">{{ o.count }}</span></span>
+                  </sc-for>
+                </div>
+              </sc-for>
+            </div>
+          </sc-if>
+
+          <sc-if value="{{ hasActiveFilters }}" hint-placeholder-val="{{ false }}">
+            <div style="margin-top:11px; display:flex; flex-wrap:wrap; align-items:center; gap:7px;">
+              <sc-for list="{{ activeChips }}" as="ch" hint-placeholder-count="3">
+                <span onClick="{{ ch.remove }}" style="display:inline-flex; align-items:center; gap:6px; background:#181612; color:#F2EEE4; border-radius:20px; padding:4px 8px 4px 11px; cursor:pointer; font-family:'Hanken Grotesk'; font-weight:600; font-size:12px;">{{ ch.label }}<span style="font-family:'Space Mono'; font-size:12px;">✕</span></span>
+              </sc-for>
+              <span onClick="{{ clearFilters }}" style="font-family:'Hanken Grotesk'; font-weight:700; font-size:12px; color:#D8431F; cursor:pointer; text-decoration:underline;">Alle zurücksetzen</span>
+            </div>
+          </sc-if>
+        </div>
+      </section>
+      <section style="max-width:1200px; margin:22px auto 0; padding:0 26px;">
+        <sc-if value="{{ resultEmpty }}" hint-placeholder-val="{{ false }}">
+          <div style="text-align:center; padding:54px 20px; background:#FBF9F2; border:1.5px dashed rgba(24,22,18,0.3); border-radius:18px;">
+            <div style="font-family:'Bricolage Grotesque'; font-weight:800; font-size:24px;">Keine Wettbewerbe mit diesen Filtern</div>
+            <p style="font-family:'Hanken Grotesk'; font-size:15px; color:#6A6456; margin:10px 0 16px;">Lockere einen Filter — oder setz sie alle zurück.</p>
+            <span onClick="{{ clearFilters }}" style="display:inline-block; font-family:'Hanken Grotesk'; font-weight:700; font-size:14px; color:#F2EEE4; background:#181612; border-radius:11px; padding:11px 18px; cursor:pointer;">Filter zurücksetzen</span>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ viewGrid }}" hint-placeholder-val="{{ true }}">
+          <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:20px;">
+            <sc-for list="{{ resultList }}" as="c" hint-placeholder-count="6">
+              <dc-import name="CompetitionCard" comp="{{ c }}" hint-size="100%,360px"></dc-import>
+            </sc-for>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ viewList }}" hint-placeholder-val="{{ false }}">
+          <div style="display:flex; flex-direction:column; gap:9px;">
+            <sc-for list="{{ resultList }}" as="c" hint-placeholder-count="8">
+              <div onClick="{{ c.open }}" style="display:flex; align-items:stretch; gap:0; background:#FBF9F2; border:1.5px solid #181612; border-radius:13px; overflow:hidden; cursor:pointer; box-shadow:3px 3px 0 #181612; transition:transform .12s, box-shadow .12s;" style-hover="transform:translate(-2px,-2px); box-shadow:5px 5px 0 #181612;">
+                <div style="width:7px; background:{{ c.catColor }}; flex:none;"></div>
+                <div style="flex:1; min-width:0; padding:12px 15px; display:flex; align-items:center; gap:16px; flex-wrap:wrap;">
+                  <div style="flex:1; min-width:170px;">
+                    <div style="display:flex; align-items:center; gap:8px;"><span style="font-family:'Space Mono'; font-size:9.5px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:{{ c.catColor }};">{{ c.catLabel }}</span><span style="font-family:'Hanken Grotesk'; font-weight:700; font-size:11.5px; color:{{ c.matchColor }};">{{ c.matchWord }}</span></div>
+                    <div style="font-family:'Bricolage Grotesque'; font-weight:700; font-size:17px; line-height:1.1; letter-spacing:-0.01em; margin-top:2px;">{{ c.name }}</div>
+                    <div style="font-family:'Hanken Grotesk'; font-size:12px; color:#8C8676;">{{ c.org }}</div>
+                  </div>
+                  <div style="display:flex; align-items:center; gap:6px; font-family:'Hanken Grotesk'; font-size:12px; font-weight:600; color:#3A352B; min-width:120px;"><span style="width:8px; height:8px; border-radius:50%; background:{{ c.urgencyColor }}; flex:none;"></span>{{ c.urgencyWord }}</div>
+                  <div style="font-family:'Space Mono'; font-size:10.5px; letter-spacing:0.05em; color:#8C8676; min-width:120px;">{{ c.modusLabel }} · {{ c.regionLabel }}</div>
+                  <div onClick="{{ c.toggleSave }}" style="width:32px; height:32px; flex:none; border:1.5px solid #181612; border-radius:9px; background:#F2EEE4; display:flex; align-items:center; justify-content:center;">
+                    <sc-if value="{{ c.saved }}" hint-placeholder-val="{{ false }}"><svg width="13" height="15" viewBox="0 0 15 17" fill="#181612"><path d="M1 1.5h13v14l-6.5-4-6.5 4z"/></svg></sc-if>
+                    <sc-if value="{{ c.notSaved }}" hint-placeholder-val="{{ true }}"><svg width="13" height="15" viewBox="0 0 15 17" fill="none" stroke="#181612" stroke-width="1.5"><path d="M1.75 1.75h11.5v13l-5.75-3.4-5.75 3.4z"/></svg></sc-if>
+                  </div>
+                </div>
+              </div>
+            </sc-for>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ hasWeak }}" hint-placeholder-val="{{ false }}">
+          <div style="text-align:center; margin-top:22px;">
+            <span onClick="{{ weakToggle }}" style="display:inline-block; font-family:'Hanken Grotesk'; font-weight:700; font-size:14px; color:#181612; background:#FBF9F2; border:1.5px solid #181612; border-radius:11px; padding:11px 20px; cursor:pointer;">{{ weakToggleLabel }}</span>
+          </div>
+        </sc-if>
+        <sc-if value="{{ showingWeak }}" hint-placeholder-val="{{ false }}">
+          <div style="text-align:center; margin-top:22px;">
+            <span onClick="{{ weakToggle }}" style="display:inline-block; font-family:'Hanken Grotesk'; font-weight:700; font-size:14px; color:#181612; background:#FBF9F2; border:1.5px solid #181612; border-radius:11px; padding:11px 20px; cursor:pointer;">{{ weakToggleLabel }}</span>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ onlyIneligible }}" hint-placeholder-val="{{ false }}">
+          <div style="margin-top:18px; background:#FBF9F2; border:1.5px dashed rgba(24,22,18,0.32); border-radius:15px; padding:16px 18px;">
+            <span style="display:block; font-family:'Bricolage Grotesque'; font-weight:700; font-size:17px;">Für deine Stufe gerade kein direkter Treffer.</span>
+            <span style="display:block; margin-top:4px; font-family:'Hanken Grotesk'; font-size:13.5px; color:#5A554A;">Hier sind passende Wettbewerbe, die aber für andere Klassen oder Altersgruppen ausgeschrieben sind.</span>
+          </div>
+        </sc-if>
+        <sc-if value="{{ hasIneligible }}" hint-placeholder-val="{{ false }}">
+          <div style="text-align:center; margin-top:26px;">
+            <span onClick="{{ ineligibleToggle }}" style="display:inline-block; font-family:'Hanken Grotesk'; font-weight:700; font-size:14px; color:#6A6456; background:#FBF9F2; border:1.5px dashed rgba(24,22,18,0.4); border-radius:11px; padding:11px 20px; cursor:pointer;">{{ ineligibleToggleLabel }}</span>
+          </div>
+        </sc-if>
+        <sc-if value="{{ ineligibleShow }}" hint-placeholder-val="{{ false }}">
+          <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:20px; margin-top:16px; opacity:0.72;">
+            <sc-for list="{{ ineligibleList }}" as="c" hint-placeholder-count="0">
+              <div style="position:relative;">
+                <div style="position:absolute; z-index:2; top:11px; left:11px; font-family:'Space Mono'; font-size:9.5px; font-weight:700; letter-spacing:0.06em; text-transform:uppercase; color:#F2EEE4; background:#B0483A; border:1.5px solid #181612; border-radius:8px; padding:4px 8px;">{{ c.gateReason }}</div>
+                <dc-import name="CompetitionCard" comp="{{ c }}" hint-size="100%,360px"></dc-import>
+              </div>
+            </sc-for>
+          </div>
+          <sc-if value="{{ showingIneligible }}" hint-placeholder-val="{{ false }}">
+            <div style="text-align:center; margin-top:18px;">
+              <span onClick="{{ ineligibleToggle }}" style="display:inline-block; font-family:'Hanken Grotesk'; font-weight:700; font-size:14px; color:#6A6456; background:#FBF9F2; border:1.5px dashed rgba(24,22,18,0.4); border-radius:11px; padding:11px 20px; cursor:pointer;">Andere Stufen ausblenden</span>
+            </div>
+          </sc-if>
+        </sc-if>
+      </section>
+
+    </div>
+    </sc-if>
+    <sc-if value="{{ isDetail }}" hint-placeholder-val="{{ false }}">
+    <div data-screen-label="Detail" style="padding-bottom:96px;">
+
+      <div style="max-width:1100px; margin:0 auto; padding:20px 26px 0; display:flex; align-items:center; justify-content:space-between; gap:14px;">
+        <button onClick="{{ detailBack }}" style="display:inline-flex; align-items:center; gap:8px; font-family:'Hanken Grotesk'; font-weight:700; font-size:14px; color:#181612; background:#FBF9F2; border:1.5px solid #181612; border-radius:10px; padding:9px 15px; cursor:pointer; transition:transform .12s;" style-hover="transform:translateX(-2px);"><svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="#181612" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6H2M7 1L2 6l5 5"/></svg>Zurück</button>
+        <button onClick="{{ detailToggle }}" style="display:inline-flex; align-items:center; gap:8px; font-family:'Hanken Grotesk'; font-weight:700; font-size:14px; color:#181612; background:#FBF9F2; border:1.5px solid #181612; border-radius:10px; padding:9px 15px; cursor:pointer;">
+          <svg width="14" height="16" viewBox="0 0 15 17" fill="{{ dc.catColor }}" stroke="#181612" stroke-width="1.2"><path d="M1.6 1.6h11.8v13.4l-5.9-3.5-5.9 3.5z"/></svg>{{ detailSaveLabel }}
+        </button>
+      </div>
+
+      <section style="max-width:1100px; margin:18px auto 0; padding:0 26px;">
+        <div style="position:relative; background:#FBF9F2; border:1.5px solid #181612; border-radius:20px; overflow:hidden; box-shadow:5px 5px 0 #181612;">
+          <div style="height:9px; width:100%; background:{{ dc.catColor }};"></div>
+          <div style="padding:26px 28px; display:flex; gap:28px; flex-wrap:wrap; align-items:flex-start; justify-content:space-between;">
+            <div style="flex:1; min-width:280px;">
+              <div style="display:flex; align-items:center; gap:10px; margin-bottom:14px;">
+                <div style="display:inline-flex; align-items:center; justify-content:center; width:34px; height:34px; border-radius:10px; background:{{ dc.catTint }};">{{ detailIcon }}</div>
+                <span style="font-family:'Space Mono'; font-size:11px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:{{ dc.catColor }};">{{ dc.catLabel }}</span>
+                <span style="font-family:'Space Mono'; font-size:10px; letter-spacing:0.1em; color:#9A9484;">{{ dc.idLabel }}</span>
+              </div>
+              <h1 style="margin:0; font-family:'Bricolage Grotesque'; font-weight:800; font-size:clamp(30px,4.4vw,46px); line-height:1.0; letter-spacing:-0.025em; text-wrap:balance;">{{ dc.name }}</h1>
+              <div style="margin-top:8px; font-family:'Space Mono'; font-size:12.5px; color:#8C8676;">{{ dc.org }}</div>
+              <p style="margin:16px 0 0; font-family:'Hanken Grotesk'; font-size:15.5px; line-height:1.55; color:#4A463C; max-width:38em;">{{ dc.blurb }}</p>
+            </div>
+            <div style="display:flex; align-items:center; gap:20px;">
+              <div style="position:relative; width:104px; height:104px; flex:none;">
+                <svg width="104" height="104" viewBox="0 0 104 104" style="transform:rotate(-90deg);">
+                  <circle cx="52" cy="52" r="44" fill="none" stroke="rgba(24,22,18,0.10)" stroke-width="9"></circle>
+                  <circle cx="52" cy="52" r="44" fill="none" stroke="{{ dc.scoreColor }}" stroke-width="9" stroke-linecap="round" stroke-dasharray="276.5" stroke-dashoffset="{{ dc.bigRingOff }}"></circle>
+                </svg>
+                <div style="position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:0 12px;">
+                  <span style="font-family:'Hanken Grotesk'; font-weight:800; font-size:14px; line-height:1.08; text-align:center; color:{{ dc.matchColor }};">{{ dc.matchWord }}</span>
+                  <span style="font-family:'Space Mono'; font-size:8px; letter-spacing:0.14em; color:#8C8676; margin-top:3px;">PASSUNG</span>
+                </div>
+              </div>
+              <div style="border-left:1.5px solid rgba(24,22,18,0.18); padding-left:20px; display:flex; flex-direction:column; gap:3px;">
+                <span style="font-family:'Space Mono'; font-size:10px; letter-spacing:0.1em; text-transform:uppercase; color:#9A9484;">Frist</span>
+                <span style="font-family:'Bricolage Grotesque'; font-weight:800; font-size:30px; line-height:1; color:{{ detailDeadlineColor }};">{{ dc.daysLeft }} <span style="font-size:14px; font-weight:700;">Tage</span></span>
+                <span style="font-family:'Hanken Grotesk'; font-size:13px; font-weight:600; color:#5A554A;">{{ dc.deadlineLabel }}</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="pdmDetailGrid" style="max-width:1100px; margin:26px auto 0; padding:0 26px; display:grid; grid-template-columns:1.5fr 1fr; gap:24px; align-items:start;">
+
+        <div style="display:flex; flex-direction:column; gap:24px;">
+          <div style="background:#FBF9F2; border:1.5px solid #181612; border-radius:18px; padding:24px;">
+            <div style="display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:6px;">
+              <h2 style="margin:0; font-family:'Bricolage Grotesque'; font-weight:700; font-size:24px; letter-spacing:-0.02em;">Die Phasen</h2>
+              <span style="font-family:'Space Mono'; font-size:11px; letter-spacing:0.06em; color:#8C8676;">{{ dc.phaseCount }} STUFEN</span>
+            </div>
+            <p style="margin:0 0 20px; font-family:'Hanken Grotesk'; font-size:14px; color:#5A554A;">Wie viele Teilnehmende es je Stufe gibt — und wie weit du kommen kannst.</p>
+            <div style="display:flex; flex-direction:column; align-items:center; gap:0;">
+              <sc-for list="{{ detailFunnel }}" as="p" hint-placeholder-count="3">
+                <div style="width:{{ p.widthPct }}%; min-width:210px; background:{{ p.barBg }}; border:1.5px solid #181612; border-radius:12px; padding:13px 18px; display:flex; align-items:center; justify-content:space-between; gap:14px; box-shadow:3px 3px 0 rgba(24,22,18,0.22);">
+                  <div style="display:flex; align-items:center; gap:11px; min-width:0;">
+                    <span style="font-family:'Space Mono'; font-weight:700; font-size:12px; color:{{ p.textColor }}; opacity:0.8;">0{{ p.rank }}</span>
+                    <div style="display:flex; flex-direction:column; gap:1px; min-width:0;">
+                      <span style="font-family:'Bricolage Grotesque'; font-weight:700; font-size:15.5px; line-height:1.05; color:{{ p.textColor }};">{{ p.name }}</span>
+                      <span style="font-family:'Hanken Grotesk'; font-size:11.5px; line-height:1.2; color:{{ p.textColor }}; opacity:0.85;">{{ p.note }}</span>
+                    </div>
+                  </div>
+                  <span style="font-family:'Space Mono'; font-weight:700; font-size:13px; color:{{ p.textColor }}; white-space:nowrap;">{{ p.label }}</span>
+                </div>
+                <sc-if value="{{ p.hasNext }}" hint-placeholder-val="{{ false }}">
+                  <div style="display:flex; align-items:center; gap:8px; padding:7px 0;">
+                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="#8C8676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2v10M3 8l4 4 4-4"/></svg>
+                    <span style="font-family:'Space Mono'; font-size:11px; letter-spacing:0.04em; color:#5A554A;">{{ p.advanceText }}</span>
+                  </div>
+                </sc-if>
+              </sc-for>
+            </div>
+          </div>
+
+          <div style="background:#FBF9F2; border:1.5px solid #181612; border-radius:18px; padding:24px;">
+            <h2 style="margin:0 0 14px; font-family:'Bricolage Grotesque'; font-weight:700; font-size:22px; letter-spacing:-0.02em;">Warum es zu dir passt</h2>
+            <div style="display:flex; flex-direction:column; gap:11px;">
+              <sc-for list="{{ detailReasons }}" as="r" hint-placeholder-count="3">
+                <div style="display:flex; align-items:flex-start; gap:11px;">
+                  <span style="flex:none; width:22px; height:22px; margin-top:1px; border-radius:50%; background:{{ dc.catTint }}; border:1.5px solid #181612; display:flex; align-items:center; justify-content:center;"><svg width="12" height="9" viewBox="0 0 12 9" fill="none" stroke="#181612" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 4.5l3.2 3L11 1"/></svg></span>
+                  <span style="font-family:'Hanken Grotesk'; font-size:14.5px; line-height:1.45; color:#2C2A24;">{{ r }}</span>
+                </div>
+              </sc-for>
+            </div>
+          </div>
+        </div>
+
+        <div style="display:flex; flex-direction:column; gap:18px;">
+          <div style="background:#181612; color:#F2EEE4; border:1.5px solid #181612; border-radius:18px; padding:22px;">
+            <span style="font-family:'Space Mono'; font-size:10px; letter-spacing:0.14em; color:#9A9484;">PREISE & GEWINN</span>
+            <p style="margin:8px 0 14px; font-family:'Bricolage Grotesque'; font-weight:700; font-size:19px; line-height:1.2;">{{ dc.prizeLabel }}</p>
+            <div style="display:flex; flex-wrap:wrap; gap:7px;">
+              <sc-for list="{{ detailPrizeChips }}" as="t" hint-placeholder-count="3">
+                <span style="font-family:'Space Mono'; font-size:10.5px; color:#F2EEE4; background:rgba(242,238,228,0.12); border:1px solid rgba(242,238,228,0.25); border-radius:20px; padding:4px 10px;">{{ t }}</span>
+              </sc-for>
+            </div>
+          </div>
+
+          <div style="background:#FBF9F2; border:1.5px solid #181612; border-radius:18px; padding:6px 20px;">
+            <sc-for list="{{ detailFacts }}" as="ft" hint-placeholder-count="5">
+              <div style="display:flex; align-items:flex-start; justify-content:space-between; gap:14px; padding:13px 0; border-bottom:1px solid rgba(24,22,18,0.12);">
+                <span style="font-family:'Space Mono'; font-size:10.5px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:#9A9484; white-space:nowrap;">{{ ft.k }}</span>
+                <span style="font-family:'Hanken Grotesk'; font-size:13.5px; font-weight:600; color:#181612; text-align:right;">{{ ft.v }}</span>
+              </div>
+            </sc-for>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:10px;">
+            <a href="{{ detailWebsiteHref }}" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; justify-content:center; gap:9px; font-family:'Hanken Grotesk'; font-weight:700; font-size:15px; color:#F2EEE4; background:#2438D6; border:1.5px solid #181612; border-radius:12px; padding:14px 18px; text-decoration:none; box-shadow:3px 3px 0 #181612; transition:transform .14s, box-shadow .14s;" style-hover="transform:translate(-1px,-1px); box-shadow:4px 4px 0 #181612;">Zur offiziellen Seite <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="#F2EEE4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11L11 5M6 4h6v6"/></svg></a>
+            <button onClick="{{ detailToggle }}" style="display:inline-flex; align-items:center; justify-content:center; gap:9px; font-family:'Hanken Grotesk'; font-weight:700; font-size:15px; color:#181612; background:#FBF9F2; border:1.5px solid #181612; border-radius:12px; padding:14px 18px; cursor:pointer; transition:background .14s;" style-hover="background:#ECE6D6;">{{ detailSaveLabel }} zu „Mein Plan"</button>
+          </div>
+        </div>
+      </section>
+
+      <section style="max-width:1100px; margin:42px auto 0; padding:0 26px;">
+        <h2 style="margin:0 0 18px; font-family:'Bricolage Grotesque'; font-weight:700; font-size:24px; letter-spacing:-0.02em;">Ähnliche Wettbewerbe</h2>
+        <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px;">
+          <sc-for list="{{ detailRelated }}" as="c" hint-placeholder-count="3">
+            <dc-import name="CompetitionCard" comp="{{ c }}" hint-size="100%,430px"></dc-import>
+          </sc-for>
+        </div>
+      </section>
+
+    </div>
+    </sc-if>
+    <sc-if value="{{ isDashboard }}" hint-placeholder-val="{{ false }}">
+    <div data-screen-label="Dashboard" style="max-width:1100px; margin:0 auto; padding:36px 26px 96px;">
+
+      <sc-if value="{{ dashEmpty }}" hint-placeholder-val="{{ false }}">
+        <div style="text-align:center; padding:80px 20px;">
+          <div style="width:60px; height:60px; margin:0 auto 20px; border:1.5px solid #181612; border-radius:16px; background:#FBF9F2; display:flex; align-items:center; justify-content:center;"><svg width="26" height="29" viewBox="0 0 15 17" fill="none" stroke="#181612" stroke-width="1.5"><path d="M1.75 1.75h11.5v13l-5.75-3.4-5.75 3.4z"/></svg></div>
+          <h1 style="margin:0; font-family:'Bricolage Grotesque'; font-weight:800; font-size:34px; letter-spacing:-0.025em;">Noch nichts gemerkt</h1>
+          <p style="margin:12px auto 26px; font-family:'Hanken Grotesk'; font-size:16px; color:#5A554A; max-width:26em;">Merke dir Wettbewerbe per Lesezeichen — hier siehst du dann Fristen und deinen Fortschritt durch die Phasen.</p>
+          <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+            <button onClick="{{ dashStartQuiz }}" style="font-family:'Hanken Grotesk'; font-weight:700; font-size:15px; color:#F2EEE4; background:#2438D6; border:1.5px solid #181612; border-radius:11px; padding:13px 20px; cursor:pointer; box-shadow:3px 3px 0 #181612;">Quiz starten</button>
+            <button onClick="{{ dashBrowse }}" style="font-family:'Hanken Grotesk'; font-weight:700; font-size:15px; color:#181612; background:#FBF9F2; border:1.5px solid #181612; border-radius:11px; padding:13px 20px; cursor:pointer;">Stöbern</button>
+          </div>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ dashHasSaved }}" hint-placeholder-val="{{ false }}">
+        <div>
+          <div style="display:flex; align-items:flex-end; justify-content:space-between; gap:18px; flex-wrap:wrap; margin-bottom:24px;">
+            <div>
+              <span style="font-family:'Space Mono'; font-size:12px; font-weight:700; letter-spacing:0.14em; color:#2438D6;">MEIN PLAN</span>
+              <h1 style="margin:6px 0 0; font-family:'Bricolage Grotesque'; font-weight:800; font-size:clamp(32px,4.5vw,48px); letter-spacing:-0.03em;">Deine Wettbewerbe</h1>
+            </div>
+            <div class="pdmDashStats" style="display:flex; gap:12px;">
+              <div style="display:flex; flex-direction:column; align-items:center; background:#FBF9F2; border:1.5px solid #181612; border-radius:14px; padding:12px 18px; box-shadow:3px 3px 0 #181612; overflow:hidden;">
+                <span style="font-family:'Bricolage Grotesque'; font-weight:800; font-size:30px; line-height:1;">{{ dashCount }}</span>
+                <span style="font-family:'Space Mono'; font-size:9px; letter-spacing:0.1em; color:#8C8676; margin-top:3px;">GEMERKT</span>
+              </div>
+              <div style="display:flex; flex-direction:column; align-items:center; background:#FBF9F2; border:1.5px solid #181612; border-radius:14px; padding:12px 18px; box-shadow:3px 3px 0 #181612; overflow:hidden;">
+                <span style="font-family:'Bricolage Grotesque'; font-weight:800; font-size:30px; line-height:1; color:{{ dashNextColor }};">{{ dashNextDays }}</span>
+                <span style="font-family:'Space Mono'; font-size:9px; letter-spacing:0.1em; color:#8C8676; margin-top:3px;">TAGE BIS FRIST</span>
+              </div>
+              <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; background:#FBF9F2; border:1.5px solid #181612; border-radius:14px; padding:12px 18px; box-shadow:3px 3px 0 #181612; overflow:hidden;">
+                <span style="font-family:'Bricolage Grotesque'; font-weight:800; font-size:17px; line-height:1.05; text-align:center; color:{{ dashBestColor }};">{{ dashBestWord }}</span>
+                <span style="font-family:'Space Mono'; font-size:9px; letter-spacing:0.1em; color:#8C8676; margin-top:5px;">BESTE PASSUNG</span>
+              </div>
+            </div>
+          </div>
+
+          <div style="background:#FBF9F2; border:1.5px solid #181612; border-radius:18px; padding:22px 24px 16px; box-shadow:4px 4px 0 #181612; margin-bottom:26px;">
+            <div style="display:flex; align-items:center; gap:10px; margin-bottom:6px;">
+              <span style="width:9px; height:9px; border-radius:50%; background:#D8431F; animation:pdmBlink 1.4s ease-in-out infinite;"></span>
+              <h2 style="margin:0; font-family:'Bricolage Grotesque'; font-weight:700; font-size:20px; letter-spacing:-0.01em;">Deadline-Radar</h2>
+            </div>
+            <p style="margin:0; font-family:'Hanken Grotesk'; font-size:13px; color:#5A554A;">Deine Fristen auf einen Blick — je weiter links, desto dringender.</p>
+            <div class="pdmTimelineTrack" style="position:relative; height:108px; margin-top:14px;">
+              <div class="pdmTimelineLine" style="position:absolute; left:0; right:0; bottom:28px; height:2px; background:rgba(24,22,18,0.22);"></div>
+              <div class="pdmTimelineDot" style="position:absolute; left:0; bottom:24px; width:10px; height:10px; border-radius:50%; background:#181612; transform:translateX(-1px);"></div>
+              <sc-for list="{{ timelinePins }}" as="p" hint-placeholder-count="2">
+                <div class="pdmTimelinePin" onClick="{{ p.open }}" style="position:absolute; left:{{ p.leftPct }}%; bottom:21px; transform:translateX(-50%); display:flex; flex-direction:column; align-items:center; cursor:pointer; width:130px;">
+                  <div style="background:#FBF9F2; border:1.5px solid #181612; border-radius:9px; padding:5px 9px; box-shadow:2px 2px 0 #181612; text-align:center;">
+                    <span style="display:block; font-family:'Hanken Grotesk'; font-weight:700; font-size:11.5px; line-height:1.1; text-wrap:balance;">{{ p.name }}</span>
+                    <span style="font-family:'Space Mono'; font-size:9px; color:{{ p.color }};">in {{ p.daysLeft }} Tagen</span>
+                  </div>
+                  <div style="width:2px; height:13px; background:{{ p.color }};"></div>
+                  <div style="width:15px; height:15px; border-radius:50%; background:{{ p.color }}; border:1.5px solid #181612;"></div>
+                </div>
+              </sc-for>
+              <span class="pdmTimelineLabel" style="position:absolute; left:0; bottom:6px; font-family:'Space Mono'; font-size:9px; letter-spacing:0.06em; color:#8C8676;">HEUTE</span>
+              <span class="pdmTimelineLabel" style="position:absolute; right:0; bottom:6px; font-family:'Space Mono'; font-size:9px; letter-spacing:0.06em; color:#8C8676;">{{ timelineMaxLabel }}</span>
+            </div>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:16px;">
+            <sc-for list="{{ trackers }}" as="t" hint-placeholder-count="2">
+              <div style="background:#FBF9F2; border:1.5px solid #181612; border-radius:18px; padding:20px 22px; box-shadow:3px 3px 0 #181612;">
+                <div class="pdmTrackerHead" style="display:flex; align-items:flex-start; justify-content:space-between; gap:14px;">
+                  <div style="display:flex; align-items:center; gap:12px; min-width:0;">
+                    <div style="width:42px; height:42px; flex:none; border-radius:11px; background:{{ t.catTint }}; border:1.5px solid #181612; display:flex; align-items:center; justify-content:center;">{{ t.icon }}</div>
+                    <div style="min-width:0;">
+                      <h3 onClick="{{ t.open }}" style="margin:0; font-family:'Bricolage Grotesque'; font-weight:700; font-size:18px; line-height:1.05; letter-spacing:-0.01em; cursor:pointer;">{{ t.name }}</h3>
+                      <span style="font-family:'Space Mono'; font-size:10px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:{{ t.catColor }};">{{ t.catLabel }}</span>
+                    </div>
+                  </div>
+                  <div class="pdmTrackerMeta" style="display:flex; align-items:center; gap:12px;">
+                    <div style="display:flex; flex-direction:column; align-items:flex-end; gap:3px;">
+                      <span style="display:inline-flex; align-items:center; gap:5px; font-family:'Hanken Grotesk'; font-weight:700; font-size:12px; color:{{ t.urgencyColor }}; white-space:nowrap;"><span style="width:7px; height:7px; border-radius:50%; background:{{ t.urgencyColor }};"></span>{{ t.urgencyWord }}</span>
+                      <span style="font-family:'Hanken Grotesk'; font-weight:600; font-size:11.5px; color:{{ t.matchColor }}; white-space:nowrap;">{{ t.matchWord }}</span>
+                    </div>
+                    <div onClick="{{ t.remove }}" style="width:30px; height:30px; flex:none; border:1.5px solid #181612; border-radius:9px; background:#F2EEE4; display:flex; align-items:center; justify-content:center; cursor:pointer;" style-hover="background:#ECE6D6;"><svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="#181612" stroke-width="2" stroke-linecap="round"><path d="M2 2l10 10M12 2L2 12"/></svg></div>
+                  </div>
+                </div>
+                <div style="margin-top:16px;">
+                  <div style="height:8px; border-radius:20px; background:rgba(24,22,18,0.12); overflow:hidden;"><div style="height:100%; width:{{ t.pct }}%; background:{{ t.catColor }}; border-radius:20px;"></div></div>
+                  <div style="display:flex; justify-content:space-between; margin-top:8px; gap:6px;">
+                    <sc-for list="{{ t.phases }}" as="ph" hint-placeholder-count="3">
+                      <span style="font-family:'Space Mono'; font-size:10px; letter-spacing:0.02em; color:{{ ph.labelColor }}; font-weight:{{ ph.labelWeight }};">{{ ph.name }}</span>
+                    </sc-for>
+                  </div>
+                </div>
+                <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; margin-top:16px; padding-top:14px; border-top:1.5px dashed rgba(24,22,18,0.2); flex-wrap:wrap;">
+                  <span style="font-family:'Hanken Grotesk'; font-size:13.5px; color:#5A554A;">Aktuell: <strong style="color:#181612;">{{ t.curName }}</strong> · Frist {{ t.deadlineLabel }}</span>
+                  <button onClick="{{ t.advance }}" style="font-family:'Hanken Grotesk'; font-weight:700; font-size:13px; color:#F2EEE4; background:#181612; border:1.5px solid #181612; border-radius:9px; padding:8px 14px; cursor:pointer; opacity:{{ t.advanceOpacity }}; pointer-events:{{ t.advanceEvents }};">{{ t.advanceLabel }}</button>
+                </div>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+      </sc-if>
+
+    </div>
+    </sc-if>
+    <sc-if value="{{ isBrowse }}" hint-placeholder-val="{{ false }}">
+    <div data-screen-label="Browse" style="padding-bottom:96px;">
+
+      <section style="max-width:1200px; margin:0 auto; padding:30px 26px 0;">
+        <div style="position:relative; overflow:hidden; background:{{ browseBanner.bg }}; border:1.5px solid #181612; border-radius:20px; padding:36px 34px; box-shadow:5px 5px 0 #181612;">
+          <sc-if value="{{ browseBanner.isCat }}" hint-placeholder-val="{{ false }}">
+            <div style="position:absolute; right:-6px; bottom:-30px; opacity:0.16; transform:scale(7.5); transform-origin:bottom right; pointer-events:none;">{{ browseBanner.bigIcon }}</div>
+          </sc-if>
+          <div style="position:relative; z-index:2; max-width:32em;">
+            <span style="font-family:'Space Mono'; font-size:12px; font-weight:700; letter-spacing:0.16em; color:rgba(242,238,228,0.7);">STÖBERN</span>
+            <h1 style="margin:8px 0 0; font-family:'Bricolage Grotesque'; font-weight:800; font-size:clamp(34px,5vw,54px); line-height:0.98; letter-spacing:-0.03em; color:#F2EEE4;">{{ browseBanner.title }}</h1>
+            <p style="margin:14px 0 0; font-family:'Hanken Grotesk'; font-size:16px; line-height:1.5; color:rgba(242,238,228,0.82);">{{ browseBanner.sub }}</p>
+            <div style="display:inline-flex; align-items:center; gap:8px; margin-top:18px; background:#F2EEE4; border:1.5px solid #181612; border-radius:30px; padding:6px 15px;">
+              <span style="font-family:'Bricolage Grotesque'; font-weight:800; font-size:16px; color:#181612;">{{ browseBanner.count }}</span>
+              <span style="font-family:'Space Mono'; font-size:11px; letter-spacing:0.06em; color:#5A554A;">Wettbewerbe</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section style="max-width:1200px; margin:22px auto 0; padding:0 26px;">
+        <div style="display:flex; flex-wrap:wrap; gap:8px;">
+          <sc-for list="{{ browseChips }}" as="f" hint-placeholder-count="9">
+            <span onClick="{{ f.select }}" style="display:inline-flex; align-items:center; gap:7px; background:{{ f.chipBg }}; color:{{ f.chipColor }}; border:1.5px solid {{ f.chipBd }}; border-radius:30px; padding:8px 14px; cursor:pointer; font-family:'Hanken Grotesk'; font-weight:600; font-size:13.5px;">
+              <sc-if value="{{ f.icon }}" hint-placeholder-val="{{ false }}">{{ f.icon }}</sc-if>
+              {{ f.label }}
+              <span style="background:{{ f.countBg }}; color:{{ f.countColor }}; border-radius:20px; padding:1px 7px; font-family:'Space Mono'; font-size:10px; font-weight:700;">{{ f.count }}</span>
+            </span>
+          </sc-for>
+        </div>
+      </section>
+
+      <section style="max-width:1200px; margin:16px auto 0; padding:0 26px;">
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:10px;">
+          <div style="position:relative; flex:1; min-width:180px;">
+            <input data-focus-key="browsesearch" value="{{ queryVal }}" oninput="{{ onQuery }}" placeholder="Suche: Name, Thema, Veranstalter …" style="width:100%; box-sizing:border-box; font-family:'Hanken Grotesk'; font-size:14px; color:#181612; background:#FBF9F2; border:1.5px solid #181612; border-radius:11px; padding:10px 14px;">
+          </div>
+          <span onClick="{{ toggleFilters }}" style="display:inline-flex; align-items:center; gap:8px; background:{{ filtersBtnBg }}; color:{{ filtersBtnColor }}; border:1.5px solid #181612; border-radius:11px; padding:10px 15px; cursor:pointer; font-family:'Hanken Grotesk'; font-weight:700; font-size:13.5px;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 5h18M6 12h12M10 19h4"/></svg>{{ filtersToggleLabel }}<span style="background:#E0A52C; color:#181612; border-radius:20px; min-width:18px; text-align:center; padding:0 5px; font-family:'Space Mono'; font-size:10px; font-weight:700;">{{ activeCount }}</span></span>
+        </div>
+        <sc-if value="{{ filtersOpen }}" hint-placeholder-val="{{ false }}">
+          <div style="margin-top:12px; padding:14px; background:#FBF9F2; border:1.5px solid #181612; border-radius:14px; display:flex; flex-direction:column; gap:11px;">
+            <sc-for list="{{ filterGroups }}" as="g" hint-placeholder-count="6">
+              <div style="display:flex; flex-wrap:wrap; align-items:baseline; gap:8px;">
+                <span style="font-family:'Space Mono'; font-size:10px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:#8C8676; min-width:88px;">{{ g.label }}</span>
+                <sc-for list="{{ g.opts }}" as="o" hint-placeholder-count="4">
+                  <span onClick="{{ o.toggle }}" style="display:inline-flex; align-items:center; gap:6px; background:{{ o.chipBg }}; color:{{ o.chipColor }}; border:1.5px solid {{ o.chipBd }}; border-radius:8px; padding:5px 10px; cursor:pointer; font-family:'Hanken Grotesk'; font-weight:600; font-size:12.5px;">{{ o.label }}<span style="font-family:'Space Mono'; font-size:9.5px; opacity:0.6;">{{ o.count }}</span></span>
+                </sc-for>
+              </div>
+            </sc-for>
+          </div>
+        </sc-if>
+        <sc-if value="{{ hasActiveFilters }}" hint-placeholder-val="{{ false }}">
+          <div style="margin-top:11px; display:flex; flex-wrap:wrap; align-items:center; gap:7px;">
+            <sc-for list="{{ activeChips }}" as="ch" hint-placeholder-count="3">
+              <span onClick="{{ ch.remove }}" style="display:inline-flex; align-items:center; gap:6px; background:#181612; color:#F2EEE4; border-radius:20px; padding:4px 8px 4px 11px; cursor:pointer; font-family:'Hanken Grotesk'; font-weight:600; font-size:12px;">{{ ch.label }}<span style="font-family:'Space Mono'; font-size:12px;">✕</span></span>
+            </sc-for>
+            <span onClick="{{ clearFilters }}" style="font-family:'Hanken Grotesk'; font-weight:700; font-size:12px; color:#D8431F; cursor:pointer; text-decoration:underline;">Alle zurücksetzen</span>
+          </div>
+        </sc-if>
+      </section>
+
+      <section style="max-width:1200px; margin:20px auto 0; padding:0 26px;">
+        <sc-if value="{{ browseEmpty }}" hint-placeholder-val="{{ false }}">
+          <div style="text-align:center; padding:48px 20px; background:#FBF9F2; border:1.5px dashed rgba(24,22,18,0.3); border-radius:18px;">
+            <div style="font-family:'Bricolage Grotesque'; font-weight:800; font-size:22px;">Nichts gefunden</div>
+            <p style="font-family:'Hanken Grotesk'; font-size:14.5px; color:#6A6456; margin:8px 0 14px;">Andere Filter oder Suche probieren.</p>
+            <span onClick="{{ clearFilters }}" style="display:inline-block; font-family:'Hanken Grotesk'; font-weight:700; font-size:14px; color:#F2EEE4; background:#181612; border-radius:11px; padding:10px 17px; cursor:pointer;">Filter zurücksetzen</span>
+          </div>
+        </sc-if>
+        <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:20px;">
+          <sc-for list="{{ browseList }}" as="c" hint-placeholder-count="9">
+            <dc-import name="CompetitionCard" comp="{{ c }}" hint-size="100%,360px"></dc-import>
+          </sc-for>
+        </div>
+      </section>
+
+    </div>
+    </sc-if>
+
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1200,&quot;height&quot;:900}}">
+class Component extends DCLogic {
+  state = {
+    screen: 'landing',
+    quizStep: 0,
+    answers: { role:'beides', grade:null, age:null, bundesland:null, interests:['technik','wirtschaft','informatik'], hasProject:true, projectStage:'prototype', projectTypes:['Startup / Geschäftsmodell','Hardware / Prototyp','Sensorik / Messdaten','Wearable / Gerät am Körper'], outcomePrefs:['market','build','impact'], formatPrefs:['own_project','pitch'], modus:'egal', effort:2, region:'international', prizePrefs:['geld','mentoring','netzwerk'] },
+    quizDraft: null,
+    activeId: null,
+    prevScreen: 'landing',
+    savedIds: ['jufo','startupteens'],
+    phaseProgress: { jufo:1, startupteens:0 },
+    sortBy: 'match',
+    filterCat: 'alle',
+    browseFilter: 'alle',
+    facets: { frist:[], aufwand:[], modus:[], region:[], format:[], preis:[], zielgruppe:[], thema:[], kosten:[] },
+    query: '',
+    view: 'grid',
+    showWeak: false,
+    showIneligible: false,
+    hideVariants: true,
+    filtersOpen: false,
+    matchProgress: 0,
+    matchLabelIdx: 0,
+    expandedCards: []
+  };
+
+  CATS = {
+    forschung:  { short:'Forschung', label:'Forschung & MINT', color:'#2438D6', tint:'#E3E6FB' },
+    mathematik: { short:'Mathematik', label:'Mathematik', color:'#D8431F', tint:'#FBE3DC' },
+    informatik: { short:'Informatik', label:'Informatik & Tech', color:'#0F8A5F', tint:'#DBF0E7' },
+    wirtschaft: { short:'Wirtschaft', label:'Wirtschaft & Startup', color:'#B8801A', tint:'#F6EACB' },
+    sprache:    { short:'Sprache', label:'Sprache & Debatte', color:'#7A3CC9', tint:'#ECE0FA' },
+    gesellschaft:{ short:'Gesellschaft', label:'Gesellschaft & Wissen', color:'#C24E7A', tint:'#FADFE9' },
+    umwelt:     { short:'Umwelt', label:'Umwelt & Nachhaltigkeit', color:'#5E8C1E', tint:'#E8F2D6' },
+    kunst:      { short:'Kunst & Musik', label:'Kunst & Musik', color:'#1D9AA8', tint:'#D6F0F2' }
+  };
+
+  PROJECT_TYPES = [
+    { label:'Startup / Geschäftsmodell', tags:['startup','business_model','pitch','entrepreneurship'] },
+    { label:'Hardware / Prototyp', tags:['hardware','prototype','engineering'] },
+    { label:'Sensorik / Messdaten', tags:['sensor','data','hardware','experiment'] },
+    { label:'Wearable / Gerät am Körper', tags:['wearable','hardware','prototype','health'] },
+    { label:'App / Software', tags:['app','software','coding'] },
+    { label:'KI / Datenanalyse', tags:['ai','data','software'] },
+    { label:'Robotik / Automatisierung', tags:['robotics','automation','hardware','prototype'] },
+    { label:'Forschung / Experiment', tags:['research','experiment','science'] },
+    { label:'Gesundheit / Medizin', tags:['health','science','research'] },
+    { label:'Umwelt / Klima', tags:['sustainability','science','project'] },
+    { label:'Text / Debatte / Sprache', tags:['writing','debate','language','society'] },
+    { label:'Kreativ / Medien / Bühne', tags:['creative','media','art','music'] },
+    { label:'Mathe / Logik / Rätsel', tags:['math','logic','quiz','olympiad'] }
+  ];
+
+  STAGE_OPTIONS = [
+    { key:'idea', label:'Idee skizziert', sub:'Problem und Lösung sind grob klar', tags:['project','presentation','business_model'] },
+    { key:'prototype', label:'Prototyp / Experiment', sub:'etwas ist baubar oder testbar', tags:['prototype','hardware','experiment','project'] },
+    { key:'pilot', label:'Schon getestet', sub:'Feedback, Messdaten oder erste Nutzer', tags:['startup','business_model','data','prototype'] }
+  ];
+
+  OUTCOME_OPTIONS = [
+    { key:'market', label:'Markt & Pitch', sub:'Business, Kunden, Wachstum', tags:['startup','business_model','pitch'] },
+    { key:'build', label:'Bauen & Demo', sub:'Prototyp, Gerät, Technik', tags:['prototype','hardware','engineering'] },
+    { key:'research', label:'Beweisen & Forschen', sub:'Daten, Experiment, Methode', tags:['research','experiment','science','data'] },
+    { key:'impact', label:'Wirkung zeigen', sub:'Gesundheit, Klima, Gesellschaft', tags:['sustainability','health','society'] },
+    { key:'creative', label:'Erzählen & Gestalten', sub:'Medien, Bühne, Kunst', tags:['creative','media','art'] },
+    { key:'practice', label:'Knobeln & Lernen', sub:'Aufgaben, Quiz, Training', tags:['task_challenge','quiz','logic','low_barrier'] }
+  ];
+
+  FORMAT_OPTIONS = [
+    { key:'own_project', label:'Eigenes Projekt', sub:'einreichen und präsentieren', tags:['project','prototype','presentation'] },
+    { key:'pitch', label:'Pitch / Businessplan', sub:'Geschäftsidee erklären', tags:['startup','business_model','pitch'] },
+    { key:'tasks', label:'Aufgabenrunden', sub:'lösen, programmieren, knobeln', tags:['task_challenge','logic','coding','math'] },
+    { key:'olympiad', label:'Olympiade / Auswahl', sub:'mehrstufig bis national oder international', tags:['olympiad','multi_round','international_stage'] },
+    { key:'quiz', label:'Kurzer Einstieg', sub:'niedrige Hürde, schnell testen', tags:['quiz','low_barrier'] },
+    { key:'camp', label:'Coaching / Finale', sub:'Feedback, Mentoring, Netzwerk', tags:['presentation','team'] }
+  ];
+
+  COMPS = [
+    { id:'jufo', name:'Jugend forscht', org:'Stiftung Jugend forscht e.V.', cat:'forschung', tags:['forschung','experiment','mint','projekt'], modus:['solo','team'], effort:3, region:'de', audience:['schueler','studis'], modusLabel:'Solo / Team', effortLabel:'Hoch', regionLabel:'Bundesweit', gradeLabel:'15–21 J. (jünger: „Schüler experimentieren“)', audienceLabel:'Schüler:innen, Azubis, Studis (1. Jahr)', prize:{ label:'Geld, Praktika & Reisen', types:['geld','praktikum','reise'] }, deadlineLabel:'30. November', daysLeft:34, format:'Eigenes Forschungsprojekt + Stand vor der Jury', website:'jugend-forscht.de', blurb:'Deutschlands bekanntester Nachwuchs­wettbewerb für MINT. Du forschst an einer eigenen Fragestellung und präsentierst dein Projekt einer Fachjury — von der Region bis zum Bundesfinale.', funnel:[ {name:'Regionalwettbewerb', shortName:'Regional', count:9500, label:'~9.500 Projekte', note:'bundesweit in ~80 Regionen'}, {name:'Landeswettbewerb', shortName:'Land', count:1100, label:'~1.100 Projekte', note:'Regionalsieger je Fachgebiet'}, {name:'Bundesfinale', shortName:'Bund', count:180, label:'~180 Projekte', note:'Landessieger treten an'} ] },
+    { id:'matheo', name:'Mathematik-Olympiade', org:'Mathematik-Olympiaden e.V.', cat:'mathematik', tags:['mathe','knobeln','olympiade','beweise'], modus:['solo'], effort:2, region:'de', audience:['schueler'], modusLabel:'Solo', effortLabel:'Mittel', regionLabel:'Bundesweit', gradeLabel:'Klassen 3–13', audienceLabel:'Schüler:innen aller Schulformen', prize:{ label:'Urkunden, Geld- & Sachpreise', types:['geld','sachpreis','stipendium'] }, deadlineLabel:'Regionalrunde · November', daysLeft:28, format:'Vier Runden mit Klausuren', website:'mathematik-olympiaden.de', blurb:'Knifflige Beweis- und Knobelaufgaben über vier Runden hinweg. Du startest in der Schule und kannst dich bis zur Bundesrunde durcharbeiten — ein Klassiker für Mathe-Fans.', funnel:[ {name:'Schulrunde', shortName:'Schule', count:180000, label:'~180.000', note:'an teilnehmenden Schulen'}, {name:'Regionalrunde', shortName:'Region', count:22000, label:'~22.000', note:'Kreis-/Stadtebene'}, {name:'Landesrunde', shortName:'Land', count:3200, label:'~3.200', note:'Beste je Bundesland'}, {name:'Bundesrunde', shortName:'Bund', count:200, label:'~200', note:'das nationale Finale'} ] },
+    { id:'bwm', name:'Bundeswettbewerb Mathematik', org:'Bildung & Begabung', cat:'mathematik', tags:['mathe','beweise','anspruchsvoll','tüfteln'], modus:['solo','team'], effort:3, region:'de', audience:['schueler','studis'], modusLabel:'Solo (R1 auch Gruppe)', effortLabel:'Hoch', regionLabel:'Bundesweit', gradeLabel:'Oberstufe bis ~21 J.', audienceLabel:'Schüler:innen der Sekundarstufe II', prize:{ label:'Geldpreise + Studienstiftung', types:['geld','stipendium'] }, deadlineLabel:'1. März', daysLeft:124, format:'3 Runden: 2 Hausaufgaben-Runden + Kolloquium', website:'mathe-wettbewerbe.de', blurb:'Anspruchsvolle Beweisaufgaben für echte Mathe-Köpfe. Bundessieger:innen werden oft in die Studienstiftung aufgenommen — ein Türöffner für die akademische Laufbahn.', funnel:[ {name:'Runde 1', shortName:'R1', count:1300, label:'~1.300', note:'Hausaufgaben-Runde'}, {name:'Runde 2', shortName:'R2', count:200, label:'~200', note:'anspruchsvollere Aufgaben'}, {name:'Kolloquium', shortName:'Final', count:70, label:'~70', note:'Fachgespräch um den Sieg'} ] },
+    { id:'startupteens', name:'STARTUP TEENS', org:'STARTUP TEENS gGmbH', cat:'wirtschaft', tags:['startup','business','pitch','gründen','idee'], modus:['team'], effort:2, region:'de', audience:['schueler','studis'], modusLabel:'Team', effortLabel:'Mittel', regionLabel:'Bundesweit', gradeLabel:'14–21 J.', audienceLabel:'Jugendliche von 14 bis 21', prize:{ label:'bis 10.000 € + Mentoring', types:['geld','mentoring','netzwerk'] }, deadlineLabel:'15. Juni', daysLeft:9, format:'Pitch-Konzept → Bootcamp → Live-Finale', website:'startupteens.de', blurb:'Deine Business-Idee, ein Pitch und Mentor:innen aus echten Unternehmen. Reicht euer Konzept als Team ein, kommt ins Bootcamp und pitcht im Bundesfinale um Preisgelder.', funnel:[ {name:'Bewerbungen', shortName:'Pitch', count:1200, label:'~1.200 Teams', note:'Konzept & Video'}, {name:'Bootcamp', shortName:'Camp', count:60, label:'~60 Teams', note:'Mentoring & Feinschliff'}, {name:'Bundesfinale', shortName:'Final', count:8, label:'8 Kategorie-Sieger', note:'Live-Pitch auf der Bühne'} ] },
+    { id:'bwinf', name:'Bundeswettbewerb Informatik', org:'BWINF', cat:'informatik', tags:['programmieren','algorithmen','informatik','coding'], modus:['solo','team'], effort:3, region:'de', audience:['schueler'], modusLabel:'Solo (R1 auch Gruppe)', effortLabel:'Hoch', regionLabel:'Bundesweit → IOI', gradeLabel:'bis 21 J., vor dem Studium', audienceLabel:'Schüler:innen & Auszubildende', prize:{ label:'Geld, Studienstiftung, IOI-Ticket', types:['geld','stipendium','reise'] }, deadlineLabel:'1. September', daysLeft:75, format:'3 Runden, Endrunde als Kolloquium', website:'bwinf.de', blurb:'Algorithmisches Denken auf höchstem Niveau. Über drei Runden qualifizierst du dich potenziell bis zur Internationalen Informatik-Olympiade (IOI).', funnel:[ {name:'Runde 1', shortName:'R1', count:3500, label:'~3.500', note:'Aufgaben für zu Hause'}, {name:'Runde 2', shortName:'R2', count:900, label:'~900', note:'eigenständige Lösungen'}, {name:'Endrunde', shortName:'Final', count:30, label:'~30', note:'Kolloquium, Tor zur IOI'} ] },
+    { id:'biber', name:'Informatik-Biber', org:'BWINF', cat:'informatik', tags:['logik','informatik','einsteiger','quiz'], modus:['solo','team'], effort:1, region:'de', audience:['schueler'], modusLabel:'Solo / 2er-Team', effortLabel:'Niedrig', regionLabel:'Bundesweit', gradeLabel:'Klassen 3–13', audienceLabel:'Schüler:innen aller Stufen', prize:{ label:'Sachpreise & Urkunden', types:['sachpreis'] }, deadlineLabel:'Aktionswoche · November', daysLeft:21, format:'Online-Quiz, eine Runde (~40 Min.)', website:'bwinf.de/biber', blurb:'Der niederschwellige Einstieg in die Informatik — ganz ohne Programmieren. Knifflige Logikfragen im Online-Quiz, perfekt zum Reinschnuppern.', funnel:[ {name:'Teilnahme', shortName:'Quiz', count:430000, label:'~430.000', note:'an tausenden Schulen'}, {name:'Auszeichnungen', shortName:'Preis', count:9000, label:'~9.000', note:'1. & 2. Preise'} ] },
+    { id:'kaenguru', name:'Känguru der Mathematik', org:'Känguru e.V. / HU Berlin', cat:'mathematik', tags:['mathe','spaß','multiple-choice','einsteiger'], modus:['solo'], effort:1, region:'de', audience:['schueler'], modusLabel:'Solo', effortLabel:'Niedrig', regionLabel:'Bundesweit', gradeLabel:'Klassen 3–13', audienceLabel:'Schüler:innen aller Stufen', prize:{ label:'Preise, Bücher & „weitester Sprung“', types:['sachpreis'] }, deadlineLabel:'3. Donnerstag im März', daysLeft:130, format:'Ein Tag, 24 Multiple-Choice-Aufgaben', website:'mathe-kaenguru.de', blurb:'Ein Vormittag voller cleverer Knobelaufgaben mit Spaßfaktor. Kein Druck, kein Finale — dafür Preise für die besten und den „weitesten Sprung“.', funnel:[ {name:'Teilnahme', shortName:'Tag', count:850000, label:'~850.000', note:'zeitgleich bundesweit'}, {name:'Preisträger:innen', shortName:'Preis', count:9000, label:'~9.000', note:'beste je Klassenstufe'} ] },
+    { id:'jgruendet', name:'Jugend gründet', org:'Steinbeis / BMBF', cat:'wirtschaft', tags:['business','gründen','planspiel','wirtschaft'], modus:['solo','team'], effort:2, region:'de', audience:['schueler','studis'], modusLabel:'Solo / Team', effortLabel:'Mittel', regionLabel:'Bundesweit', gradeLabel:'ab 16 bis 24 J.', audienceLabel:'Schüler:innen, Azubis & Studis', prize:{ label:'Reisen (z. B. Silicon Valley)', types:['reise','sachpreis'] }, deadlineLabel:'30. November', daysLeft:34, format:'Businessplan → Planspiel-Simulation → Finale', website:'jugend-gruendet.de', blurb:'Erst Businessplan, dann ein virtuelles Unternehmen durch ein Planspiel steuern. Die Besten gewinnen Reisen ins internationale Startup-Ökosystem.', funnel:[ {name:'Businessplan', shortName:'Plan', count:1500, label:'~1.500', note:'Online-Einreichung'}, {name:'Planspiel', shortName:'Spiel', count:700, label:'~700', note:'Unternehmens-Simulation'}, {name:'Bundesfinale', shortName:'Final', count:10, label:'Top 10', note:'Pitch um die Hauptpreise'} ] },
+    { id:'eucys', name:'EUCYS – EU Contest for Young Scientists', org:'Europäische Kommission', cat:'forschung', tags:['forschung','europa','wissenschaft','projekt'], modus:['solo','team'], effort:3, region:'eu', audience:['schueler','studis'], modusLabel:'Solo / Team (≤3)', effortLabel:'Hoch', regionLabel:'EU-weit', gradeLabel:'14–20 J.', audienceLabel:'Junge Forschende aus ganz Europa', prize:{ label:'Geldpreise + EU-Bühne', types:['geld','reise','netzwerk'] }, deadlineLabel:'über nat. Wettbewerb', daysLeft:34, format:'Nationale Qualifikation → Europäisches Finale', website:'eucys.eu', blurb:'Die europäische Königsklasse für junge Forschende. Wer national überzeugt (z. B. via Jugend forscht), vertritt sein Land im großen EU-Finale.', funnel:[ {name:'Nationale Quali', shortName:'National', count:7000, label:'~7.000', note:'über nationale Wettbewerbe'}, {name:'EU-Finale', shortName:'EU', count:130, label:'~130 Projekte', note:'aus ~38 Ländern'}, {name:'Hauptpreise', shortName:'Top', count:9, label:'Top 9', note:'1.–3. Preis je dreifach'} ] },
+    { id:'debattiert', name:'Jugend debattiert', org:'Hertie-Stiftung u. a.', cat:'sprache', tags:['debatte','rhetorik','politik','sprache'], modus:['solo'], effort:2, region:'de', audience:['schueler'], modusLabel:'Solo', effortLabel:'Mittel', regionLabel:'Bundesweit', gradeLabel:'Klassen 8–13 (zwei Altersgruppen)', audienceLabel:'Schüler:innen der Sek. I & II', prize:{ label:'Seminare, Geldpreise, Reisen', types:['geld','reise','netzwerk'] }, deadlineLabel:'Schulrunde · Winter', daysLeft:46, format:'Debatten über vier Ebenen', website:'jugend-debattiert.de', blurb:'Pro und Contra zu echten Streitfragen — strukturiert, fair, auf den Punkt. Trainiert Rhetorik und Haltung von der Schule bis zum Bundesfinale.', funnel:[ {name:'Schulwettbewerb', shortName:'Schule', count:200000, label:'~200.000', note:'an ~1.400 Schulen'}, {name:'Regional', shortName:'Region', count:7000, label:'~7.000', note:'Verbünde von Schulen'}, {name:'Landeswettbewerb', shortName:'Land', count:800, label:'~800', note:'Landesfinalist:innen'}, {name:'Bundeswettbewerb', shortName:'Bund', count:32, label:'~32', note:'das große Finale in Berlin'} ] },
+    { id:'buw', name:'Bundesumweltwettbewerb', org:'IPN, Universität Kiel', cat:'umwelt', tags:['umwelt','nachhaltigkeit','projekt','forschung'], modus:['solo','team'], effort:3, region:'de', audience:['schueler','studis'], modusLabel:'Solo / Team', effortLabel:'Hoch', regionLabel:'Bundesweit', gradeLabel:'10–20 J. (zwei Altersgruppen)', audienceLabel:'Schüler:innen, Azubis & Studis', prize:{ label:'Geldpreise + Akademie', types:['geld','netzwerk'] }, deadlineLabel:'15. März', daysLeft:138, format:'Eigenes Umweltprojekt einreichen → Jury', website:'buw.uni-kiel.de', blurb:'„Vom Wissen zum Handeln“: Du bearbeitest ein selbst gewähltes Umweltproblem mit echter Wirkung. Preisträger:innen kommen zur Akademie zusammen.', funnel:[ {name:'Einreichungen', shortName:'Projekt', count:600, label:'~600 Projekte', note:'aus ganz Deutschland'}, {name:'Preisträger:innen', shortName:'Preis', count:40, label:'~40', note:'plus Akademie-Einladung'} ] },
+    { id:'fremdsprachen', name:'Bundeswettbewerb Fremdsprachen', org:'Bildung & Begabung', cat:'sprache', tags:['sprachen','fremdsprache','kreativ','sprache'], modus:['solo','team'], effort:2, region:'de', audience:['schueler'], modusLabel:'Solo / Team', effortLabel:'Mittel', regionLabel:'Bundesweit', gradeLabel:'Klassen 6–13', audienceLabel:'Schüler:innen mit Sprachenliebe', prize:{ label:'Preise, Sprachreisen, Stiftung', types:['reise','stipendium','sachpreis'] }, deadlineLabel:'Anmeldung · Oktober', daysLeft:14, format:'Einzel- oder Team-Wettbewerb, Sprachenturnier', website:'bundeswettbewerb-fremdsprachen.de', blurb:'Kreativ mit Sprachen jonglieren — vom Hörverstehen bis zum selbst gedrehten Sketch. Solo oder im Team, über mehrere Fremdsprachen hinweg.', funnel:[ {name:'Einsendungen', shortName:'Start', count:15000, label:'~15.000', note:'Einzel & Teams'}, {name:'Landessieger', shortName:'Land', count:600, label:'~600', note:'beste je Bundesland'}, {name:'Bundesfinale', shortName:'Bund', count:60, label:'~60', note:'Sprachenturnier'} ] },
+    { id:'diercke', name:'Diercke WISSEN', org:'Westermann / DGfG', cat:'gesellschaft', tags:['geographie','wissen','quiz','gesellschaft'], modus:['solo'], effort:1, region:'de', audience:['schueler'], modusLabel:'Solo', effortLabel:'Niedrig', regionLabel:'Bundesweit', gradeLabel:'Klassen 5–10', audienceLabel:'Schüler:innen der Sekundarstufe I', prize:{ label:'Reisen & Sachpreise', types:['reise','sachpreis'] }, deadlineLabel:'Schulentscheid · Januar', daysLeft:88, format:'Geographie-Quiz über mehrere Ebenen', website:'diercke.de/wissen', blurb:'Deutschlands größter Geographie-Wettbewerb. Von der Klasse über die Schule bis zum Bundesfinale — Allgemeinwissen, das Spaß macht.', funnel:[ {name:'Klassensieger', shortName:'Klasse', count:300000, label:'~300.000', note:'an teilnehmenden Schulen'}, {name:'Schulsieger', shortName:'Schule', count:3000, label:'~3.000', note:'je eine:r pro Schule'}, {name:'Bundesfinale', shortName:'Bund', count:16, label:'16', note:'Landessieger je Bundesland'} ] },
+    { id:'musiziert', name:'Jugend musiziert', org:'Deutscher Musikrat', cat:'kunst', tags:['musik','instrument','bühne','kunst'], modus:['solo','team'], effort:3, region:'de', audience:['schueler','studis'], modusLabel:'Solo / Ensemble', effortLabel:'Hoch', regionLabel:'Bundesweit', gradeLabel:'Altersgruppen ab ~6 J.', audienceLabel:'Musizierende Kinder & Jugendliche', prize:{ label:'Preise, Förderung, Konzerte', types:['sachpreis','stipendium','netzwerk'] }, deadlineLabel:'Anmeldung · November', daysLeft:28, format:'Regional → Landes → Bundeswettbewerb', website:'jugend-musiziert.org', blurb:'Die große Bühne für junge Musiker:innen. Solo oder im Ensemble spielst du dich von der Region bis zum Bundeswettbewerb — mit Förderpreisen und Konzerten.', funnel:[ {name:'Regionalwettbewerb', shortName:'Regional', count:20000, label:'~20.000', note:'Teilnahmen bundesweit'}, {name:'Landeswettbewerb', shortName:'Land', count:9000, label:'~9.000', note:'Weiterleitungen'}, {name:'Bundeswettbewerb', shortName:'Bund', count:2500, label:'~2.500', note:'die nationale Spitze'} ] },
+    { id:'b_at_school', name:'business@school', org:'Boston Consulting Group', cat:'wirtschaft', tags:['business','analyse','schule','wirtschaft'], modus:['team'], effort:3, region:'de', audience:['schueler'], modusLabel:'Team', effortLabel:'Hoch', regionLabel:'Bundesweit → Europa', gradeLabel:'Oberstufe', audienceLabel:'Schüler:innen der Sekundarstufe II', prize:{ label:'Europafinale + Netzwerk', types:['reise','netzwerk'] }, deadlineLabel:'Schuljahresstart', daysLeft:60, format:'Drei Projektphasen über ein Schuljahr', website:'business-at-school.net', blurb:'Ein Schuljahr lang Wirtschaft zum Anfassen: erst Konzerne analysieren, dann eine Branche, schließlich die eigene Geschäftsidee — begleitet von BCG-Mentor:innen.', funnel:[ {name:'Schulteams', shortName:'Schule', count:1500, label:'~1.500 Schüler', note:'an Partnerschulen'}, {name:'Regionalentscheide', shortName:'Region', count:300, label:'~300', note:'beste Teams je Region'}, {name:'Europafinale', shortName:'Europa', count:10, label:'Top 10', note:'länderübergreifend'} ] }
+  ];
+
+  SCAN_LABELS = ['Lese dein Profil…','Baue deine Match-DNA…','Gleiche Bausteine und Reifegrad ab…','Prüfe Format, Aufwand & Zulassung…','Bewerte Pitch, Projekt und Aufgabenlogik…','Sortiere deine Treffer…'];
+  QUIZ_STEPS = 7;
+
+  ensureKeyListener(){ if(typeof window==='undefined') return; if(!this._keyHandler) this._keyHandler=(e)=>this.handleKey(e); if(!this._keysOn){ window.addEventListener('keydown', this._keyHandler); this._keysOn=true; } }
+  componentDidMount(){ this.ensureKeyListener(); }
+  componentWillUnmount(){ if(this._mt) clearInterval(this._mt); if(this._mtTo) clearTimeout(this._mtTo); if(this._keyHandler&&typeof window!=='undefined') window.removeEventListener('keydown', this._keyHandler); }
+
+  hash(s){ let h=0; for(let i=0;i<s.length;i++){ h=(h*31+s.charCodeAt(i))>>>0; } return h; }
+  clamp(v,a,b){ return Math.max(a,Math.min(b,v)); }
+  scoreColor(s){ return s>=85?'#1F8A5B':s>=72?'#2438D6':s>=58?'#B8801A':'#9A8F7A'; }
+  matchWord(s){ return s>=90?'Top-Treffer':s>=80?'Starker Match':s>=70?'Guter Match':s>=60?'Solider Match':'Randständig'; }
+  prizeWord(t){ return ({geld:'Geldpreise',reise:'Reisen',stipendium:'Stipendien',mentoring:'Mentoring',netzwerk:'Netzwerk',praktikum:'Praktika',sachpreis:'Sachpreise'})[t]||t; }
+  tokenWord(t){ return ({startup:'Startup',business_model:'Businessplan',business_general:'Wirtschaft',pitch:'Pitch',entrepreneurship:'Gründen',finance:'Finanzen',simulation:'Planspiel',hardware:'Hardware',sensor:'Sensorik',wearable:'Wearable',prototype:'Prototyp',engineering:'Technik',robotics:'Robotik',automation:'Automatisierung',app:'App',software:'Software',coding:'Programmieren',ai:'KI',data:'Daten',research:'Forschung',experiment:'Experiment',science:'Naturwissenschaft',health:'Gesundheit',sustainability:'Umwelt',writing:'Text',debate:'Debatte',language:'Sprache',creative:'Kreativ',media:'Medien',art:'Kunst',music:'Musik',math:'Mathe',logic:'Logik',quiz:'Quiz',olympiad:'Olympiade',project:'Projekt',presentation:'Präsentation',task_challenge:'Aufgabenrunde',multi_round:'mehrstufig',international_stage:'internationale Bühne',low_barrier:'Einstieg'})[t]||t; }
+  projectTags(types){ const m={}; this.PROJECT_TYPES.forEach(p=>{m[p.label]=p.tags;}); const seen={}; const out=[]; (types||[]).forEach(t=>{ (m[t]||[]).forEach(x=>{ if(!seen[x]){ seen[x]=true; out.push(x); } }); }); return out; }
+  optionTags(options, selected){ const seen={}; const out=[]; (selected||[]).forEach(k=>{ const o=options.find(x=>x.key===k); (o&&o.tags||[]).forEach(t=>{ if(!seen[t]){ seen[t]=true; out.push(t); } }); }); return out; }
+  profileTags(a){
+    const seen={}; const out=[];
+    const add=(arr)=>{ (arr||[]).forEach(t=>{ if(!seen[t]){ seen[t]=true; out.push(t); } }); };
+    add(this.projectTags(a.projectTypes));
+    const stage=this.STAGE_OPTIONS.find(o=>o.key===a.projectStage);
+    if(a.hasProject && stage) add(stage.tags);
+    if(!a.hasProject) add(['low_barrier','task_challenge','quiz']);
+    add(this.optionTags(this.OUTCOME_OPTIONS,a.outcomePrefs));
+    add(this.optionTags(this.FORMAT_OPTIONS,a.formatPrefs));
+    return out;
+  }
+  projectFit(c,a){
+    const want=this.profileTags(a);
+    const weights=c.fitWeights||{};
+    let raw=0; let strong=0; const hits=[];
+    want.forEach(t=>{ const w=weights[t]||0; if(w>0){ raw+=w>=4?Math.min(5,w):w*0.25; if(w>=4) strong++; if(w>=4) hits.push(t); } });
+    const direct=Math.min(30, Math.round(raw*1.45 + strong*2));
+    return { want, hits:hits.slice(0,6), points:direct };
+  }
+
+  FORMAT_FACET = { own_project:'projekt', pitch:'pitch', tasks:'aufgaben', olympiad:'olympiade', quiz:'quiz', camp:'camp' };
+  FORMAT_ADJ = { aufgaben:{olympiade:0.6,quiz:0.5}, olympiade:{aufgaben:0.6}, quiz:{aufgaben:0.5,recherche:0.3}, pitch:{planspiel:0.6,praesentation:0.4}, projekt:{praesentation:0.4,experiment:0.5,recherche:0.4}, camp:{} };
+  OUTCOME_TOKENS = { market:['startup','business_model','pitch'], build:['prototype','hardware','engineering','robotics'], research:['research','experiment','science','data'], impact:['sustainability','health','society'], creative:['creative','media','art','music'], practice:['task_challenge','quiz','low_barrier','logic'] };
+  STAGE_LEVEL = { keine_idee:0, idee:1, konzept:2, prototyp:3, pilot:4 };
+  STAGE_FROM_ANSWER = { idea:1, prototype:3, pilot:4 };
+
+  axisDims(c,a){
+    const fw=c.fitWeights||{}; const f=c.facets||{};
+    const fwMax=(arr)=>{ let m=0; (arr||[]).forEach(t=>{ const v=fw[t]||0; if(v>m) m=v; }); return m; };
+    const dims=[];
+    const push=(key,baseWeight,weight,score,extra)=>{ if(score==null) return; if(!(extra&&extra.mod) && weight<=0) return; dims.push(Object.assign({key,baseWeight,weight,score,contrib:baseWeight*weight*score},extra||{})); };
+
+    const projTokens=this.projectTags(a.projectTypes);
+    const themeVals=[]; const themeHits=[];
+    (a.interests||[]).forEach(k=>{ themeVals.push(c.cat===k?0.7:0); });
+    projTokens.forEach(t=>{ themeVals.push((fw[t]||0)/5); if((fw[t]||0)>=3) themeHits.push(t); });
+    if(themeVals.length){
+      const mx=Math.max.apply(null,themeVals); const mean=themeVals.reduce((s,v)=>s+v,0)/themeVals.length;
+      const wThema=Math.min(1,((a.interests||[]).length+(a.projectTypes||[]).length)/3);
+      push('thema',1.4,wThema,0.6*mx+0.4*mean,{hits:themeHits, catMatch:(a.interests||[]).includes(c.cat)});
+    }
+    const fmts=f.formate||[]; const F=(a.formatPrefs||[]);
+    if(F.length){
+      let best=0, bestKey=null;
+      F.forEach(k=>{ const tgt=this.FORMAT_FACET[k]; if(!tgt) return; let s=0; if(fmts.indexOf(tgt)>=0) s=1; else { const adj=this.FORMAT_ADJ[tgt]||{}; Object.keys(adj).forEach(o=>{ if(fmts.indexOf(o)>=0 && adj[o]>s) s=adj[o]; }); } if(s>best){ best=s; bestKey=k; } });
+      push('format',0.8,Math.min(1,F.length/2),best,{fmtKey:bestKey});
+    }
+    const O=(a.outcomePrefs||[]);
+    if(O.length){ let best=0,bestKey=null; O.forEach(k=>{ const s=fwMax(this.OUTCOME_TOKENS[k]||[])/5; if(s>best){ best=s; bestKey=k; } }); push('ziel',0.8,Math.min(1,O.length/2),best,{outKey:bestKey}); }
+    const userLevel=a.hasProject?(this.STAGE_FROM_ANSWER[a.projectStage]!=null?this.STAGE_FROM_ANSWER[a.projectStage]:null):0;
+    const compLv=(f.reifegrad||[]).map(r=>this.STAGE_LEVEL[r]).filter(v=>v!=null);
+    if(userLevel!=null && compLv.length){
+      let s; if(compLv.indexOf(userLevel)>=0) s=1; else { const d=Math.min.apply(null,compLv.map(v=>Math.abs(v-userLevel))); s=({0:1,1:0.6,2:0.3})[d]; if(s==null) s=0; }
+      push('reifegrad',0.6,(a.hasProject&&a.projectStage)?1:0.3,s);
+    }
+    if(a.effort!=null && f.aufwandStufe!=null){ const cs=f.aufwandStufe; push('aufwand',0,1,cs<=a.effort?1:Math.max(0,1-0.4*(cs-a.effort)),{mod:true,modBase:0.15}); }
+    if(a.modus && a.modus!=='egal'){ push('modus',0,1,(c.modus||[]).indexOf(a.modus)>=0?1:0.3,{mod:true,modBase:0.10}); }
+    if(a.region){ let s; if(a.region==='international') s=(c.region==='international')?1:(c.region==='eu'?0.85:0.5); else s=(c.region==='de')?1:0.75; push('region',0,1,s,{mod:true,modBase:0.10}); }
+    return dims;
+  }
+  fitScore(c,a){
+    const dims=this.axisDims(c,a);
+    let num=0,den=0,modF=1;
+    dims.forEach(d=>{ if(d.mod){ modF*=(1-d.modBase*(1-d.score)); } else { num+=d.baseWeight*d.weight*d.score; den+=d.baseWeight*d.weight; } });
+    let core;
+    if(den>0) core=num/den;
+    else { const cs=(c.facets&&c.facets.aufwandStufe)||2; const dl=c.nextDeadline; const open=(dl&&dl.daysLeft!=null&&dl.daysLeft>0&&dl.daysLeft<=120)?1:0.45; core=Math.min(0.5, 0.5*(cs<=1?1:cs===2?0.7:0.45)+0.5*open); }
+    const fit=Math.max(0,Math.min(1,core*modF));
+    const themaDim=dims.find(d=>d.key==='thema');
+    return { fit, dims, hits:(themaDim&&themaDim.hits)||[] };
+  }
+  scoreMap(a){
+    if(this._sm && this._sm.a===a) return this._sm.map;
+    const map={};
+    this.COMPS.forEach(c=>{ const r=this.fitScore(c,a); map[c.id]={ raw:r.fit, rel:r.fit, tier:this.tierForFit(r.fit), hits:r.hits, eligible:true }; });
+    this._sm={a, map};
+    return map;
+  }
+  tierForFit(fit){
+    if(fit>=0.74) return 'top';
+    if(fit>=0.58) return 'stark';
+    if(fit>=0.42) return 'solide';
+    if(fit>=0.26) return 'moeglich';
+    return 'schwach';
+  }
+  tierWord(t){ return ({top:'Top-Treffer',stark:'Starker Match',solide:'Solider Match',moeglich:'Eher Randtreffer',schwach:'Kaum Passung'})[t]||'—'; }
+  tierColor(t){ return ({top:'#1F8A5B',stark:'#2438D6',solide:'#B8801A',moeglich:'#9A8F7A',schwach:'#B0A89A'})[t]||'#9A8F7A'; }
+  tierRank(t){ return ({top:0,stark:1,solide:2,moeglich:3,schwach:4})[t]; }
+  computeScore(c,a){ return Math.round(this.fitScore(c,a).fit*100); }
+
+  facetNum(v){ return (v===''||v==null)?null:Number(v); }
+  userAge(a){ if(a.age!=null) return a.age; if(a.grade!=null) return a.grade+6; return null; }
+  canonBL(s){ if(!s) return null; let x=String(s).toLowerCase().trim().replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss'); const map={nrw:'nordrhein-westfalen',bw:'baden-wuerttemberg',sh:'schleswig-holstein',rlp:'rheinland-pfalz',mv:'mecklenburg-vorpommern',sa:'sachsen-anhalt'}; if(map[x]) return map[x]; return x.replace(/\s+/g,'-'); }
+  audienceGateReason(c){
+    const aud=c.audience||[];
+    const labels=[];
+    if(aud.includes('schueler')) labels.push('Schüler:innen');
+    if(aud.includes('studis')) labels.push('Studierende / junge Erwachsene');
+    return labels.length ? 'Nur für '+labels.join(' / ') : 'Andere Zielgruppe';
+  }
+  eligibility(c,a){
+    const reasons=[]; const f=c.facets||{};
+    if(a.role && a.role!=='beides'){
+      const aud=c.audience||[];
+      if(aud.length && !aud.includes(a.role)) reasons.push(this.audienceGateReason(c));
+    }
+    const kMin=this.facetNum(f.klasseVon), kMax=this.facetNum(f.klasseBis);
+    const aMin=this.facetNum(f.alterVon), aMax=this.facetNum(f.alterBis);
+    const hasK=(kMin!=null||kMax!=null), hasA=(aMin!=null||aMax!=null);
+    if(hasK && reasons.length===0){
+      let g=null, T=0;
+      if(a.grade!=null){ g=a.grade; T=0; }
+      else if(a.age!=null){ g=a.age-6; T=1; }
+      if(g!=null){
+        if(kMin!=null && g < kMin - T) reasons.push('Erst ab Klasse '+kMin);
+        else if(kMax!=null && g > kMax + T) reasons.push('Nur bis Klasse '+kMax);
+      }
+    }
+    if(hasA && reasons.length===0){
+      let ag=null, T=0;
+      if(a.age!=null){ ag=a.age; T=0; }
+      else if(a.grade!=null){ ag=a.grade+6; T=1; }
+      if(ag!=null){
+        if(aMin!=null && ag < aMin - T) reasons.push('Erst ab '+aMin+' Jahren');
+        else if(aMax!=null && ag > aMax + T) reasons.push('Nur bis '+aMax+' Jahre');
+      }
+    }
+    if(!hasK && !hasA && reasons.length===0){
+      const ua=this.userAge(a);
+      if(ua!=null){
+        const band={grundschule:[6,10],sek1:[10,16],sek2:[15,19],oberstufe:[15,19],studium:[18,99],azubi:[16,99]};
+        let bMin=null,bMax=null; (f.zielgruppe||[]).forEach(z=>{ const b=band[z]; if(b){ bMin=(bMin==null?b[0]:Math.min(bMin,b[0])); bMax=(bMax==null?b[1]:Math.max(bMax,b[1])); } });
+        const T=1;
+        if(bMin!=null && ua < bMin - T) reasons.push('Erst ab '+bMin+' Jahren');
+        else if(bMax!=null && ua > bMax + T) reasons.push('Nur bis '+bMax+' Jahre');
+      }
+    }
+    if(f.regionScope==='regional' && reasons.length===0){
+      const cb=this.canonBL(f.bundesland), ub=this.canonBL(a.bundesland);
+      if(cb && ub && cb!==ub) reasons.push('Nur in '+(f.bundesland||'einer anderen Region'));
+    }
+    return { eligible: reasons.length===0, reasons };
+  }
+
+  fmtLabelFor(k){ const o=this.FORMAT_OPTIONS.find(o=>o.key===k); return o?o.label:k; }
+  outLabelFor(k){ const o=this.OUTCOME_OPTIONS.find(o=>o.key===k); return o?o.label:k; }
+  reasons(c,a){
+    const r=[]; const cm=this.CATS[c.cat];
+    const dims=this.axisDims(c,a); const by={}; dims.forEach(d=>{ by[d.key]=d; });
+    const core=dims.filter(d=>!d.mod).slice().sort((x,y)=>y.contrib-x.contrib);
+    core.forEach(d=>{
+      if(d.score<0.6) return;
+      if(d.key==='thema'){ if(d.catMatch) r.push('Direkt in deinem Feld „'+cm.short+'“.'); else if((d.hits||[]).length) r.push('Trifft deine Bausteine: '+d.hits.slice(0,4).map(t=>this.tokenWord(t)).join(', ')+'.'); else r.push('Passt zu deinen Interessen.'); }
+      else if(d.key==='format') r.push('Format passt: '+this.fmtLabelFor(d.fmtKey)+'.');
+      else if(d.key==='ziel') r.push('Zahlt auf dein Ziel „'+this.outLabelFor(d.outKey)+'“ ein.');
+      else if(d.key==='reifegrad') r.push('Passt zum Reifegrad deiner Idee.');
+    });
+    const auf=by['aufwand']; if(auf){ r.push(auf.score>=1?('Aufwand „'+c.effortLabel+'“ passt zu deiner Zeit.'):'Etwas mehr Einsatz als geplant — aber machbar.'); }
+    if(a.modus && a.modus!=='egal' && (c.modus||[]).indexOf(a.modus)>=0) r.push('Lässt sich '+(a.modus==='team'?'im Team':'solo')+' angehen.');
+    if(a.prizePrefs && a.prizePrefs.length){ const ov=(c.prize.types||[]).filter(t=>a.prizePrefs.includes(t)); if(ov.length) r.push('Bietet '+ov.map(t=>this.prizeWord(t)).join(' & ')+' — was du suchst.'); }
+    return r.slice(0,4);
+  }
+  topReason(c,a){
+    const cm=this.CATS[c.cat];
+    const core=this.axisDims(c,a).filter(d=>!d.mod && d.score>=0.6).sort((x,y)=>y.contrib-x.contrib);
+    if(core.length){ const d=core[0];
+      if(d.key==='thema') return d.catMatch?('Dein Feld: '+cm.short):(((d.hits||[]).length)?('Baustein: '+this.tokenWord(d.hits[0])):'Deine Interessen');
+      if(d.key==='format') return 'Format: '+this.fmtLabelFor(d.fmtKey);
+      if(d.key==='ziel') return 'Ziel: '+this.outLabelFor(d.outKey);
+      if(d.key==='reifegrad') return 'Passt zum Reifegrad';
+    }
+    if(c.effort<=1) return 'Lockerer Einstieg';
+    return 'Breite Chance für dich';
+  }
+  urgencyColor(d){ if(d==null) return '#9A8F7A'; return d<=10?'#D8431F':d<=30?'#C98A1A':'#1F8A5B'; }
+  urgencyWord(d){ if(d==null) return 'Termin offen'; if(d<=0) return 'läuft jetzt'; if(d<=10) return 'nur noch '+d+' Tage'; if(d<=30) return 'in '+d+' Tagen'; if(d<=92) return 'in '+Math.round(d/7)+' Wochen'; return 'in '+Math.round(d/30)+' Monaten'; }
+
+  makeDisplay(c,i,opts){
+    opts=opts||{};
+    const a=this.state.answers; const sm=this.scoreMap(a)[c.id]||{raw:0,rel:0,tier:'schwach',hits:[],eligible:true}; const score=sm.raw; const tier=sm.tier; const cm=this.CATS[c.cat]; const saved=this.state.savedIds.includes(c.id);
+    const gate=this.eligibility(c,a);
+    const showScore=opts.context!=='browse';
+    const dl=c.nextDeadline||null; const daysLeft=dl&&dl.daysLeft!=null?dl.daysLeft:c.daysLeft; const dlStatus=dl?dl.status:(daysLeft==null?'unbekannt':(daysLeft<=30?'bald':'offen'));
+    const kindWord={projekt:'Projektformat',aufgabe:'Aufgabenrunde',business:'Pitch & Wirtschaft',hybrid:'Mehrstufig'}[c.kind]||'Wettbewerb';
+    const inlineOpen=(this.state.expandedCards||[]).indexOf(c.id)>=0;
+    return {
+      id:c.id, idLabel:'WB—'+String(i+1).padStart(2,'0'), name:c.name, org:c.org,
+      gateEligible:gate.eligible, gateReason:gate.reasons[0]||'', gateReasons:gate.reasons,
+      maedchenOnly:!!(c.facets&&c.facets.maedchenOnly), isRegional:!!(c.facets&&c.facets.regionScope==='regional'), regionBadge:(c.facets&&c.facets.regionScope==='regional')?('Regional'+(c.facets.bundesland?' · '+c.facets.bundesland:'')):'',
+      catKey:c.cat, catLabel:cm.short, catColor:cm.color, catTint:cm.tint,
+      showScore, showBrowseMeta:!showScore,
+      score, matchTier:tier, fitPct:Math.round(sm.rel*100), eligible:gate.eligible,
+      scoreColor:this.tierColor(tier), ringOff:Number((150.8*(1-sm.rel)).toFixed(1)), bigRingOff:Number((276.46*(1-sm.rel)).toFixed(1)),
+      matchWord:this.tierWord(tier), matchColor:this.tierColor(tier), topReason:this.topReason(c,a),
+      browseLead:kindWord, browseMeta:c.regionLabel+' · '+c.modusLabel+' · Aufwand '+c.effortLabel, browseHint:'Frist: '+(dl?dl.label:c.deadlineLabel),
+      prizeLabel:c.prize.label, prizeTypes:c.prize.types,
+      deadlineLabel:(dl?dl.label:c.deadlineLabel), daysLeft:daysLeft, dlStatus:dlStatus, urgencyColor:this.urgencyColor(daysLeft), urgencyWord:this.urgencyWord(daysLeft),
+      daysBig:(daysLeft==null?'—':daysLeft), daysUnit:(daysLeft==null?'':' Tage'),
+      phaseCount:c.funnel.length, topPhaseLabel:c.funnel[0].shortName,
+      modusLabel:c.modusLabel, effortLabel:c.effortLabel, regionLabel:c.regionLabel,
+      tags:c.tags.slice(0,3), allTags:c.tags, saved, notSaved:!saved,
+      gradeLabel:c.gradeLabel, audienceLabel:c.audienceLabel, format:c.format, website:c.website, blurb:c.blurb,
+      funnel:c.funnel, modusArr:c.modus, reasons:this.reasons(c,a), detailBullets:this.reasons(c,a).slice(0,3),
+      inlineOpen, inlineClosed:!inlineOpen, inlineDetailsAllowed:opts&&opts.context==='browse'?false:true,
+      inlineFooterLabel:inlineOpen?'Weniger':'Details',
+      toggleInline:(e)=>{ if(e&&e.stopPropagation) e.stopPropagation(); this.toggleCard(c.id); },
+      inlineCta:(e)=>{ if(e&&e.stopPropagation) e.stopPropagation(); this.openDetail(c.id); },
+      bentoAmount:c.prize.label, bentoDeadline:(dl?dl.label:c.deadlineLabel), bentoAudience:c.audienceLabel, bentoFormat:c.format,
+      region:c.region, effort:c.effort, audience:c.audience, kind:c.kind,
+      facets:c.facets||null, themes:(c.facets&&c.facets.themen)||[], isVariant:!!c.isVariant, variantOf:c.variantOf||null,
+      hitWords:(sm.hits||[]).map(t=>this.tokenWord(t)).slice(0,3),
+      open:()=>{ if(opts&&opts.context==='browse') this.openDetail(c.id); else this.toggleCard(c.id); }, toggleSave:(e)=>{ if(e&&e.stopPropagation) e.stopPropagation(); this.toggleSave(c.id); }
+    };
+  }
+  allDisplay(opts){ return this.COMPS.map((c,i)=>this.makeDisplay(c,i,opts)); }
+
+  iconFor(key,color){
+    const c=color||'#181612'; const h=React.createElement;
+    const p=(d,extra)=>h('path',Object.assign({d,fill:'none',stroke:c,strokeWidth:1.9,strokeLinecap:'round',strokeLinejoin:'round'},extra||{}));
+    const svg=(ch)=>h('svg',{width:20,height:20,viewBox:'0 0 24 24'},ch);
+    switch(key){
+      case 'forschung': return svg([h('circle',{key:1,cx:12,cy:12,r:2.2,fill:c}),h('ellipse',{key:2,cx:12,cy:12,rx:10,ry:4.2,fill:'none',stroke:c,strokeWidth:1.7}),h('ellipse',{key:3,cx:12,cy:12,rx:10,ry:4.2,fill:'none',stroke:c,strokeWidth:1.7,transform:'rotate(60 12 12)'}),h('ellipse',{key:4,cx:12,cy:12,rx:10,ry:4.2,fill:'none',stroke:c,strokeWidth:1.7,transform:'rotate(120 12 12)'})]);
+      case 'mathematik': return svg([p('M6 8h12',{key:1}),p('M9.5 8v9',{key:2}),p('M15 8v9',{key:3})]);
+      case 'informatik': return svg([p('M9 7l-4 5 4 5',{key:1}),p('M15 7l4 5-4 5',{key:2}),p('M13.2 6l-2.4 12',{key:3})]);
+      case 'wirtschaft': return svg([p('M4 18l5-5 3 3 7.5-7.5',{key:1}),p('M16 8h3.5V11.5',{key:2})]);
+      case 'sprache': return svg([p('M4 5h11a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H9l-4 3v-3a2 2 0 0 1-1-1.7V7a2 2 0 0 1 2-2z',{key:1})]);
+      case 'gesellschaft': return svg([h('circle',{key:1,cx:9,cy:8.5,r:2.6,fill:'none',stroke:c,strokeWidth:1.8}),p('M3.5 19v-1a5.5 5.5 0 0 1 11 0v1',{key:2}),h('circle',{key:3,cx:17,cy:9.5,r:2,fill:'none',stroke:c,strokeWidth:1.7}),p('M15.5 13.4A4.6 4.6 0 0 1 20.5 18v1',{key:4})]);
+      case 'umwelt': return svg([p('M5 19C5 11 11 5 19 5c0 8-6 14-14 14z',{key:1}),p('M7.5 16.5C10 13 13 10.5 16.5 8.5',{key:2})]);
+      case 'kunst': return svg([h('circle',{key:1,cx:8,cy:16.5,r:2.4,fill:c}),h('circle',{key:2,cx:16.5,cy:14,r:2.4,fill:c}),p('M10.4 16.5V6l8.5-2v10',{key:3})]);
+      default: return svg([h('circle',{key:1,cx:12,cy:12,r:7,fill:'none',stroke:c,strokeWidth:1.9})]);
+    }
+  }
+
+  go(s){ this.setState({screen:s, prevScreen:this.state.screen}); if(typeof window!=='undefined') window.scrollTo(0,0); }
+  goLanding(){ this.go('landing'); }
+  goBrowse(){ this.go('browse'); }
+  goDashboard(){ this.go('dashboard'); }
+  openDetail(id){ this.setState({activeId:id, prevScreen:this.state.screen, screen:'detail'}); if(typeof window!=='undefined') window.scrollTo(0,0); }
+  back(){ this.setState({screen:this.state.prevScreen||'landing'}); if(typeof window!=='undefined') window.scrollTo(0,0); }
+  toggleSave(id){ this.setState(st=>{ const has=st.savedIds.includes(id); const pp=Object.assign({},st.phaseProgress); if(!has && pp[id]==null) pp[id]=0; return {savedIds: has?st.savedIds.filter(x=>x!==id):st.savedIds.concat(id), phaseProgress:pp}; }); }
+  toggleCard(id){ this.setState(st=>{ const arr=(st.expandedCards||[]).slice(); const i=arr.indexOf(id); if(i>=0) arr.splice(i,1); else arr.push(id); return {expandedCards:arr}; }); }
+
+  blankQuizDraft(){ return { role:null, grade:null, age:null, bundesland:null, interests:[], hasProject:null, projectStage:null, projectTypes:[], outcomePrefs:[], formatPrefs:[], modus:null, effort:null, region:null, prizePrefs:[] }; }
+  startQuiz(){ this.ensureKeyListener(); const draft=this.blankQuizDraft(); this.setState({screen:'quiz', quizStep:0, quizDraft:draft}); if(typeof window!=='undefined') window.scrollTo(0,0); }
+  setDraft(patch){ this.setState(st=>({quizDraft:Object.assign({},st.quizDraft,patch)})); }
+  toggleDraftMulti(key,val){ this.setState(st=>{ const arr=(st.quizDraft[key]||[]).slice(); const i=arr.indexOf(val); if(i>=0) arr.splice(i,1); else arr.push(val); const d=Object.assign({},st.quizDraft); d[key]=arr; return {quizDraft:d}; }); }
+  handleKey(e){
+    if(!e || this.state.screen!=='quiz') return;
+    const tag=(e.target&&e.target.tagName?e.target.tagName:'').toLowerCase();
+    if(tag==='input'||tag==='textarea'||tag==='select') return;
+    if(e.key==='ArrowRight'||e.key==='Enter'){ e.preventDefault(); this.quizNext(); return; }
+    if(e.key==='ArrowLeft'){ e.preventDefault(); this.quizPrev(); return; }
+    const n=parseInt(e.key,10);
+    if(n>=1&&n<=9){ e.preventDefault(); this.pickByNumber(n-1); }
+  }
+  pickByNumber(i){
+    const d=this.state.quizDraft; if(!d) return;
+    const step=this.state.quizStep;
+    if(step===0){
+      const roles=['schueler','studis','beides']; if(i<roles.length){ this.setDraft({role:roles[i]}); return; }
+      const g=[3,4,5,6,7,8,9,10,11,12,13][i-3]; if(g!=null) this.setDraft({grade:d.grade===g?null:g});
+    } else if(step===1){
+      const keys=Object.keys(this.CATS); if(keys[i]) this.toggleDraftMulti('interests',keys[i]);
+    } else if(step===2){
+      if(i===0) this.setDraft({hasProject:true});
+      else if(i===1) this.setDraft({hasProject:false, projectStage:null, projectTypes:[]});
+      else { const st=this.STAGE_OPTIONS[i-2]; if(st) this.setDraft({hasProject:true, projectStage:st.key}); }
+    } else if(step===3){
+      const p=this.PROJECT_TYPES[i]; if(p) this.toggleDraftMulti('projectTypes',p.label);
+    } else if(step===4){
+      const o=this.OUTCOME_OPTIONS[i]; if(o) this.toggleDraftMulti('outcomePrefs',o.key);
+    } else if(step===5){
+      const f=this.FORMAT_OPTIONS[i]; if(f) this.toggleDraftMulti('formatPrefs',f.key);
+    } else if(step===6){
+      const mod=['solo','team','egal']; if(i<mod.length){ this.setDraft({modus:mod[i]}); return; }
+      const eff=[1,2,3][i-3]; if(eff) this.setDraft({effort:eff});
+      const reg=['de','international'][i-6]; if(reg) this.setDraft({region:reg});
+    }
+  }
+  canNext(){ const d=this.state.quizDraft||{}; const s=this.state.quizStep; if(s===0) return !!d.role; if(s===1) return (d.interests||[]).length>=1; if(s===2) return d.hasProject===false || !!d.projectStage; if(s===3) return d.hasProject===false || (d.projectTypes||[]).length>=1; if(s===4) return (d.outcomePrefs||[]).length>=1; if(s===5) return (d.formatPrefs||[]).length>=1; if(s===6) return !!d.modus && !!d.effort && !!d.region; return true; }
+  quizNext(){ if(!this.canNext()) return; if(this.state.quizStep>=this.QUIZ_STEPS-1){ this.finishQuiz(); } else { this.setState(st=>({quizStep:st.quizStep+1})); if(typeof window!=='undefined') window.scrollTo(0,0);} }
+  quizPrev(){ if(this.state.quizStep===0){ this.go('landing'); } else { this.setState(st=>({quizStep:st.quizStep-1})); if(typeof window!=='undefined') window.scrollTo(0,0);} }
+  finishQuiz(){ this.setState(st=>({answers:st.quizDraft, screen:'matching', matchProgress:0, matchLabelIdx:0})); if(typeof window!=='undefined') window.scrollTo(0,0); this.runMatch(); }
+  runMatch(){ if(this._mt) clearInterval(this._mt); if(this._mtTo) clearTimeout(this._mtTo); const DUR=2200; const start=Date.now(); const n=this.SCAN_LABELS.length; const tick=()=>{ const el=Date.now()-start; const p=Math.min(100, el/DUR*100); const li=Math.min(n-1, Math.floor(p/(100/n))); this.setState({matchProgress:p, matchLabelIdx:li}); }; this._mt=setInterval(tick, 90); tick(); this._mtTo=setTimeout(()=>{ if(this._mt){ clearInterval(this._mt); this._mt=null; } this.setState({matchProgress:100, matchLabelIdx:n-1, screen:'results'}); }, DUR+360); }
+
+  setSort(s){ this.setState({sortBy:s}); }
+  setFilter(c){ this.setState({filterCat:c}); }
+  setBrowse(c){ this.setState({browseFilter:c}); }
+  formatsOf(c){ if(c.facets&&c.facets.formate&&c.facets.formate.length) return c.facets.formate; return [({projekt:'projekt',aufgabe:'aufgaben',business:'pitch',hybrid:'projekt'})[c.kind]||'projekt']; }
+  zielgruppeOf(c){ if(c.facets&&c.facets.zielgruppe&&c.facets.zielgruppe.length) return c.facets.zielgruppe; const a=c.audience||[]; const out=[]; if(a.indexOf('schueler')>=0){ out.push('sek1','sek2'); } if(a.indexOf('studis')>=0){ out.push('studium'); } return out; }
+  kostenOf(c){ return [ (c.facets&&c.facets.kosten) || 'kostenlos' ]; }
+  facetValues(c,axis){
+    switch(axis){
+      case 'frist': return [c.dlStatus||'unbekannt'];
+      case 'aufwand': return [c.effort];
+      case 'modus': return c.modusArr||[];
+      case 'region': return [c.region];
+      case 'format': return this.formatsOf(c);
+      case 'preis': return c.prizeTypes||[];
+      case 'zielgruppe': return this.zielgruppeOf(c);
+      case 'thema': return c.themes||[];
+      case 'kosten': return this.kostenOf(c);
+      default: return [];
+    }
+  }
+  facetAxisDefs(){
+    return [
+      {key:'frist', label:'Frist', opts:[['bald','≤ 30 Tage'],['laufend','läuft gerade'],['offen','noch offen'],['unbekannt','Termin offen']]},
+      {key:'aufwand', label:'Aufwand', opts:[[1,'Locker'],[2,'Mittel'],[3,'Hoch']]},
+      {key:'modus', label:'Modus', opts:[['solo','Solo'],['team','Team']]},
+      {key:'region', label:'Reichweite', opts:[['de','Bundesweit'],['eu','EU-weit'],['international','International']]},
+      {key:'format', label:'Format', opts:[['projekt','Projekt'],['pitch','Pitch / Business'],['aufgaben','Aufgaben'],['olympiade','Olympiade'],['quiz','Quiz-Einstieg'],['planspiel','Planspiel'],['praesentation','Präsentation'],['debatte','Debatte'],['kreativ','Kreativ'],['experiment','Experiment'],['recherche','Recherche'],['camp','Camp']]},
+      {key:'preis', label:'Preis', opts:[['geld','Geldpreis'],['reise','Reise / Camp'],['stipendium','Stipendium'],['mentoring','Mentoring'],['netzwerk','Netzwerk'],['sachpreis','Sachpreis'],['praktikum','Praktikum']]},
+      {key:'zielgruppe', label:'Zielgruppe', opts:[['grundschule','Grundschule'],['sek1','Sek I'],['sek2','Sek II'],['oberstufe','Oberstufe'],['azubi','Azubi'],['studium','Studium']]},
+      {key:'kosten', label:'Kosten', opts:[['kostenlos','Kostenlos'],['gering','Gering'],['kostenpflichtig','Kostenpflichtig']]}
+    ];
+  }
+  toggleFacet(axis,val){ this.setState(st=>{ const f=Object.assign({},st.facets); const arr=(f[axis]||[]).slice(); let i=-1; for(let k=0;k<arr.length;k++){ if(String(arr[k])===String(val)){ i=k; break; } } if(i>=0) arr.splice(i,1); else arr.push(val); f[axis]=arr; return {facets:f}; }); }
+  clearFacets(){ this.setState({ facets:{ frist:[], aufwand:[], modus:[], region:[], format:[], preis:[], zielgruppe:[], thema:[], kosten:[] }, query:'', filterCat:'alle' }); }
+  setQuery(e){ const v=(e&&e.target)?e.target.value:''; this.setState({query:v}); }
+  setView(v){ this.setState({view:v}); }
+  toggleFilters(){ this.setState(st=>({filtersOpen:!st.filtersOpen})); }
+  toggleWeak(){ this.setState(st=>({showWeak:!st.showWeak})); }
+  toggleIneligible(){ this.setState(st=>({showIneligible:!st.showIneligible})); }
+  activeFacetCount(){ const f=this.state.facets; let n=0; Object.keys(f).forEach(k=>n+=(f[k]||[]).length); if(this.state.query) n++; if(this.state.filterCat!=='alle') n++; return n; }
+  matchesFacets(c){
+    const f=this.state.facets;
+    for(const axis in f){ const sel=f[axis]||[]; if(!sel.length) continue; const vals=this.facetValues(c,axis).map(String); if(!sel.some(s=>vals.indexOf(String(s))>=0)) return false; }
+    const q=(this.state.query||'').trim().toLowerCase();
+    if(q){ const hay=(c.name+' '+c.org+' '+(c.themes||[]).join(' ')+' '+(c.allTags||[]).join(' ')).toLowerCase(); if(hay.indexOf(q)<0) return false; }
+    return true;
+  }
+  filteredBase(all){
+    let l=all.slice();
+    if(this.state.hideVariants) l=l.filter(c=>!c.isVariant);
+    if(this.state.filterCat!=='alle') l=l.filter(c=>c.catKey===this.state.filterCat);
+    l=l.filter(c=>this.matchesFacets(c));
+    return l;
+  }
+  sortList(l){ const sb=this.state.sortBy; return l.slice().sort((a,b)=> sb==='match'? b.score-a.score : (sb==='deadline'? ((a.daysLeft==null?99999:a.daysLeft)-(b.daysLeft==null?99999:b.daysLeft)) : a.name.localeCompare(b.name))); }
+  resultList(all){ return this.sortList(this.filteredBase(all)); }
+  filterVals(scoped){
+    const all=this.allDisplay();
+    let countBase=this.state.hideVariants? all.filter(c=>!c.isVariant):all.slice();
+    if(this.state.filterCat!=='alle') countBase=countBase.filter(c=>c.catKey===this.state.filterCat);
+    const q=(this.state.query||'').trim().toLowerCase();
+    if(q) countBase=countBase.filter(c=>(c.name+' '+c.org+' '+(c.themes||[]).join(' ')).toLowerCase().indexOf(q)>=0);
+    const defs=this.facetAxisDefs();
+    const groups=defs.map(def=>{
+      const sel=(this.state.facets[def.key]||[]).map(String);
+      const opts=def.opts.map(o=>{ const val=o[0]; const cnt=countBase.filter(c=>this.facetValues(c,def.key).map(String).indexOf(String(val))>=0).length; const on=sel.indexOf(String(val))>=0; return { val:String(val), label:o[1], count:cnt, on, chipBg:on?'#181612':'#FBF9F2', chipColor:on?'#F2EEE4':'#3A352B', chipBd:on?'#181612':'rgba(24,22,18,0.22)', toggle:()=>this.toggleFacet(def.key,val) }; }).filter(o=>o.count>0||o.on);
+      return { key:def.key, label:def.label, opts, anyOn:sel.length>0 };
+    }).filter(g=>g.opts.length>0);
+    const chips=[];
+    if(this.state.filterCat!=='alle'){ const cm=this.CATS[this.state.filterCat]; chips.push({label:cm?cm.short:this.state.filterCat, color:cm?cm.color:'#181612', remove:()=>this.setFilter('alle')}); }
+    defs.forEach(def=>{ (this.state.facets[def.key]||[]).forEach(v=>{ const o=def.opts.find(x=>String(x[0])===String(v)); chips.push({label:(o?o[1]:String(v)), color:'#181612', remove:()=>this.toggleFacet(def.key,v)}); }); });
+    if(this.state.query) chips.push({label:'„'+this.state.query+'"', color:'#181612', remove:()=>this.setState({query:''})});
+    return {
+      filterGroups:groups, activeChips:chips, activeCount:this.activeFacetCount(), hasActiveFilters:chips.length>0,
+      clearFilters:()=>this.clearFacets(), queryVal:this.state.query, onQuery:(e)=>this.setQuery(e),
+      filtersOpen:this.state.filtersOpen, toggleFilters:()=>this.toggleFilters(), filtersToggleLabel:this.state.filtersOpen?'Filter ausblenden':'Filter',
+      filtersBtnBg:this.state.filtersOpen?'#181612':'#FBF9F2', filtersBtnColor:this.state.filtersOpen?'#F2EEE4':'#181612',
+      viewGrid:this.state.view==='grid', viewList:this.state.view==='list', setViewGrid:()=>this.setView('grid'), setViewList:()=>this.setView('list'),
+      gridBg:this.state.view==='grid'?'#181612':'#FBF9F2', gridColor:this.state.view==='grid'?'#F2EEE4':'#181612',
+      listBg:this.state.view==='list'?'#181612':'#FBF9F2', listColor:this.state.view==='list'?'#F2EEE4':'#181612'
+    };
+  }
+  advancePhase(id,max){ this.setState(st=>{ const pp=Object.assign({},st.phaseProgress); const cur=pp[id]||0; pp[id]=Math.min(max-1, cur+1); return {phaseProgress:pp}; }); }
+  resetPhase(id){ this.setState(st=>{ const pp=Object.assign({},st.phaseProgress); pp[id]=0; return {phaseProgress:pp}; }); }
+
+  catChips(all, sel, handler){
+    const counts={}; all.forEach(c=>{ counts[c.catKey]=(counts[c.catKey]||0)+1; });
+    const mk=(key,label,color,tint,count,icon)=>{ const selected=sel===key; return { key,label,color,tint,count,selected,icon, chipBg:selected?color:'#FBF9F2', chipColor:selected?'#fff':'#181612', chipBd:selected?color:'rgba(24,22,18,0.8)', countBg:selected?'rgba(255,255,255,0.22)':'#F2EEE4', countColor:selected?'#fff':'#8C8676', select:()=>handler(key) }; };
+    const out=[ mk('alle','Alle','#181612','#ECE6D6',all.length,null) ];
+    Object.keys(this.CATS).forEach(k=>{ const cm=this.CATS[k]; const selected=sel===k; out.push(mk(k,cm.short,cm.color,cm.tint,counts[k]||0,this.iconFor(k,selected?'#fff':cm.color))); });
+    return out;
+  }
+
+  quizVals(){
+    const d=this.state.quizDraft; const step=this.state.quizStep;
+    const UNBD='rgba(24,22,18,0.85)', UNBG='#FBF9F2', ACBD='#2438D6', ACBG='#E3E6FB';
+    if(!d){ return { qStep0:false,qStep1:false,qStep2:false,qStep3:false,qStep4:false,qStep5:false,qStep6:false }; }
+    const roleOptions=[ {key:'schueler',label:'Schüler:in',sub:'Klasse 3–13'}, {key:'studis',label:'Student:in',sub:'oder junge:r Erwachsene:r'}, {key:'beides',label:'Beides / egal',sub:'zeig mir alles'} ].map(o=>{ const sel=d.role===o.key; return Object.assign({},o,{ selected:sel, bd:sel?ACBD:UNBD, bg:sel?ACBG:UNBG, choose:()=>this.setDraft({role:o.key}) }); });
+    const gradeOptions=[3,4,5,6,7,8,9,10,11,12,13].map(n=>{ const sel=d.grade===n; return { n, label:String(n), selected:sel, bd:sel?ACBD:UNBD, bg:sel?ACBG:UNBG, choose:()=>this.setDraft({grade: d.grade===n? null : n}) }; });
+    const interestOptions=Object.keys(this.CATS).map(k=>{ const cm=this.CATS[k]; const sel=(d.interests||[]).includes(k); return { key:k, label:cm.label, short:cm.short, color:cm.color, tint:cm.tint, icon:this.iconFor(k, sel?cm.color:'#181612'), selected:sel, bd:sel?cm.color:UNBD, bg:sel?cm.tint:UNBG, choose:()=>this.toggleDraftMulti('interests',k) }; });
+    const projColors=['#B8801A','#3A6EA5','#1D9AA8','#C24E7A','#0F8A5F','#2438D6','#5E8C1E','#D8431F','#7A3CC9','#5E8C1E','#C24E7A','#1D9AA8','#D8431F'];
+    const projectOptions=this.PROJECT_TYPES.map((p,i)=>{ const sel=(d.projectTypes||[]).includes(p.label); const col=projColors[i%projColors.length]; return { label:p.label, color:col, selected:sel, bd:sel?col:UNBD, bg:sel?'#FBF9F2':UNBG, choose:()=>this.toggleDraftMulti('projectTypes',p.label) }; });
+    const stageOptions=this.STAGE_OPTIONS.map(o=>{ const sel=d.projectStage===o.key; return Object.assign({},o,{ selected:sel, bd:sel?ACBD:UNBD, bg:sel?ACBG:UNBG, choose:()=>this.setDraft({hasProject:true, projectStage:o.key}) }); });
+    const outcomeOptions=this.OUTCOME_OPTIONS.map((o,i)=>{ const sel=(d.outcomePrefs||[]).includes(o.key); const col=projColors[(i+2)%projColors.length]; return Object.assign({},o,{ selected:sel, bd:sel?col:UNBD, bg:sel?'#FBF9F2':UNBG, choose:()=>this.toggleDraftMulti('outcomePrefs',o.key) }); });
+    const formatOptions=this.FORMAT_OPTIONS.map((o,i)=>{ const sel=(d.formatPrefs||[]).includes(o.key); const col=projColors[(i+6)%projColors.length]; return Object.assign({},o,{ selected:sel, bd:sel?col:UNBD, bg:sel?'#FBF9F2':UNBG, choose:()=>this.toggleDraftMulti('formatPrefs',o.key) }); });
+    const modusOptions=[ {key:'solo',label:'Solo',sub:'nur ich'}, {key:'team',label:'Im Team',sub:'mit anderen'}, {key:'egal',label:'Egal',sub:'beides okay'} ].map(o=>{ const sel=d.modus===o.key; return Object.assign({},o,{ selected:sel, bd:sel?ACBD:UNBD, bg:sel?ACBG:UNBG, choose:()=>this.setDraft({modus:o.key}) }); });
+    const effortOptions=[ {v:1,label:'Locker',sub:'ein Nachmittag'}, {v:2,label:'Mittel',sub:'ein paar Wochen'}, {v:3,label:'All-in',sub:'großes Projekt'} ].map(o=>{ const sel=d.effort===o.v; return Object.assign({},o,{ selected:sel, bd:sel?ACBD:UNBD, bg:sel?ACBG:UNBG, choose:()=>this.setDraft({effort:o.v}) }); });
+    const regionOptions=[ {key:'de',label:'Deutschland reicht',sub:'nationale Wettbewerbe'}, {key:'international',label:'Auch EU & international',sub:'die größere Bühne'} ].map(o=>{ const sel=d.region===o.key; return Object.assign({},o,{ selected:sel, bd:sel?ACBD:UNBD, bg:sel?ACBG:UNBG, choose:()=>this.setDraft({region:o.key}) }); });
+    const bundeslandOptions=[['baden-wuerttemberg','Baden-Württemberg'],['bayern','Bayern'],['berlin','Berlin'],['brandenburg','Brandenburg'],['bremen','Bremen'],['hamburg','Hamburg'],['hessen','Hessen'],['mecklenburg-vorpommern','Meckl.-Vorpommern'],['niedersachsen','Niedersachsen'],['nordrhein-westfalen','NRW'],['rheinland-pfalz','Rheinl.-Pfalz'],['saarland','Saarland'],['sachsen','Sachsen'],['sachsen-anhalt','Sachsen-Anhalt'],['schleswig-holstein','Schleswig-Holstein'],['thueringen','Thüringen'],['suedtirol','Südtirol']].map(b=>{ const sel=d.bundesland===b[0]; return { val:b[0], label:b[1], selected:sel, bd:sel?ACBD:UNBD, bg:sel?ACBG:UNBG, choose:()=>this.setDraft({bundesland: d.bundesland===b[0]? null : b[0]}) }; });
+    const prizeOptions=[ {key:'geld',label:'Geldpreise'},{key:'reise',label:'Reisen & Camps'},{key:'stipendium',label:'Stipendien'},{key:'netzwerk',label:'Netzwerk'},{key:'mentoring',label:'Mentoring'},{key:'sachpreis',label:'Sachpreise'} ].map(o=>{ const sel=(d.prizePrefs||[]).includes(o.key); return Object.assign({},o,{ selected:sel, bd:sel?ACBD:UNBD, bg:sel?ACBG:UNBG, choose:()=>this.toggleDraftMulti('prizePrefs',o.key) }); });
+    const steps=[
+      {n:'01',kicker:'Wer bist du?',title:'Erzähl uns, wo du gerade stehst.',help:'So filtern wir nach Alter & Zulassung.'},
+      {n:'02',kicker:'Felder',title:'Was zieht dich wirklich an?',help:'Wähle ruhig mehrere Felder. Das bleibt grob, der Rest macht es präzise.'},
+      {n:'03',kicker:'Ideenstand',title:'Hast du schon etwas Konkretes?',help:'Der Reifegrad entscheidet stark, ob Pitch, Projekt oder Aufgabenrunde sinnvoll ist.'},
+      {n:'04',kicker:'Bausteine',title:'Was steckt in der Idee?',help:'Kein Textfeld: kombiniere einfach die Bausteine, die wirklich drin sind.'},
+      {n:'05',kicker:'Ziel',title:'Womit willst du überzeugen?',help:'Der gleiche Sensor kann Forschungsprojekt, Startup, Social Impact oder Demo sein.'},
+      {n:'06',kicker:'Format',title:'Welche Art Wettbewerb klingt richtig?',help:'Hier trennen wir Pitch-Bühne, Projektjury, Aufgabenrunde und Olympiade.'},
+      {n:'07',kicker:'Rahmen',title:'Wie willst du antreten?',help:'Modus, Aufwand, Reichweite und worauf du Lust hast.'}
+    ];
+    if(d.hasProject===false) steps[3]={n:'04',kicker:'Richtung',title:'Welche Richtung klingt spannend?',help:'Optional: Wähle grobe Interessen für bessere Einstiegstreffer oder geh direkt weiter.'};
+    const qSideTitles=['Start','Felder','Idee','Bausteine','Ziel','Format','Rahmen'];
+    const qSideTexts=[
+      'Eine schnelle Einordnung reicht, damit nur passende Alters- und Teilnahmefenster oben landen.',
+      'Felder sind der grobe Kompass. Die nächsten Schritte trennen danach Projekt, Pitch und Aufgabenrunden.',
+      'Der Reifegrad entscheidet, ob ein Ideenwettbewerb, ein Forschungsprojekt oder ein Pitch sinnvoll ist.',
+      'Bausteine ersetzen Freitext: konkret genug für gute Treffer, aber schnell auswählbar.',
+      'Hier entscheidet sich, ob Markt, Forschung, Wirkung oder Demo stärker zählen soll.',
+      'Das Format verhindert falsche Treffer: Pitch ist nicht Aufgabenrunde, Olympiade nicht Projektjury.',
+      'Nichts ist vorausgewählt: Team/Solo, Aufwand und Reichweite bestimmen, was wirklich machbar ist.'
+    ];
+    if(d.hasProject===false){ qSideTitles[3]='Richtung'; qSideTexts[3]='Auch ohne fertige Idee kannst du grob markieren, wohin es dich zieht. Der Schritt bleibt optional.'; }
+    const chipPalette=['#E3E6FB','#F6EACB','#DBF0E7','#DCE8F4','#FADFE9','#ECE0FA','#E8F2D6'];
+    const chipLabels=[];
+    const addChip=(label)=>{ if(label && chipLabels.indexOf(label)<0) chipLabels.push(label); };
+    const roleSel=roleOptions.find(o=>o.selected); addChip(roleSel&&roleSel.label);
+    interestOptions.filter(o=>o.selected).slice(0,3).forEach(o=>addChip(o.short));
+    if(d.hasProject===false) addChip('ohne Projekt');
+    else { const stg=stageOptions.find(o=>o.selected); addChip(stg&&stg.label); }
+    projectOptions.filter(o=>o.selected).slice(0,4).forEach(o=>addChip(o.label.replace(' / ','/')));
+    outcomeOptions.filter(o=>o.selected).slice(0,3).forEach(o=>addChip(o.label));
+    formatOptions.filter(o=>o.selected).slice(0,3).forEach(o=>addChip(o.label));
+    const modusSel=modusOptions.find(o=>o.selected); addChip(modusSel&&modusSel.label);
+    const effortSel=effortOptions.find(o=>o.selected); addChip(effortSel&&effortSel.label);
+    const regionSel=regionOptions.find(o=>o.selected); addChip(regionSel&&regionSel.label);
+    prizeOptions.filter(o=>o.selected).slice(0,2).forEach(o=>addChip(o.label));
+    const qProfileChips=chipLabels.slice(0,10).map((label,i)=>({ label, bg:chipPalette[i%chipPalette.length], bd:'rgba(24,22,18,0.55)' }));
+    const qProfileEmpty=qProfileChips.length===0;
+    const canNextNow=this.canNext();
+    const frameMissing=[]; if(!d.modus) frameMissing.push('Modus'); if(!d.effort) frameMissing.push('Aufwand'); if(!d.region) frameMissing.push('Reichweite');
+    const frameMissingText=frameMissing.length>1? frameMissing.slice(0,-1).join(', ')+' und '+frameMissing.slice(-1) : frameMissing[0];
+    const qNeedText=canNextNow
+      ? 'Passt bisher'
+      : (step===6 ? 'Wähle '+frameMissingText : [
+          'Wähle eine Rolle',
+          'Wähle mindestens ein Feld',
+          'Wähle deinen Ideenstand',
+          'Wähle mindestens einen Baustein',
+          'Wähle mindestens ein Ziel',
+          'Wähle mindestens ein Format',
+          'Fast fertig'
+        ][step]);
+    const qStatusText=qProfileEmpty?'Startet neutral. Jede Auswahl erscheint hier als kurzer Profil-Chip.':(canNextNow?'Dieser Schritt ist klar genug. Weiter geht es mit der nächsten Entscheidung.':'Eine Auswahl fehlt noch, dann kann es weitergehen.');
+    const qSignalText=qProfileEmpty?'Noch nichts ausgewählt':qProfileChips.length+' Profilpunkte gesetzt';
+    const qTopDot=qProfileEmpty?'#9A9484':'#1F8A5B';
+    return {
+      qTopDot, qSignalText,
+      qStep0:step===0, qStep1:step===1, qStep2:step===2, qStep3:step===3, qStep4:step===4, qStep5:step===5, qStep6:step===6,
+      qStepList:steps.map((s,i)=>Object.assign({},s,{ active:i===step, done:i<step, idx:i, num:i+1, barBg:(i<=step?'#2438D6':'rgba(24,22,18,0.15)'), dotBg:i<step?'#2438D6':(i===step?'#181612':'#FBF9F2'), dotColor:i<=step?'#F2EEE4':'#8C8676', dotBd:i===step?'#181612':(i<step?'#2438D6':'rgba(24,22,18,0.3)'), labelColor:i===step?'#181612':'#8C8676', cursor:i<=step?'pointer':'default', stepOpacity:i<=step?'1':'0.78', jump:()=>{ if(i<=this.state.quizStep) this.setState({quizStep:i}); } })),
+      qCur:steps[step], qNum:steps[step].n,
+      qProgress:Math.round(((step+1)/this.QUIZ_STEPS)*100),
+      qStepLabel:'Schritt '+(step+1)+' von '+this.QUIZ_STEPS,
+      qSideTitle:qSideTitles[step]||'Profil', qSideText:qSideTexts[step]||'', qProfileChips, qProfileEmpty, qStatusText,
+      roleOptions, gradeOptions, qGradeHint:(d.grade!=null?('Klasse '+d.grade+' gewählt'):'optional · schärft den Altersfilter'),
+      interestOptions, projectOptions, stageOptions, outcomeOptions, formatOptions, modusOptions, effortOptions, regionOptions, bundeslandOptions, prizeOptions,
+      qHasProjectYes:d.hasProject===true, qHasProjectNo:d.hasProject===false,
+      qProjBdYes:d.hasProject===true?'#2438D6':UNBD, qProjBgYes:d.hasProject===true?ACBG:UNBG,
+      qProjBdNo:d.hasProject===false?'#2438D6':UNBD, qProjBgNo:d.hasProject===false?ACBG:UNBG,
+      qInterestCount:(d.interests||[]).length,
+      qProjectPrompt:d.hasProject?'Welche Bausteine stecken drin? · mehrfach':'Welche Richtung würde dich reizen? · optional',
+      setHasProjectYes:()=>this.setDraft({hasProject:true, projectStage:null}), setHasProjectNo:()=>this.setDraft({hasProject:false, projectStage:'none', projectTypes:[]}),
+      canNext:canNextNow, nextDisabledOpacity:canNextNow?'1':'0.4', nextDisabledEvents:canNextNow?'auto':'none', qNeedText, qNeedColor:canNextNow?'#1F8A5B':'#B8801A',
+      nextLabel: step===this.QUIZ_STEPS-1?'Treffer anzeigen':'Weiter',
+      quizNext:()=>this.quizNext(), quizPrev:()=>this.quizPrev(),
+      quizBackLabel: step===0?'Abbrechen':'Zurück'
+    };
+  }
+
+  renderVals(){
+    const st=this.state; const all=this.allDisplay();
+    const byId={}; all.forEach(c=>{ byId[c.id]=c; });
+    const sortedByScore=all.slice().sort((a,b)=>b.score-a.score);
+
+    const legend=Object.keys(this.CATS).map(k=>{ const cm=this.CATS[k]; const count=this.COMPS.filter(c=>c.cat===k).length; return { key:k, label:cm.label, tint:cm.tint, accent:cm.color, count, icon:this.iconFor(k,cm.color), go:()=>{ this.setBrowse(k); this.go('browse'); } }; });
+
+    const howSteps=[
+      { n:'1', title:'Profil & Idee', text:'Beantworte ein paar Fragen zu Interessen, deinem Projekt und wie viel Zeit du investieren willst.', tint:'#E3E6FB', icon:this.iconFor('mathematik','#2438D6') },
+      { n:'2', title:'Match-Scores', text:'DeinWettbewerb bewertet jeden Wettbewerb für dich — von Top-Treffer bis randständig, transparent begründet.', tint:'#F6EACB', icon:this.iconFor('wirtschaft','#B8801A') },
+      { n:'3', title:'Phasen & Plan', text:'Sieh genau, welche Runden es gibt und wie viele weiterkommen. Speichere Favoriten und behalte Fristen im Blick.', tint:'#DBF0E7', icon:this.iconFor('informatik','#0F8A5F') }
+    ];
+
+    const tickerBase=this.COMPS.map(c=>c.name);
+    const tickerLoop=tickerBase.concat(tickerBase);
+
+    const fbase=this.filteredBase(all);
+    const rsorted=this.sortList(fbase);
+    const eligibleSorted=rsorted.filter(c=>c.gateEligible);
+    const ineligibleSorted=rsorted.filter(c=>!c.gateEligible);
+    const strong=eligibleSorted.filter(c=>this.tierRank(c.matchTier)<=2);
+    const weak=eligibleSorted.filter(c=>this.tierRank(c.matchTier)>=3);
+    const resultVisible=st.showWeak? eligibleSorted : (strong.length? strong : eligibleSorted.slice(0,9));
+    const onlyIneligible=eligibleSorted.length===0 && ineligibleSorted.length>0;
+    const ineligibleVisible=(st.showIneligible||onlyIneligible)? ineligibleSorted : [];
+    const av=st.answers; const profileChips=[];
+    const rlw={schueler:'Schüler:in',studis:'Studierende',beides:'alle Rollen'}[av.role]; if(rlw) profileChips.push(rlw);
+    if(av.grade!=null) profileChips.push('Klasse '+av.grade);
+    (av.interests||[]).forEach(k=>{ const cm=this.CATS[k]; if(cm) profileChips.push(cm.short); });
+    if(av.hasProject===false) profileChips.push('ohne Projekt'); else if(av.projectStage){ const sw={idea:'Idee',prototype:'Prototyp',pilot:'getestet'}[av.projectStage]; if(sw) profileChips.push(sw); }
+    if(av.modus && av.modus!=='egal') profileChips.push(av.modus==='team'?'Team':'Solo');
+    if(av.region==='international') profileChips.push('international');
+    const topTier=rsorted[0]?rsorted[0].matchTier:'schwach';
+    const filterChips=this.catChips(st.hideVariants?all.filter(c=>!c.isVariant):all, st.filterCat, (c)=>this.setFilter(c));
+    const sortOptions=[ {key:'match',label:'Beste Passung'},{key:'deadline',label:'Frist zuerst'},{key:'name',label:'A–Z'} ].map(o=>Object.assign({},o,{ selected:st.sortBy===o.key, set:()=>this.setSort(o.key), chipBg:st.sortBy===o.key?'#181612':'#FBF9F2', chipColor:st.sortBy===o.key?'#F2EEE4':'#181612' }));
+    const base = {
+      resultList:resultVisible, resultStrongCount:strong.length, resultWeakCount:weak.length, resultTotalCount:eligibleSorted.length,
+      resultStrongPlural:strong.length===1?'starker Treffer':'starke Treffer',
+      resultEmpty:fbase.length===0, hasWeak:(weak.length>0 && !st.showWeak), showingWeak:st.showWeak,
+      weakToggle:()=>this.toggleWeak(), weakToggleLabel:(st.showWeak?'Randtreffer ausblenden':'+ '+weak.length+' weitere passende anzeigen'),
+      ineligibleList:ineligibleVisible, ineligibleShow:(ineligibleVisible.length>0), ineligibleCount:ineligibleSorted.length, onlyIneligible:onlyIneligible,
+      hasIneligible:(ineligibleSorted.length>0 && !st.showIneligible && !onlyIneligible), showingIneligible:st.showIneligible,
+      ineligibleToggle:()=>this.toggleIneligible(), ineligibleToggleLabel:(st.showIneligible?'Andere Stufen ausblenden':('+ '+ineligibleSorted.length+' Wettbewerbe für andere Stufen zeigen')),
+      resultProfileChips:profileChips, editProfile:()=>this.startQuiz(),
+      resultTop:eligibleSorted[0]||rsorted[0]||sortedByScore[0], filterChips, sortOptions, retakeQuiz:()=>this.startQuiz(),
+      isLanding: st.screen==='landing', isQuiz: st.screen==='quiz', isMatching: st.screen==='matching',
+      isResults: st.screen==='results', isDetail: st.screen==='detail', isDashboard: st.screen==='dashboard', isBrowse: st.screen==='browse',
+      navHome: st.screen==='landing'?'#181612':'#8C8676',
+      navBrowse: st.screen==='browse'?'#181612':'#8C8676',
+      navDash: st.screen==='dashboard'?'#181612':'#8C8676',
+      savedCount: st.savedIds.length,
+      goLanding:()=>this.goLanding(), goBrowse:()=>this.goBrowse(), goDashboard:()=>this.goDashboard(), startQuiz:()=>this.startQuiz(),
+      heroCard:[sortedByScore[0]], featured:sortedByScore.slice(0,3),
+      legend, howSteps, tickerLoop,
+      matchPct:Math.round(st.matchProgress), matchRingOff:Number((565.48*(1-st.matchProgress/100)).toFixed(1)),
+      scanLabel:this.SCAN_LABELS[st.matchLabelIdx]||this.SCAN_LABELS[0],
+      scanChips:(function(cs,cats){ const s=cs.filter((_,i)=>i%17===0).slice(0,14).map(c=>({ name:c.name, color:cats[c.cat].color })); return s.concat(s); })(this.COMPS,this.CATS)
+    };
+    return Object.assign(base, this.quizVals(), this.filterVals(), this.detailVals(), this.dashboardVals(), this.browseVals());
+  }
+
+  browseVals(){
+    const BLURB={ forschung:'Eigene Experimente und Forschungsprojekte — von der Werkbank bis zur EU-Bühne.', mathematik:'Knobeln, beweisen, Olympiaden — für alle, die Zahlen lieben.', informatik:'Programmieren, Algorithmen und Logik — vom Einsteiger-Quiz bis zur IOI.', technik:'Hardware, Robotik, Sensorik und Prototypen — wenn deine Idee gebaut werden will.', wirtschaft:'Gründen, pitchen, analysieren — bring deine Business-Idee aufs Podium.', sprache:'Debattieren, schreiben, Sprachen leben — Rhetorik und Kreativität zählen.', gesellschaft:'Wissen, Politik und Gesellschaft — zeig, was in dir steckt.', umwelt:'Nachhaltigkeit zum Anfassen — Projekte mit echter Wirkung.', kunst:'Bühne frei für Musik und Kunst — Talent trifft Wettbewerb.' };
+    const all=this.allDisplay({context:'browse'}).filter(c=>!c.isVariant); const sel=this.state.browseFilter;
+    const chips=this.catChips(all, sel, (c)=>this.setBrowse(c));
+    let list = sel==='alle'? all.slice() : all.filter(c=>c.catKey===sel);
+    list = list.filter(c=>this.matchesFacets(c));
+    list.sort((a,b)=>a.name.localeCompare(b.name));
+    const cm = sel!=='alle'? this.CATS[sel] : null;
+    const banner = (sel==='alle')
+      ? { isCat:false, title:'Alle Felder', sub:'Stöbere durch alle Wettbewerbe — neun Felder, voll filterbar, ohne persönliche Bewertung.', bg:'#181612', count:list.length, bigIcon:null }
+      : { isCat:true, title:cm.label, sub:BLURB[sel]||'', bg:cm.color, count:list.length, bigIcon:this.iconFor(sel,'#ffffff') };
+    return { browseChips:chips, browseList:list, browseBanner:banner, browseCount:list.length, browseEmpty:list.length===0 };
+  }
+
+  dashboardVals(){
+    const all=this.allDisplay();
+    const saved=this.state.savedIds.map(id=>all.find(c=>c.id===id)).filter(Boolean);
+    if(saved.length===0) return { dashEmpty:true, dashHasSaved:false, dashCount:0, dashStartQuiz:()=>this.startQuiz(), dashBrowse:()=>this.goBrowse() };
+    const sortedSaved=saved.slice().sort((a,b)=>(a.daysLeft==null?9999:a.daysLeft)-(b.daysLeft==null?9999:b.daysLeft));
+    const dayVals=saved.map(c=>c.daysLeft).filter(d=>d!=null);
+    const maxDays=Math.max.apply(null, dayVals.concat([30]));
+    const pins=sortedSaved.filter(c=>c.daysLeft!=null).map(c=>({ name:c.name, daysLeft:c.daysLeft, leftPct:Math.min(94,Math.max(6, Math.round(c.daysLeft/maxDays*100))), color:this.urgencyColor(c.daysLeft), open:()=>this.openDetail(c.id) }));
+    const trackers=sortedSaved.map(c=>{ const prog=this.state.phaseProgress[c.id]||0; const total=c.funnel.length; const phases=c.funnel.map((f,i)=>({ name:f.shortName, labelColor:(i<=prog?'#181612':'#9A9484'), labelWeight:(i===prog?'700':'500') })); const cur=c.funnel[Math.min(prog,total-1)]; const pct=Math.round(((prog+1)/total)*100); const canAdv=prog<total-1; return { id:c.id, name:c.name, catLabel:c.catLabel, catColor:c.catColor, catTint:c.catTint, matchWord:c.matchWord, matchColor:c.matchColor, daysLeft:c.daysLeft, deadlineLabel:c.deadlineLabel, urgencyWord:c.urgencyWord, urgencyColor:this.urgencyColor(c.daysLeft), icon:this.iconFor(c.catKey,c.catColor), phases, pct, curName:cur?cur.name:'', advance:()=>this.advancePhase(c.id,total), advanceLabel:canAdv?'Phase geschafft – weiter':'Im Finale angekommen', advanceOpacity:canAdv?'1':'0.45', advanceEvents:canAdv?'auto':'none', open:()=>this.openDetail(c.id), remove:()=>this.toggleSave(c.id) }; });
+    const bestSaved=saved.slice().sort((a,b)=>b.score-a.score)[0];
+    return { dashEmpty:false, dashHasSaved:true, dashCount:saved.length, dashBestWord:bestSaved?bestSaved.matchWord:'—', dashBestColor:bestSaved?bestSaved.matchColor:'#9A8F7A', dashNextDays:(dayVals.length?Math.min.apply(null,dayVals):'—'), dashNextName:sortedSaved[0].name, dashNextColor:this.urgencyColor(dayVals.length?Math.min.apply(null,dayVals):null), timelinePins:pins, timelineMaxLabel:'in '+maxDays+' Tagen', trackers, dashStartQuiz:()=>this.startQuiz(), dashBrowse:()=>this.goBrowse() };
+  }
+
+  detailVals(){
+    const id=this.state.activeId; if(!id) return { hasDetail:false };
+    const all=this.allDisplay(); const c=all.find(x=>x.id===id); if(!c) return { hasDetail:false };
+    const f=c.funnel||[]; const nums=f.map(s=>s&&typeof s.count==='number'&&s.count>0?s.count:null).filter(Boolean); const maxC=Math.max.apply(null, nums.concat([1]));
+    const detailFunnel=f.map((s,i)=>{ const last=i===f.length-1; const count=s&&typeof s.count==='number'&&s.count>0?s.count:null; const widthPct=count?Math.round(38+62*(Math.log(count+1)/Math.log(maxC+1))):Math.max(46,100-i*12); const next=f[i+1]; const nextCount=next&&typeof next.count==='number'&&next.count>0?next.count:null; const advancePct=(count&&nextCount)?Math.max(1,Math.round(nextCount/count*100)):null; return { name:s.name, label:s.label||'', note:s.note||'', widthPct, rank:i+1, isLast:last, hasNext:!!next, advanceText: advancePct?('≈ '+advancePct+'% kommen weiter'):'', barBg: last?'#E0A52C':c.catColor, textColor: last?'#181612':'#FBF9F2' }; });
+    let related=all.filter(x=>x.catKey===c.catKey && x.id!==id);
+    if(related.length<3){ const more=all.filter(x=>x.id!==id && x.catKey!==c.catKey).sort((a,b)=>b.score-a.score); related=related.concat(more); }
+    related=related.slice(0,3);
+    return {
+      hasDetail:true, dc:c, detailIcon:this.iconFor(c.catKey,c.catColor),
+      detailFunnel, detailReasons:c.reasons, detailRelated:related,
+      detailPrizeChips:c.prizeTypes.map(t=>this.prizeWord(t)),
+      detailFacts:[ {k:'Wer kann mit?',v:c.audienceLabel}, {k:'Alter / Klasse',v:c.gradeLabel}, {k:'Modus',v:c.modusLabel}, {k:'Aufwand',v:c.effortLabel}, {k:'Reichweite',v:c.regionLabel}, {k:'Format',v:c.format} ],
+      detailSaved:c.saved, detailNotSaved:!c.saved, detailSaveLabel:c.saved?'Gemerkt ✓':'Merken',
+      detailToggle:()=>this.toggleSave(c.id), detailBack:()=>this.back(),
+      detailDeadlineColor:this.urgencyColor(c.daysLeft), detailWebsiteHref:'https://'+c.website
+    };
+  }
+}
+</script>
+</body>
+</html>

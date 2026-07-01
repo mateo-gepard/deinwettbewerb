@@ -1,0 +1,60 @@
+{
+  "id": "schulwettbewerb-zur-entwicklungspolitik",
+  "name": "Schulwettbewerb zur Entwicklungspolitik - alle fuer EINE WELT fuer alle",
+  "official_url": "https://www.eineweltfueralle.de/",
+  "category": "gesellschaft",
+  "category_changed": false,
+  "category_note": "Globales Lernen, Entwicklungspolitik und Nachhaltigkeit; Gesellschaft bleibt Hauptkategorie, Umwelt/Nachhaltigkeit sind starke Facetten.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "team",
+    "region": "de",
+    "effort": 3,
+    "audience": ["schueler"],
+    "grade_label": "Klasse 1-13 aller Schulformen; Klassen, Teams, Arbeits- und Lerngruppen",
+    "notes": "Alle zwei Jahre; naechste Wettbewerbsrunde startet zum Schuljahresbeginn 2027/28."
+  },
+  "prize": {
+    "label": "Ueber 100 Preise im Gesamtwert von ueber 50.000 Euro; Hauptpreise 4 x 2.000/1.000/500 Euro, Schulpreise bis 5.000 Euro",
+    "types": ["geld", "sachpreis", "reise", "netzwerk"],
+    "total_value_eur": 50000,
+    "per_round": [
+      {"round": "Kategorien 1-4", "prize": "Je Kategorie 1. Platz 2.000 Euro, 2. Platz 1.000 Euro, 3. Platz 500 Euro"},
+      {"round": "Anerkennungspreise", "prize": "100 Anerkennungspreise zu je 100 Euro"},
+      {"round": "Schulpreis", "prize": "5 x 5.000 Euro sowie 10 x 200 Euro fuer Schulen"},
+      {"round": "Preisverleihung", "prize": "Delegationen der Gewinnergruppen werden zur Preisverleihung nach Berlin eingeladen"}
+    ]
+  },
+  "funnel": [
+    {"name": "Wettbewerbsstart", "count": null},
+    {"name": "Einreichung", "count": null},
+    {"name": "Juryverfahren", "count": null},
+    {"name": "Preise", "count": 100},
+    {"name": "Preisverleihung Berlin", "count": null}
+  ],
+  "deadline": {"date": null, "text": "Runde 2025/26 beendet; naechste Runde startet zum Schuljahresbeginn 2027/28, Einsendeschluss voraussichtlich Februar/Maerz 2028"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Der Schulwettbewerb zur Entwicklungspolitik ermutigt Klassen, Teams und Lerngruppen, globale Herausforderungen zu recherchieren und eigene Ideen fuer eine gerechtere und nachhaltigere Welt zu entwickeln. Eingereicht werden koennen Texte, Fotos, Filme, Kunstwerke, Theater, Musik, Plakate oder digitale Arbeiten.",
+  "team_size": {"min": 2, "max": null},
+  "fit_suppress": ["startup", "business_model", "entrepreneurship", "pitch", "hardware", "sensor", "engineering"],
+  "facets": {
+    "themen": ["gesellschaft", "politik", "umwelt", "nachhaltigkeit", "entwicklung"],
+    "formate": ["projekt", "recherche", "kreativ"],
+    "reifegrad": ["idee", "konzept", "prototyp"],
+    "kosten": "kostenlos",
+    "praesenz": ["hybrid"]
+  },
+  "sources": [
+    "https://www.eineweltfueralle.de/",
+    "https://www.eineweltfueralle.de/der-schulwettbewerb-zur-entwicklungspolitik/thema-2025/2026",
+    "https://www.eineweltfueralle.de/der-schulwettbewerb-zur-entwicklungspolitik/preise-des-schulwettbewerbs-zur-entwicklungspolitik",
+    "https://www.eineweltfueralle.de/der-schulwettbewerb-zur-entwicklungspolitik/haeufig-gestellte-fragen-zum-schulwettbewerb-zur-entwicklungspolitik"
+  ],
+  "corrections": [
+    "Naechste Runde 2027/28 und beendetem Status der Runde 2025/26 ergaenzt",
+    "Preisstruktur mit ueber 50.000 Euro, Hauptpreisen, Anerkennungspreisen und Schulpreisen ergaenzt",
+    "Nachhaltigkeits-/Entwicklungspolitik-Facetten und Startup-Suppression ergaenzt"
+  ],
+  "confidence": "high"
+}

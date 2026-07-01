@@ -1,0 +1,40 @@
+{
+  "id": "european-charlemagne-youth-prize",
+  "name": "European Charlemagne Youth Prize",
+  "official_url": "https://youth.europarl.europa.eu/more-information/charlemagne-prize.html",
+  "category": "gesellschaft",
+  "category_changed": false,
+  "category_note": "Europäische Jugendprojekte und gesellschaftliches Engagement.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "beides",
+    "region": "eu",
+    "effort": 2,
+    "audience": ["studierende", "junge_erwachsene"],
+    "grade_label": "16-30 Jahre",
+    "notes": "Projekte junger Menschen mit europäischer Dimension."
+  },
+  "age_min": 16,
+  "age_max": 30,
+  "prize": {
+    "label": "Geldpreise bis 7.500 Euro, Reise und europäische Sichtbarkeit",
+    "types": ["geld", "reise", "netzwerk"],
+    "total_value_eur": 15000,
+    "per_round": [
+      {"round": "National Selection", "prize": "Projekt mit europäischer Dimension einreichen"},
+      {"round": "European Award", "prize": "1. Preis 7.500 Euro, 2. Preis 5.000 Euro, 3. Preis 2.500 Euro sowie Reise und Netzwerk"}
+    ]
+  },
+  "funnel": [
+    {"name": "Bewerbung", "count": null},
+    {"name": "Nationale Auswahl", "count": null},
+    {"name": "Europäische Preisverleihung", "count": null}
+  ],
+  "deadline": {"date": null, "text": "Bewerbungsphase jährlich; aktuelle Frist auf der offiziellen Seite"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Der European Charlemagne Youth Prize prämiert Jugendprojekte mit europäischer Dimension. Er passt zu gesellschaftlichem Engagement, Demokratie, Europa, Austausch und Projekten mit Wirkung.",
+  "sources": ["https://youth.europarl.europa.eu/more-information/charlemagne-prize.html"],
+  "corrections": ["neu ergänzt", "EU-Jugendpreis und Preisgeld ergänzt"],
+  "confidence": "high"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "stockholm-junior-water-prize",
+  "name": "Stockholm Junior Water Prize",
+  "official_url": "https://siwi.org/stockholm-junior-water-prize/",
+  "category": "umwelt",
+  "category_changed": false,
+  "category_note": "Wasser-, Umwelt- und Nachhaltigkeitsforschung.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "beides",
+    "region": "international",
+    "effort": 3,
+    "audience": ["schueler", "junge_erwachsene"],
+    "grade_label": "15-20 Jahre",
+    "notes": "Wasserbezogene Forschungs- und Innovationsprojekte junger Menschen."
+  },
+  "age_min": 15,
+  "age_max": 20,
+  "prize": {
+    "label": "Internationaler Wasserpreis, Reise und Forschungsnetzwerk",
+    "types": ["geld", "reise", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Nationaler Wettbewerb", "prize": "Wasserbezogenes Projekt einreichen und national qualifizieren"},
+      {"round": "Internationales Finale", "prize": "Internationaler Preis, Reise und Netzwerk im Wasser-/Umweltbereich"}
+    ]
+  },
+  "funnel": [
+    {"name": "Projekt / nationale Auswahl", "count": null},
+    {"name": "Nationaler Gewinner", "count": null},
+    {"name": "Internationales Finale", "count": null}
+  ],
+  "deadline": {"date": null, "text": "nationale Wettbewerbe und internationales Finale jährlich"},
+  "fit_suppress": ["hardware", "engineering", "prototype"],
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Der Stockholm Junior Water Prize zeichnet junge Wasser-, Klima- und Umweltprojekte aus. Er ist ein starker Match für Nachhaltigkeit, Wasserqualität, Ökosysteme, Technik und Forschung.",
+  "sources": ["https://siwi.org/stockholm-junior-water-prize/"],
+  "corrections": ["neu ergänzt", "Wasser-/Umweltfokus und Altersfenster ergänzt"],
+  "confidence": "high"
+}

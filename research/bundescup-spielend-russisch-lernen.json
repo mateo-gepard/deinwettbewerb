@@ -1,0 +1,57 @@
+{
+  "id": "bundescup-spielend-russisch-lernen",
+  "name": "Bundescup Spielend Russisch lernen",
+  "official_url": "https://www.spielendrussisch.de/",
+  "category": "sprache",
+  "category_changed": false,
+  "category_note": "Spielerisches Russisch-Sprachturnier, kein klassischer Fremdsprachen-Essay oder Olympiade.",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "team",
+    "region": "de",
+    "effort": 1,
+    "audience": ["schueler"],
+    "grade_label": "Schueler:innen-Teams; je Team ein:e Russischkoenner:in und ein:e Sprachneuling",
+    "notes": "Zweier-Teams spielen mit der deutsch-russischen Ausgabe von New Amici; gemeldete Schulsiegerteams koennen zum Cupwochenende eingeladen werden."
+  },
+  "prize": {
+    "label": "Finalwochenende in Naumburg, attraktive Sachpreise fuer Teilnehmende und Gewinner:innen",
+    "types": ["sachpreis", "reise", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Schulinterne Runde", "prize": "Schulsiegerteam qualifiziert sich fuer die Meldung zum Cupwochenende"},
+      {"round": "Bundesfinale / Cupwochenende", "prize": "Maximal 36 Teams werden eingeladen; Teilnahme am Finalwochenende in Naumburg"},
+      {"round": "Gewinnerteams", "prize": "Attraktive Sachpreise rund um Lernen und Sprachfoerderung; konkrete Werte werden nicht veroeffentlicht"}
+    ]
+  },
+  "funnel": [
+    {"name": "Schulinterne Runde", "count": null},
+    {"name": "Gemeldete Gewinnerteams", "count": null},
+    {"name": "Bundesfinale / Cupwochenende", "count": 36},
+    {"name": "Gewinnerteams", "count": null}
+  ],
+  "deadline": {"date": "2026-07-31", "text": "Meldeschluss fuer Gewinnerteams: 31. Juli 2026; Finale 6.-8. November 2026 in Naumburg an der Saale"},
+  "participants_total": null,
+  "participants_final": 36,
+  "blurb": "Beim Bundescup Spielend Russisch lernen treten Zweier-Teams mit einem Russischkoenner und einem Sprachneuling im Sprachlernspiel New Amici gegeneinander an. Das Finale 2026 findet vom 6. bis 8. November in Naumburg an der Saale statt.",
+  "team_size": {"min": 2, "max": 2},
+  "fit_suppress": ["startup", "business_model", "entrepreneurship", "pitch", "hardware", "sensor", "engineering", "prototype"],
+  "facets": {
+    "themen": ["sprache", "fremdsprache", "russisch"],
+    "formate": ["aufgaben", "quiz"],
+    "reifegrad": ["keine_idee", "idee"],
+    "kosten": "kostenlos",
+    "praesenz": ["praesenz"]
+  },
+  "sources": [
+    "https://www.spielendrussisch.de/",
+    "https://www.deutsch-russisches-forum.de/anmeldung-zum-bundescup-spielend-russisch-lernen-2021/4811654",
+    "https://www.begabungslotse.de/foerderangebote/bundescup-spielend-russisch-lernen"
+  ],
+  "corrections": [
+    "Teamgroesse 2 und gemischtes Team aus Russischkoenner:in und Sprachneuling ergaenzt",
+    "Meldeschluss 31. Juli 2026 und Finale 6.-8. November 2026 in Naumburg ergaenzt",
+    "Finalfeld auf maximal 36 Teams ergaenzt"
+  ],
+  "confidence": "high"
+}

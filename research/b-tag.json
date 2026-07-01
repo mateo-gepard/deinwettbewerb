@@ -1,0 +1,47 @@
+{
+  "id": "b-tag",
+  "name": "B-Tag",
+  "official_url": "https://www.machtmathe.de/",
+  "category": "mathematik",
+  "category_changed": false,
+  "category_note": "",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "team",
+    "region": "de",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "Oberstufe (Klasse 10–13)",
+    "notes": "NRW-spezifisch (organisiert von Bezirksregierung Köln / Freudenthal-Institut Utrecht). Teams à 3–4 Schüler. Wettbewerb läuft parallel zur Alympiade."
+  },
+  "prize": {
+    "label": "Urkunden; Top-4-Teams zum 2-tägigen Workshop in Soest",
+    "types": ["sachpreis"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Schulrunde (November, freitags 8–15 Uhr)", "prize": "Teilnahmezertifikat; bestes Team der Schule nominiert"},
+      {"round": "Landesauswahl", "prize": "Urkunde; Top-4-Teams qualifizieren sich fürs Finale"},
+      {"round": "Finale (Workshop Soest, Jun./Jul.)", "prize": "Teilnahme an zweitägigem wissenschaftlichem Workshop; Urkunden"}
+    ]
+  },
+  "funnel": [
+    {"name": "Schulrunde", "count": null},
+    {"name": "Landesauswahl", "count": null},
+    {"name": "Finale Workshop Soest", "count": 16}
+  ],
+  "deadline": {"date": "2025-11-10", "text": "Anmeldeschluss Schulen: 10. Nov. 2025 (für Wettbewerbstag 13./14. Nov. 2025); nächster Zyklus ab Herbst 2026"},
+  "participants_total": null,
+  "participants_final": 16,
+  "blurb": "Der B-Tag ist ein eintägiger Mathematik-Wettbewerb für Oberstufenteams (3–4 Schüler) in NRW, veranstaltet vom Freudenthal-Institut Utrecht. Teams bearbeiten an einem Freitag im November offene mathematische Problemstellungen und reichen ihre Lösung ein. Die vier besten Teams des Bundeslandes nehmen an einem zweitägigen Workshop in Soest teil.",
+  "sources": [
+    "https://www.machtmathe.de/",
+    "https://www.machtmathe.de/ablaufb.html",
+    "https://www.machtmathe.de/termine.html"
+  ],
+  "corrections": [
+    "Wettbewerb ist NRW-spezifisch, nicht bundesweit – in labels.notes vermerkt",
+    "Preise präzisiert: kein Geldpreis, Finale = Workshop in Soest",
+    "Termine 2025/26 ergänzt: Schulrunde 13./14. Nov. 2025, Finale Jun./Jul. 2026"
+  ],
+  "confidence": "high"
+}

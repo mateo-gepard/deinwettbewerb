@@ -1,0 +1,38 @@
+{
+  "id": "wirtschaftswissen-im-wettbewerb",
+  "name": "Wirtschaftswissen im Wettbewerb",
+  "official_url": "https://wjd.de/projekte/wirtschaftswissen-im-wettbewerb/",
+  "category": "wirtschaft",
+  "category_changed": false,
+  "category_note": "Wirtschaftsquiz und Schulfinale.",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "einzel",
+    "region": "de",
+    "effort": 1,
+    "audience": ["schueler"],
+    "grade_label": "Klasse 9",
+    "notes": "Quizformat zu Wirtschaft, Unternehmen und Allgemeinwissen."
+  },
+  "prize": {
+    "label": "Urkunden, Sachpreise und Bundesfinale",
+    "types": ["sachpreis", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Schul-/Kreisrunde", "prize": "Quizwertung und regionale Auszeichnungen"},
+      {"round": "Bundesfinale", "prize": "Finalteilnahme, Sachpreise und Netzwerk mit Wirtschaftsjunioren"}
+    ]
+  },
+  "funnel": [
+    {"name": "Schulrunde", "count": null},
+    {"name": "Regionalrunde", "count": null},
+    {"name": "Bundesfinale", "count": null}
+  ],
+  "deadline": {"date": null, "text": "Schuljahr 2026/2027; Finale im Frühjahr, regionale Termine über Wirtschaftsjunioren"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Wirtschaftswissen im Wettbewerb ist ein niedrigschwelliger Quizwettbewerb für wirtschaftliches Grundwissen. Er passt zu Schüler:innen, die ökonomische Zusammenhänge, Unternehmen und Allgemeinwissen ausprobieren wollen.",
+  "sources": ["https://wjd.de/projekte/wirtschaftswissen-im-wettbewerb/"],
+  "corrections": ["neu ergänzt", "als niedrigschwelliger Wirtschafts-Aufgabenwettbewerb markiert"],
+  "confidence": "medium"
+}

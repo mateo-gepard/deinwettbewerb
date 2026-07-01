@@ -1,0 +1,56 @@
+{
+  "id": "bundeswettbewerb-fremdsprachen-solo",
+  "name": "Bundeswettbewerb Fremdsprachen SOLO",
+  "official_url": "https://www.bundeswettbewerb-fremdsprachen.de/solo",
+  "category": "sprache",
+  "category_changed": false,
+  "category_note": "Einzelwettbewerb fuer Fremdsprachen; keine Startup-, Business- oder Techniksignale.",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "einzel",
+    "region": "de",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "Klasse 8-10",
+    "notes": "Ein Fremdsprachenwettbewerb mit Anmeldung, kreativer/medialer Vorleistung und zentralem Wettbewerbstag."
+  },
+  "prize": {
+    "label": "Geld- und Sachpreise, Urkunden sowie Qualifikation/Einladung fuer hoehere Runden bzw. Sprachenturnier",
+    "types": ["geld", "sachpreis", "stipendium"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Anmeldung / Vorbereitung", "prize": "Teilnahme am bundesweiten Wettbewerb und Wettbewerbsunterlagen"},
+      {"round": "SOLO-Wettbewerbstag", "prize": "Bewertung der fremdsprachlichen Leistungen; Urkunden und Landesauszeichnungen"},
+      {"round": "Landes-/Bundesauszeichnungen", "prize": "Geld- und Sachpreise; sehr gute Teilnehmende koennen fuer weitere Bundesrunden bzw. das Sprachenturnier beruecksichtigt werden"}
+    ]
+  },
+  "funnel": [
+    {"name": "Anmeldung", "count": null},
+    {"name": "SOLO-Wettbewerbstag", "count": null},
+    {"name": "Landespreise", "count": null},
+    {"name": "Bundesauswahl / Sprachenturnier", "count": null}
+  ],
+  "deadline": {"date": "2026-10-06", "text": "Anmeldung bis 6. Oktober 2026; Wettbewerbstag im Januar 2027"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "SOLO ist die Einzelkategorie des Bundeswettbewerbs Fremdsprachen fuer Schueler:innen der Klassen 8 bis 10. Gefragt sind Sprachverstaendnis, kreative Vorleistung und Aufgabenloesung in einer Fremdsprache.",
+  "team_size": {"min": 1, "max": 1},
+  "fit_suppress": ["startup", "business_model", "entrepreneurship", "pitch", "hardware", "sensor", "engineering", "prototype"],
+  "facets": {
+    "themen": ["sprache", "fremdsprache"],
+    "formate": ["aufgaben", "kreativ"],
+    "reifegrad": ["keine_idee", "idee"],
+    "kosten": "kostenlos",
+    "praesenz": ["hybrid"]
+  },
+  "sources": [
+    "https://www.bundeswettbewerb-fremdsprachen.de/solo",
+    "https://www.bundeswettbewerb-fremdsprachen.de/"
+  ],
+  "corrections": [
+    "Aufwand von niedrig auf mittel gesetzt, weil Vorbereitung und Wettbewerbstag zusammenkommen",
+    "Anmeldeschluss 6. Oktober 2026 und Funnel ergaenzt",
+    "Startup-/Technik-Fehlsignale unterdrueckt"
+  ],
+  "confidence": "high"
+}

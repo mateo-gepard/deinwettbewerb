@@ -1,0 +1,43 @@
+{
+  "id": "informatik-olympiade-deutschland",
+  "name": "Informatik-Olympiade (IOI-Auswahlwettbewerb Deutschland)",
+  "official_url": "https://bwinf.de/olympiade/",
+  "category": "informatik",
+  "category_changed": false,
+  "category_note": "",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "einzel",
+    "region": "international",
+    "effort": 3,
+    "audience": ["schueler"],
+    "grade_label": "bis 20 Jahre, Schüler/innen",
+    "notes": "Einstieg über Bundeswettbewerb Informatik (2. Runde); Auswahlverfahren Aug.–Jun. mit mehreren Präsenzlehrgängen"
+  },
+  "prize": {
+    "label": "Gold-, Silber- und Bronzemedaillen bei IOI/BOI/CEOI; Nationalteam-Nominierung",
+    "types": ["sachpreis", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Qualifikation (Vorauswahl Aug.–Nov. 2025)", "prize": "Aufnahme in das Auswahlverfahren"},
+      {"round": "Auswahlverfahren / Lehrgänge (Dez. 2025–Jun. 2026)", "prize": "Präsenzlehrgänge (Übungen, Contests); 4 Plätze für IOI-Nationalteam"},
+      {"round": "BOI (Finnland, 15.–19. Apr. 2026)", "prize": "Gold/Silber/Bronze-Medaillen (Baltische Informatik-Olympiade)"},
+      {"round": "CEOI (Slowenien, Sommer 2026)", "prize": "Gold/Silber/Bronze-Medaillen (Mitteleuropäische Informatik-Olympiade)"},
+      {"round": "IOI (Usbekistan, 9.–16. Aug. 2026)", "prize": "Gold/Silber/Bronze-Medaillen (Internationale Informatik-Olympiade)"}
+    ]
+  },
+  "funnel": [
+    {"name": "Qualifikation (Vorauswahl)", "count": null},
+    {"name": "Auswahlverfahren / Lehrgänge", "count": null},
+    {"name": "IOI-Nationalteam", "count": 4}
+  ],
+  "deadline": {"date": "2025-11-30", "text": "Vorauswahl bis ca. November 2025 (genaues Datum auf bwinf.de)"},
+  "participants_total": null,
+  "participants_final": 4,
+  "blurb": "Der IOI-Auswahlwettbewerb des BWINF ermittelt das vierköpfige deutsche Nationalteam für die Internationale Informatik-Olympiade. Das Auswahlverfahren läuft von August bis Juni über mehrere Präsenzlehrgänge; Teilnahmevoraussetzung ist das Bestehen der 2. Runde des Bundeswettbewerbs Informatik. 2026 findet die IOI in Usbekistan statt.",
+  "sources": [
+    "https://bwinf.de/olympiade/"
+  ],
+  "corrections": ["Name präzisiert: 'IOI-Auswahlwettbewerb Deutschland' (kein eigenständiger Wettbewerb, sondern Auswahlpfad)", "Termine 2026 (BOI Finnland, CEOI Slowenien, IOI Usbekistan) eingetragen", "Runden-Preise differenziert"],
+  "confidence": "high"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "mcm-icm",
+  "name": "Mathematical Contest in Modeling / Interdisciplinary Contest in Modeling",
+  "official_url": "https://www.comap.com/contests/mcm-icm",
+  "category": "mathematik",
+  "category_changed": false,
+  "category_note": "Mathematisches und interdisziplinäres Modellieren für Studierende.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "team",
+    "region": "international",
+    "effort": 3,
+    "audience": ["studierende"],
+    "grade_label": "Studierende",
+    "notes": "Hochschulteams lösen Modellierungsprobleme in einem mehrtägigen Online-Contest."
+  },
+  "prize": {
+    "label": "Internationale Auszeichnungen, Ranking und Zertifikate",
+    "types": ["sachpreis", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Contest", "prize": "Mathematisches oder interdisziplinäres Modell mit Bericht einreichen"},
+      {"round": "Judging", "prize": "Internationale Awards, Ranking und Zertifikate"}
+    ]
+  },
+  "funnel": [
+    {"name": "Teamregistrierung", "count": null},
+    {"name": "Modellierungsbericht", "count": null},
+    {"name": "Awards", "count": null}
+  ],
+  "deadline": {"date": null, "text": "Contest jährlich im Januar/Februar; Registrierung über COMAP"},
+  "fit_suppress": ["software", "coding"],
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "MCM/ICM ist einer der bekanntesten internationalen Modellierungswettbewerbe für Studierende. Er passt zu Mathematik, Simulation, Datenanalyse, Interdisziplinarität und Teamarbeit.",
+  "sources": ["https://www.comap.com/contests/mcm-icm"],
+  "corrections": ["neu ergänzt", "Studierenden-Modellierungsformat ergänzt"],
+  "confidence": "medium"
+}

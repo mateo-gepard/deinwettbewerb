@@ -1,0 +1,44 @@
+{
+  "id": "deutsche-olympiade-der-geowissenschaften",
+  "name": "Deutsche Olympiade der Geowissenschaften",
+  "official_url": "https://fh-dggv.de/geoolympiade/",
+  "category": "forschung",
+  "category_changed": false,
+  "category_note": "Auswahlwettbewerb fuer geowissenschaftlich interessierte Schueler:innen",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "einzel",
+    "region": "international",
+    "effort": 3,
+    "audience": ["schueler"],
+    "grade_label": "Klasse 9-12 bzw. bis 19 Jahre",
+    "notes": "Deutscher Auswahlweg fuer die International Earth Science Olympiad (IESO); schriftliche/mehrstufige Auswahl mit Trainings- und Finalphase."
+  },
+  "prize": {
+    "label": "Zertifikate, Trainingscamp und Chance auf IESO-Teamplatz",
+    "types": ["reise", "sachpreis", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Deutsche Olympiade", "prize": "Zertifikate/Auszeichnungen und Auswahl fuer weitere Foerder-/Trainingsstufen"},
+      {"round": "Final-/Trainingsphase", "prize": "Vorbereitungscamp und Auswahl fuer das deutsche IESO-Team"},
+      {"round": "IESO", "prize": "Internationale Teilnahme mit Medaillen-/Auszeichnungschance; keine nationalen Euro-Preisgelder ausgewiesen"}
+    ]
+  },
+  "funnel": [
+    {"name": "Wettbewerbsphase", "count": null},
+    {"name": "Final-/Trainingsauswahl", "count": null},
+    {"name": "IESO-Team", "count": 4}
+  ],
+  "deadline": {"date": "2026-11-11", "text": "Wettbewerbsphase 11.-12. November 2026"},
+  "participants_total": null,
+  "participants_final": 4,
+  "blurb": "Die Deutsche Olympiade der Geowissenschaften ist der nationale Auswahlwettbewerb fuer die International Earth Science Olympiad. Sie richtet sich an geowissenschaftlich interessierte Schueler:innen und fuehrt ueber Auswahl- und Trainingsstufen zum vierkoepfigen IESO-Team.",
+  "age_max": 19,
+  "facets": {"formate": ["olympiade", "aufgaben"], "kosten": "kostenlos", "praesenz": ["hybrid"]},
+  "sources": [
+    "https://fh-dggv.de/geoolympiade/",
+    "https://www.dvgeo.org/wettbewerbe/deutsche-olympiade-der-geowissenschaften/"
+  ],
+  "corrections": ["Region auf international korrigiert, da nationaler Auswahlweg zur IESO", "Aufwand auf hoch gesetzt", "IESO-Teamgroesse 4 ergaenzt"],
+  "confidence": "medium"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "theatertreffen-der-jugend",
+  "name": "Theatertreffen der Jugend",
+  "official_url": "https://www.berlinerfestspiele.de/treffen-junge-szene/theatertreffen-der-jugend",
+  "category": "kunst",
+  "category_changed": false,
+  "category_note": "Bundeswettbewerb und Festival fuer junge Theaterensembles.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "team",
+    "region": "de",
+    "effort": 3,
+    "audience": ["schueler", "junge_erwachsene"],
+    "grade_label": "Junge Theatergruppen, Schultheater, freie Gruppen und Jugendclubs; typischerweise 11-21 Jahre",
+    "notes": "Preis ist die Einladung zum einwoechigen Festival nach Berlin; Bewerbungen fuer 2027 ab Oktober 2026."
+  },
+  "prize": {
+    "label": "Einladung zum einwoechigen Theatertreffen der Jugend nach Berlin; Reise, Unterkunft und Verpflegung werden uebernommen",
+    "types": ["reise", "mentoring", "netzwerk", "sachpreis"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Bewerbung", "prize": "Theaterproduktion, Performance oder Stueck einreichen"},
+      {"round": "Jury-Auswahl", "prize": "Auswahl bemerkenswerter Produktionen"},
+      {"round": "Theatertreffen", "prize": "Einladung nach Berlin, oeffentliche Auffuehrung, Workshops, Nachgespraeche; Reise/Unterkunft/Verpflegung uebernommen"}
+    ]
+  },
+  "funnel": [
+    {"name": "Bewerbungen 2026", "count": 103},
+    {"name": "Ausgewaehlte Produktionen 2026", "count": 7},
+    {"name": "Festival Berlin", "count": null}
+  ],
+  "deadline": {"date": null, "text": "Theatertreffen der Jugend 2026 fand 30. Mai bis 6. Juni 2026 statt; Bewerbungen fuer 2027 ab Oktober 2026"},
+  "participants_total": 103,
+  "participants_final": 7,
+  "blurb": "Das Theatertreffen der Jugend zeichnet bemerkenswerte Theaterarbeiten junger Ensembles aus. Die ausgewaehlten Gruppen reisen zum Festival nach Berlin, praesentieren ihre Produktionen und arbeiten in Workshops mit Profis.",
+  "age_min": 11,
+  "age_max": 21,
+  "team_size": {"min": 2, "max": null},
+  "fit_suppress": ["startup", "business_model", "entrepreneurship", "hardware", "sensor", "engineering"],
+  "facets": {
+    "themen": ["kunst", "theater", "gesellschaft"],
+    "formate": ["projekt", "kreativ", "praesentation"],
+    "reifegrad": ["konzept", "prototyp", "pilot"],
+    "kosten": "kostenlos",
+    "praesenz": ["praesenz"]
+  },
+  "sources": [
+    "https://www.berlinerfestspiele.de/treffen-junge-szene/theatertreffen-der-jugend",
+    "https://www.berlinerfestspiele.de/treffen-junge-szene/theatertreffen-der-jugend/das-treffen/bewerbung",
+    "https://nachtkritik.de/index.php?catid=126&id=26730%3Aberlin-theatertreffen-der-jugend-auswahl-2026&option=com_content&view=article",
+    "https://www.berlinerfestspiele.de/treffen-junge-szene"
+  ],
+  "corrections": [
+    "Bewerbungen 2026 und sieben ausgewaehlte Produktionen ergaenzt",
+    "Preis als Festival-Einladung mit uebernommenen Reise-/Unterkunfts-/Verpflegungskosten konkretisiert",
+    "Bewerbungen fuer 2027 ab Oktober 2026 ergaenzt"
+  ],
+  "confidence": "high"
+}

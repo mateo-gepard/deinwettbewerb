@@ -1,0 +1,39 @@
+{
+  "id": "jugend-komponiert",
+  "name": "Bundeswettbewerb Jugend komponiert",
+  "official_url": "https://www.jugend-komponiert.org/jugend-komponiert/bundeswettbewerb-jugend-komponiert",
+  "category": "kunst",
+  "category_changed": false,
+  "category_note": "Musik/Komposition als Kunst-Kategorie.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "einzel",
+    "region": "de",
+    "effort": 2,
+    "audience": ["schueler", "studierende", "junge_erwachsene"],
+    "grade_label": "junge Komponist:innen bis etwa 22 Jahre",
+    "notes": "Eingereicht werden eigene Kompositionen; Auswahl führt zu Werkstätten und Förderung."
+  },
+  "age_max": 22,
+  "prize": {
+    "label": "Kompositionswerkstatt, Aufführung, Mentoring und Netzwerk",
+    "types": ["mentoring", "netzwerk", "stipendium"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Einreichung", "prize": "Jurybewertung eigener Kompositionen"},
+      {"round": "Auswahl / Werkstatt", "prize": "Teilnahme an Kompositionswerkstatt und fachliche Förderung"}
+    ]
+  },
+  "funnel": [
+    {"name": "Komposition einreichen", "count": null},
+    {"name": "Jury-Auswahl", "count": null},
+    {"name": "Werkstatt / Förderung", "count": null}
+  ],
+  "deadline": {"date": null, "text": "Einreichung jährlich; aktuelle Frist auf der offiziellen Seite"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Jugend komponiert ist ein Bundeswettbewerb für eigene Kompositionen. Die stärksten Beiträge werden nicht nur ausgezeichnet, sondern über Werkstätten und Aufführungsmöglichkeiten weiterentwickelt.",
+  "sources": ["https://www.jugend-komponiert.org/jugend-komponiert/bundeswettbewerb-jugend-komponiert"],
+  "corrections": ["Musik-Projektwettbewerb ergänzt", "Mentoring/Werkstatt als zentraler Preis ergänzt"],
+  "confidence": "medium"
+}

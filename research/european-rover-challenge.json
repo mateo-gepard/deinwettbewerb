@@ -1,0 +1,104 @@
+{
+  "id": "european-rover-challenge",
+  "name": "European Rover Challenge",
+  "official_url": "https://roverchallenge.eu/",
+  "category": "technik",
+  "category_changed": false,
+  "category_note": "Europaweite/internationale Erweiterung fuer den 300er-Ausbau.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "team",
+    "region": "international",
+    "effort": 3,
+    "audience": [
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "grade_label": "Studierenden- und Hochschulteams",
+    "notes": "Batch-1-Erweiterung; aktuelle Ausschreibungsdetails immer auf offizieller Seite pruefen."
+  },
+  "prize": {
+    "label": "Internationale Rover-Challenge, Juryfeedback, Industrie-/Space-Netzwerk und Auszeichnungen",
+    "types": [
+      "sachpreis",
+      "netzwerk",
+      "mentoring",
+      "reise"
+    ],
+    "total_value_eur": null,
+    "per_round": [
+      {
+        "round": "Qualifikation",
+        "prize": "Internationale Rover-Challenge, Juryfeedback, Industrie-/Space-Netzwerk und Auszeichnungen"
+      },
+      {
+        "round": "Vor-Ort/Remote-Wettbewerb",
+        "prize": "Internationale Rover-Challenge, Juryfeedback, Industrie-/Space-Netzwerk und Auszeichnungen"
+      }
+    ]
+  },
+  "funnel": [
+    {
+      "name": "Teamregistrierung",
+      "count": null
+    },
+    {
+      "name": "Technical Documentation",
+      "count": null
+    },
+    {
+      "name": "Qualifikation",
+      "count": null
+    },
+    {
+      "name": "Vor-Ort/Remote-Wettbewerb",
+      "count": null
+    }
+  ],
+  "deadline": {
+    "date": null,
+    "text": "Jaehrliche Registration/Qualification; aktuelle Frist auf Veranstalterseite pruefen"
+  },
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Die European Rover Challenge ist ein internationaler Robotik- und Raumfahrtwettbewerb fuer Hochschulteams. Teams entwickeln Rover-Systeme und treten in mars-/mondnahen Aufgaben mit Navigation, Manipulation und Autonomie an.",
+  "team_size": {
+    "min": 3,
+    "max": null
+  },
+  "facets": {
+    "themen": [
+      "robotik",
+      "raumfahrt",
+      "hardware",
+      "programmieren",
+      "ingenieurwesen"
+    ],
+    "formate": [
+      "projekt",
+      "praesentation"
+    ],
+    "reifegrad": [
+      "prototyp",
+      "pilot"
+    ],
+    "kosten": "kostenpflichtig",
+    "praesenz": [
+      "hybrid"
+    ],
+    "regionScope": "international",
+    "teamGroesse": {
+      "min": 3,
+      "max": null
+    }
+  },
+  "fit_suppress": [],
+  "sources": [
+    "https://roverchallenge.eu/"
+  ],
+  "corrections": [
+    "Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe",
+    "Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+  ],
+  "confidence": "medium"
+}

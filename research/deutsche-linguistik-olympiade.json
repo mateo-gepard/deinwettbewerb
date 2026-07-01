@@ -1,0 +1,50 @@
+{
+  "id": "deutsche-linguistik-olympiade",
+  "name": "Deutsche Linguistik-Olympiade (DOL)",
+  "official_url": "https://linguistikolympiade.de/auswahlwettbewerb/",
+  "category": "sprache",
+  "category_changed": false,
+  "category_note": "",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "einzel",
+    "region": "international",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "ab Klasse 8 (mind. 14 Jahre, max. 19 Jahre)",
+    "notes": "Nur Schüler:innen an deutschen Schulen; Endrunden-Teilnehmende fahren zur IOL"
+  },
+  "prize": {
+    "label": "Urkunden, Buchpreise, Leibniz-Gemeinschaft-Werbegeschenke; Top 4 reisen zur IOL (Bukarest 2026)",
+    "types": ["reise", "sachpreis"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "1. Runde (online, Jan.–Feb.)", "prize": "Qualifikation für Runde 2 (top ca. 80 TN)"},
+      {"round": "2. Runde (online, Feb.–Mär.)", "prize": "Qualifikation für Endrunde (top 13 TN)"},
+      {"round": "Endrunde Berlin (Apr.)", "prize": "Urkunden, Buchpreise, Werbegeschenke der Leibniz-Gemeinschaft; Top 4 bilden deutsches IOL-Team"},
+      {"round": "IOL 2026 Bukarest (26. Jul.–2. Aug. 2026)", "prize": "Internationale Medaillen; Reise nach Bukarest (Finanzierung 2026 noch offen laut Website)"}
+    ]
+  },
+  "funnel": [
+    {"name": "1. Runde", "count": 187},
+    {"name": "2. Runde", "count": 69},
+    {"name": "Endrunde", "count": 13}
+  ],
+  "deadline": {"date": "2027-02-01", "text": "Runde 1 typisch Jan.–Feb. (2026: 12. Jan.–1. Feb.); nächste Ausgabe 2026/27"},
+  "participants_total": 187,
+  "participants_final": 13,
+  "blurb": "Die Deutsche Linguistik-Olympiade (DOL) ist der nationale Auswahlwettbewerb für die Internationale Linguistik-Olympiade (IOL). In drei Runden lösen Schüler:innen ab Klasse 8 linguistische Rätsel zu Grammatik, Schrift und Sprachstruktur. Die vier besten Teilnehmenden bilden das deutsche Team für die IOL; 2026 findet diese in Bukarest statt.",
+  "sources": [
+    "https://linguistikolympiade.de/auswahlwettbewerb/",
+    "https://linguistikolympiade.de/foerderverein/",
+    "https://uepo.de/2026/01/24/deutsche-linguistik-olympiade-2026-gestartet-gewinner-reisen-nach-bukarest/"
+  ],
+  "corrections": [
+    "Org-Name präzisiert: 'Förderverein deutsche Linguistik-Olympiade e.V.' (statt 'Förderverein Deutsche Linguistik-Olympiade')",
+    "Deadlines 2026 ergänzt: Runde 1 12.01.–01.02., Runde 2 28.02.–08.03., Endrunde 16.–18.04.2026",
+    "Teilnehmerzahlen 2026 ergänzt: 187 / 69 / 13",
+    "IOL 2026 Austragungsort: Bukarest, 26. Jul.–2. Aug. 2026",
+    "Reisefinanzierung zur IOL 2026 laut Website noch offen"
+  ],
+  "confidence": "high"
+}

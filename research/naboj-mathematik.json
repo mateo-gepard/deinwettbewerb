@@ -1,0 +1,38 @@
+{
+  "id": "naboj-mathematik",
+  "name": "Náboj Mathematik",
+  "official_url": "https://math.naboj.org/de/de/",
+  "category": "mathematik",
+  "category_changed": false,
+  "category_note": "Internationaler Mathematik-Teamwettbewerb.",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "team",
+    "region": "international",
+    "effort": 1,
+    "audience": ["schueler"],
+    "grade_label": "Sekundarstufe II; Junior- und Senior-Kategorie",
+    "notes": "Teams lösen in begrenzter Zeit möglichst viele Mathematikaufgaben."
+  },
+  "team_size": {"min": 5, "max": 5},
+  "prize": {
+    "label": "Urkunden, Ranglisten und lokale/internationale Auszeichnungen",
+    "types": ["sachpreis", "netzwerk", "reise"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Wettbewerbstag", "prize": "Teamwertung am lokalen Standort und internationaler Vergleich"}
+    ]
+  },
+  "funnel": [
+    {"name": "Team-Anmeldung", "count": null},
+    {"name": "Wettbewerbstag am Standort", "count": null},
+    {"name": "Internationale Rangliste", "count": null}
+  ],
+  "deadline": {"date": null, "text": "Anmeldung und Wettbewerb im Frühjahr; Termine je Standort"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Náboj ist ein internationaler Teamwettbewerb für Mathematik. Fünferteams lösen fortlaufend Aufgaben und werden sowohl lokal als auch international gerankt.",
+  "sources": ["https://math.naboj.org/de/de/"],
+  "corrections": ["als internationales Mathe-Teamformat ergänzt", "Teamgröße 5 ergänzt"],
+  "confidence": "high"
+}

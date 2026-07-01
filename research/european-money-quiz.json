@@ -1,0 +1,47 @@
+{
+  "id": "european-money-quiz",
+  "name": "European Money Quiz",
+  "official_url": "https://www.ebf.eu/priorities/financial-education/european-money-quiz/",
+  "category": "wirtschaft",
+  "category_changed": false,
+  "category_note": "Finanzbildungsquiz fuer 13- bis 15-Jaehrige, kein Business- oder Startup-Format",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "team",
+    "region": "eu",
+    "effort": 1,
+    "audience": ["schueler"],
+    "grade_label": "13-15 Jahre",
+    "notes": "Nationales Online-Quiz, danach Europafinale in Bruessel; in Deutschland organisiert ueber den Bankenverband."
+  },
+  "prize": {
+    "label": "Deutschland: 1.000/750/500 Euro und Bruessel-Reise; Europafinale mit internationaler Auszeichnung",
+    "types": ["geld", "reise", "sachpreis", "netzwerk"],
+    "total_value_eur": 2250,
+    "per_round": [
+      {"round": "Nationales Klassen-/Onlinequiz", "prize": "Qualifikation fuer das Deutschlandfinale"},
+      {"round": "Deutschlandfinale", "prize": "1. Platz 1.000 Euro plus Bruessel-Reise, 2. Platz 750 Euro, 3. Platz 500 Euro"},
+      {"round": "Europafinale Bruessel", "prize": "Internationale Auszeichnung und Austausch mit Teams aus rund 30 Laendern"}
+    ]
+  },
+  "funnel": [
+    {"name": "Klassenquiz", "count": 73054},
+    {"name": "Deutschlandfinale", "count": null},
+    {"name": "Europafinale Bruessel", "count": null}
+  ],
+  "deadline": {"date": null, "text": "Deutschlandfinale im Maerz; Europafinale 2026 am 18.-19. Mai in Bruessel"},
+  "participants_total": 73054,
+  "participants_final": null,
+  "blurb": "Das European Money Quiz ist Europas groesster Finanzbildungswettbewerb fuer 13- bis 15-Jaehrige. Schuelerteams treten in nationalen Online-Quizzen an; die besten Teams fahren zum Europafinale nach Bruessel.",
+  "age_min": 13,
+  "age_max": 15,
+  "team_size": {"min": 2, "max": 2},
+  "fit_suppress": ["startup", "business_model", "entrepreneurship", "pitch", "project", "presentation"],
+  "facets": {"themen": ["wirtschaft", "finanzen"], "formate": ["quiz", "aufgaben"], "kosten": "kostenlos", "praesenz": ["online"]},
+  "sources": [
+    "https://www.ebf.eu/priorities/financial-education/european-money-quiz/",
+    "https://www.ebf.eu/ebf-media-centre/updates/european-money-quiz-2026-brings-together-students-from-30-countries-to-boost-financial-skills/"
+  ],
+  "corrections": ["Teamgroesse 2 und Alter 13-15 ergaenzt", "Startup-/Businessplan-Fehlsignale unterdrueckt", "Deutschland-Preisgeld und Europafinale 2026 ergaenzt"],
+  "confidence": "high"
+}

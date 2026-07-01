@@ -1,0 +1,38 @@
+{
+  "id": "shell-eco-marathon",
+  "name": "Shell Eco-marathon",
+  "official_url": "https://www.shellecomarathon.com/",
+  "category": "technik",
+  "category_changed": false,
+  "category_note": "Energieeffizienz, Fahrzeugtechnik und Nachhaltigkeit.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "team",
+    "region": "international",
+    "effort": 3,
+    "audience": ["schueler", "studierende"],
+    "grade_label": "Schüler:innen und Studierende",
+    "notes": "Teams entwickeln energieeffiziente Fahrzeuge und treten in regionalen Events an."
+  },
+  "prize": {
+    "label": "Awards, internationale Events und Branchenkontakte",
+    "types": ["sachpreis", "netzwerk", "reise"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Design / Bau", "prize": "Energieeffizientes Fahrzeug entwickeln und testen"},
+      {"round": "Regional Event", "prize": "Awards, Ranking und internationale Wettbewerbserfahrung"}
+    ]
+  },
+  "funnel": [
+    {"name": "Konzept / Bau", "count": null},
+    {"name": "Test", "count": null},
+    {"name": "Eco-marathon Event", "count": null}
+  ],
+  "deadline": {"date": null, "text": "Saison und regionale Events jährlich; Termine auf der offiziellen Seite"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Shell Eco-marathon ist ein internationaler Teamwettbewerb für energieeffiziente Fahrzeuge. Er passt zu Hardware, Energie, Nachhaltigkeit, Fahrzeugtechnik und langfristiger Entwicklung im Team.",
+  "sources": ["https://www.shellecomarathon.com/"],
+  "corrections": ["neu ergänzt", "Energie-/Fahrzeugtechnikprofil ergänzt"],
+  "confidence": "high"
+}

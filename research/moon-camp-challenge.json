@@ -1,0 +1,45 @@
+{
+  "id": "moon-camp-challenge",
+  "name": "Moon Camp Challenge",
+  "official_url": "https://mooncampchallenge.org/",
+  "category": "technik",
+  "category_changed": true,
+  "category_note": "Space-habitat Design/Engineering/3D/Robotik; nicht primaer Umweltwettbewerb",
+  "labels": {
+    "kind": "projekt",
+    "modus": "beides",
+    "region": "international",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "bis 19 Jahre",
+    "notes": "Offenes Projektformat: Kunst/Handwerk, 3D-Design, 3D-Druck, Robotik, immersive Welten oder wissenschaftliche Experimente."
+  },
+  "prize": {
+    "label": "Teilnahmezertifikat, Projektgalerie und Einladung zum Astronauten-Livestream",
+    "types": ["sachpreis", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Projektentwicklung", "prize": "Freie Wahl von Thema, Ort und Designwerkzeug"},
+      {"round": "Einreichung", "prize": "Zertifikat, Platz in der Projektgalerie und Einladung zum Online-Livestream mit Astronaut:in"},
+      {"round": "Abschluss", "prize": "Anerkennung/Community-Sichtbarkeit; keine Geldpreise ausgewiesen"}
+    ]
+  },
+  "funnel": [
+    {"name": "Entwurf", "count": null},
+    {"name": "Einreichung", "count": null},
+    {"name": "Galerie und Livestream", "count": null}
+  ],
+  "deadline": {"date": "2026-07-27", "text": "Einreichungen 11. September 2025 bis 27. Juli 2026"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Moon Camp ist ein internationaler ESA/Airbus-Wettbewerb, bei dem Teams eine Raum- oder Mondhabitat-Idee entwickeln. Das Format ist offen: von 3D-Design und Robotik bis Kunst, Spielwelten und wissenschaftlichen Experimenten.",
+  "age_max": 19,
+  "fit_suppress": ["sustainability"],
+  "facets": {"themen": ["raumfahrt", "ingenieurwesen", "design", "robotik"], "formate": ["projekt", "kreativ", "praesentation"], "kosten": "kostenlos", "praesenz": ["online"]},
+  "sources": [
+    "https://mooncampchallenge.org/",
+    "https://mooncampchallenge.org/about-the-moon-camp-project/"
+  ],
+  "corrections": ["Kategorie von Umwelt auf Technik korrigiert", "Nachhaltigkeits-Fehlsignal unterdrueckt", "Reward-Struktur Zertifikat/Galerie/Livestream konkretisiert"],
+  "confidence": "high"
+}

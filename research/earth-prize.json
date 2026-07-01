@@ -1,0 +1,41 @@
+{
+  "id": "earth-prize",
+  "name": "The Earth Prize",
+  "official_url": "https://www.theearthprize.org/",
+  "category": "umwelt",
+  "category_changed": false,
+  "category_note": "Internationale Nachhaltigkeits- und Umweltinnovation für Schülerteams.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "team",
+    "region": "international",
+    "effort": 3,
+    "audience": ["schueler"],
+    "grade_label": "13-19 Jahre",
+    "notes": "Teams entwickeln Lösungen für Umwelt- und Nachhaltigkeitsprobleme."
+  },
+  "age_min": 13,
+  "age_max": 19,
+  "prize": {
+    "label": "Geldpreise, Mentoring und globale Sichtbarkeit für Umweltideen",
+    "types": ["geld", "mentoring", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Registration / Learning", "prize": "Team registrieren und Nachhaltigkeitslösung entwickeln"},
+      {"round": "Submission / Finals", "prize": "Geldpreise, Mentoring und globale Sichtbarkeit für Finalisten und Gewinner"}
+    ]
+  },
+  "funnel": [
+    {"name": "Team / Idee", "count": null},
+    {"name": "Submission", "count": null},
+    {"name": "Finals / Awards", "count": null}
+  ],
+  "deadline": {"date": null, "text": "Registration und Submission jährlich; Termine auf der offiziellen Seite"},
+  "fit_suppress": ["hardware", "engineering"],
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "The Earth Prize ist ein internationaler Nachhaltigkeitswettbewerb für Schülerteams. Er passt zu Klima, Umwelt, sozialen Innovationen, Prototypen und Impact-Projekten.",
+  "sources": ["https://www.theearthprize.org/"],
+  "corrections": ["neu ergänzt", "Schülerteam- und Umwelt-Innovationsprofil ergänzt"],
+  "confidence": "high"
+}

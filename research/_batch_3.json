@@ -1,0 +1,145 @@
+[
+ {
+  "id": "chemkids",
+  "name": "Chemkids",
+  "cat": "forschung",
+  "org": "Chemkids / Förderverein Chemie-Olympiade e. V.",
+  "url": "https://www.chemkids.de/",
+  "prize": "Sachpreise & Urkunden",
+  "rounds": [
+   "Schulwettbewerb"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "bundesweiter-wettbewerb-physik",
+  "name": "Bundesweiter Wettbewerb Physik Sekundarstufe I",
+  "cat": "forschung",
+  "org": "MNU",
+  "url": "https://www.mnu.de/wettbewerbe",
+  "prize": "Bundessieger-Auszeichnung & Preise",
+  "rounds": [
+   "Runde 1 (Gruppe)",
+   "Runde 2 (Einzel)",
+   "Bundesrunde"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "gypt",
+  "name": "German Young Physicists' Tournament",
+  "cat": "forschung",
+  "org": "DPG und Partnerhochschulen",
+  "url": "https://www.gypt.org/",
+  "prize": "Goldmedaillen & Teamauswahl",
+  "rounds": [
+   "Forschungsphase",
+   "Regionale Runden",
+   "Nationales Finale"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "freestyle-physics",
+  "name": "freestyle-physics",
+  "cat": "technik",
+  "org": "Universität Duisburg-Essen",
+  "url": "https://www.freestyle-physics.de/",
+  "prize": "Attraktive Sachpreise",
+  "rounds": [
+   "Planungsphase",
+   "5-Tage-Finale"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "explore-science",
+  "name": "Explore Science Wettbewerbe",
+  "cat": "forschung",
+  "org": "Klaus Tschira Stiftung",
+  "url": "https://www.explore-science.info/",
+  "prize": "Kostenlos & Bildungserlebnis",
+  "rounds": [
+   "Teilnahme Event"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "invent-a-chip",
+  "name": "INVENT a CHIP",
+  "cat": "technik",
+  "org": "VDE mit BMFTR",
+  "url": "https://www.invent-a-chip.de/invent-a-chip",
+  "prize": "Schulpreis & Anerkennungen",
+  "rounds": [
+   "Chip-Entwurf",
+   "Auswahl & Finale"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "jugend-praesentiert",
+  "name": "Jugend präsentiert",
+  "cat": "forschung",
+  "org": "Jugend präsentiert gGmbH",
+  "url": "https://jugend-praesentiert.de/",
+  "prize": "Finale & Top-20-Videos",
+  "rounds": [
+   "Regionalwettbewerb",
+   "Bundesfinale"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "jugend-testet",
+  "name": "Jugend testet",
+  "cat": "wirtschaft",
+  "org": "Stiftung Warentest",
+  "url": "https://www.jugend-testet.de/",
+  "prize": "Sachpreise & Veröffentlichung",
+  "rounds": [
+   "Testphase",
+   "Auswahl",
+   "Finale"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "deutsche-olympiade-der-geowissenschaften",
+  "name": "Deutsche Olympiade der Geowissenschaften",
+  "cat": "forschung",
+  "org": "DVGeo",
+  "url": "https://fh-dggv.de/geoolympiade/",
+  "prize": "Zertifikate & IESO-Ticket + KIT-Camp",
+  "rounds": [
+   "Wettbewerb (alle BL)",
+   "Landesrunde (Jan.)",
+   "Finale GFZ Potsdam"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "diercke-wissen",
+  "name": "Diercke WISSEN",
+  "cat": "forschung",
+  "org": "Westermann / Diercke",
+  "url": "https://diercke.de/wissen",
+  "prize": "Sachpreise & Urkunden",
+  "rounds": [
+   "Schulrunde",
+   "Landesfinale",
+   "Bundesfinale"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ }
+]

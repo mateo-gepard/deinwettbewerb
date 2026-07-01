@@ -1,0 +1,49 @@
+{
+  "id": "technovation-girls",
+  "name": "Technovation Girls",
+  "official_url": "https://technovationchallenge.org/competition/",
+  "category": "wirtschaft",
+  "category_changed": false,
+  "category_note": "Tech-Entrepreneurship-Wettbewerb: App/AI-Prototyp plus Business-/Pitch-Teil fuer weiblich identifizierte Teilnehmende",
+  "labels": {
+    "kind": "business",
+    "modus": "team",
+    "region": "international",
+    "effort": 3,
+    "audience": ["schueler"],
+    "grade_label": "8-18 Jahre; Girls, nonbinary/gender-fluid/trans participants in female-identified environment",
+    "notes": "Teams entwickeln App- oder AI-Loesungen, Business Canvas/User Adoption Plan, Pitch Video und technische Dokumentation."
+  },
+  "prize": {
+    "label": "Awards, Bildungsstipendien/Scholarships, World Summit Pitch und globale Vernetzung",
+    "types": ["stipendium", "mentoring", "netzwerk", "sachpreis"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Submission", "prize": "Alle eingereichten Teams werden bewertet und erhalten Wettbewerbserfahrung/Feedback"},
+      {"round": "Quarterfinals/Semifinals", "prize": "Auswahl zu Semifinalists, Regional Honorees und Finalists"},
+      {"round": "World Summit", "prize": "Finalteams pitchen beim World Summit; Awards und Educational Scholarships laut Award-Struktur"}
+    ]
+  },
+  "funnel": [
+    {"name": "Registrierung", "count": null},
+    {"name": "Submission", "count": null},
+    {"name": "Quarterfinals", "count": null},
+    {"name": "Semifinals", "count": 30},
+    {"name": "World Summit Finalists", "count": 15}
+  ],
+  "deadline": {"date": "2027-04-20", "text": "2025/26 Submission Deadline war 20. April 2026; naechster Saisontermin nach offizieller Ausschreibung pruefen"},
+  "participants_total": null,
+  "participants_final": 15,
+  "blurb": "Technovation Girls ist ein globaler Tech-Entrepreneurship-Wettbewerb. Teams von jungen weiblich identifizierten Teilnehmenden bauen eine App oder AI-Loesung fuer ein reales Problem, entwickeln einen Business-/Adoptionsplan und pitchen international.",
+  "age_min": 8,
+  "age_max": 18,
+  "team_size": {"min": 1, "max": 5},
+  "facets": {"themen": ["ki", "informatik", "programmieren", "wirtschaft", "startup"], "maedchenOnly": true, "kosten": "kostenlos", "praesenz": ["online"], "formate": ["projekt", "pitch", "praesentation"]},
+  "sources": [
+    "https://technovationchallenge.org/competition/",
+    "https://technovationchallenge.org/get-involved/students/",
+    "https://technovationchallenge.org/program-overview/"
+  ],
+  "corrections": ["Alter von 10-18 auf 8-18 korrigiert", "Teamgroesse 1-5 ergaenzt", "Aufwand auf hoch gesetzt", "Scholarships/Awards und World-Summit-Funnel ergaenzt"],
+  "confidence": "high"
+}

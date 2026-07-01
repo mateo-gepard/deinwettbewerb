@@ -1,0 +1,46 @@
+{
+  "id": "astro-pi-challenge",
+  "name": "European Astro Pi Challenge",
+  "official_url": "https://astro-pi.org/",
+  "category": "informatik",
+  "category_changed": true,
+  "category_note": "Primaer Coding-/Datenprojekt: Code laeuft auf Astro-Pi-Computern der ISS; kein eigener Hardware-Prototypenbau",
+  "labels": {
+    "kind": "hybrid",
+    "modus": "beides",
+    "region": "eu",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "unter 19 Jahre",
+    "notes": "Mission Zero ist ein ca. einstündiger Einstieg; Mission Space Lab ist ein mehrmonatiges Coding-/Datenprojekt."
+  },
+  "prize": {
+    "label": "Zertifikate; eigener Code laeuft auf der Internationalen Raumstation ISS",
+    "types": ["sachpreis"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Mission Zero", "prize": "Persoenliches Bild/Programm wird zur ISS geschickt; Teilnahmezertifikat"},
+      {"round": "Mission Space Lab", "prize": "Programm laeuft an Bord der ISS; Daten-/Ergebnisrueckmeldung und Zertifikat"},
+      {"round": "Abschluss", "prize": "Zertifikate und Anerkennung; keine Geldpreise ausgewiesen"}
+    ]
+  },
+  "funnel": [
+    {"name": "Mission Zero", "count": null},
+    {"name": "Mission Space Lab", "count": null}
+  ],
+  "deadline": {"date": null, "text": "Jahreszyklus 2025/26; neue Missionen typischerweise September bis Juni"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Astro Pi ist ein kostenloser ESA/Raspberry-Pi-Codingwettbewerb, bei dem junge Menschen Programme schreiben, die auf der ISS ausgefuehrt werden. Mission Zero ist niedrigschwellig, Mission Space Lab richtet sich an fortgeschrittene Coding- und Datenprojekte.",
+  "age_max": 19,
+  "team_size": {"min": 1, "max": 6},
+  "fit_suppress": ["hardware", "engineering", "prototype"],
+  "facets": {"themen": ["informatik", "programmieren", "daten", "raumfahrt"], "formate": ["projekt", "aufgaben"], "kosten": "kostenlos", "praesenz": ["online"]},
+  "sources": [
+    "https://astro-pi.org/",
+    "https://astro-pi.org/mission-zero/",
+    "https://astro-pi.org/mission-space-lab/"
+  ],
+  "corrections": ["Kategorie von Technik auf Informatik korrigiert", "Hardware-/Engineering-/Prototyp-Fehlsignale unterdrueckt", "Mission Zero und Mission Space Lab getrennt beschrieben"],
+  "confidence": "high"
+}

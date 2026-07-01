@@ -1,0 +1,38 @@
+{
+  "id": "roborave-international",
+  "name": "RoboRAVE International",
+  "official_url": "https://www.roborave.org/",
+  "category": "technik",
+  "category_changed": false,
+  "category_note": "Robotik- und Programmierwettbewerb.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "team",
+    "region": "international",
+    "effort": 2,
+    "audience": ["schueler", "studierende"],
+    "grade_label": "Schüler:innen und Studierende in Altersklassen",
+    "notes": "Teams lösen Robotik-Challenges in regionalen und internationalen Events."
+  },
+  "prize": {
+    "label": "Awards, Medaillen und internationale Robotik-Events",
+    "types": ["sachpreis", "netzwerk", "reise"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Robot Build", "prize": "Roboter für Challenge-Kategorien bauen und programmieren"},
+      {"round": "Event / Awards", "prize": "Awards, Medaillen und internationale Sichtbarkeit"}
+    ]
+  },
+  "funnel": [
+    {"name": "Team / Roboter", "count": null},
+    {"name": "Challenge", "count": null},
+    {"name": "Awards", "count": null}
+  ],
+  "deadline": {"date": null, "text": "regionale und internationale Events jährlich"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "RoboRAVE International ist ein Robotik-Challengeformat für Teams. Es ergänzt die App um ein weiteres praktisches Robotics-Format neben FLL, WRO und RoboCup.",
+  "sources": ["https://www.roborave.org/"],
+  "corrections": ["neu ergänzt", "Robotik-Challengeprofil ergänzt"],
+  "confidence": "medium"
+}

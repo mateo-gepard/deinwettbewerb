@@ -1,0 +1,105 @@
+{
+  "id": "formula-student-uk",
+  "name": "Formula Student UK",
+  "official_url": "https://www.imeche.org/events/formula-student",
+  "category": "technik",
+  "category_changed": false,
+  "category_note": "Europaweite/internationale Erweiterung fuer den 300er-Ausbau.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "team",
+    "region": "eu",
+    "effort": 3,
+    "audience": [
+      "studierende"
+    ],
+    "grade_label": "Studierendenteams",
+    "notes": "Aktuelle Teilnahmebedingungen und Fristen immer auf der offiziellen Seite pruefen."
+  },
+  "prize": {
+    "label": "Awards, Anerkennung und Netzwerk je Ausgabe",
+    "types": [
+      "sachpreis",
+      "netzwerk",
+      "reise"
+    ],
+    "total_value_eur": null,
+    "per_round": [
+      {
+        "round": "Registrierung",
+        "prize": "Awards, Anerkennung und Netzwerk je Ausgabe"
+      },
+      {
+        "round": "Projektarbeit/Einreichung",
+        "prize": "Awards, Anerkennung und Netzwerk je Ausgabe"
+      },
+      {
+        "round": "Jury/Awards",
+        "prize": "Awards, Anerkennung und Netzwerk je Ausgabe"
+      }
+    ]
+  },
+  "funnel": [
+    {
+      "name": "Registrierung",
+      "count": null
+    },
+    {
+      "name": "Projektarbeit/Einreichung",
+      "count": null
+    },
+    {
+      "name": "Jury/Awards",
+      "count": null
+    }
+  ],
+  "deadline": {
+    "date": null,
+    "text": "Ausschreibung/Frist je Ausgabe; aktuelle offizielle Seite pruefen"
+  },
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Großes europäisches Formula-Student-Event für Fahrzeugentwicklung, Reports, Business Case und Tests.",
+  "team_size": {
+    "min": 5,
+    "max": 80
+  },
+  "facets": {
+    "themen": [
+      "mobilitaet",
+      "engineering",
+      "business",
+      "software",
+      "hardware"
+    ],
+    "formate": [
+      "projekt",
+      "prototyp",
+      "praesentation"
+    ],
+    "reifegrad": [
+      "idee",
+      "konzept",
+      "prototyp"
+    ],
+    "kosten": "unbekannt",
+    "praesenz": [
+      "online",
+      "praesenz"
+    ],
+    "regionScope": "eu",
+    "teamGroesse": {
+      "min": 5,
+      "max": 80
+    }
+  },
+  "fit_suppress": [],
+  "sources": [
+    "https://www.imeche.org/events/formula-student"
+  ],
+  "corrections": [
+    "Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe",
+    "Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+  ],
+  "confidence": "medium"
+}

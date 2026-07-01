@@ -1,0 +1,64 @@
+{
+  "id": "jugend-forscht",
+  "name": "Jugend forscht",
+  "official_url": "https://www.jugend-forscht.de/",
+  "category": "forschung",
+  "category_changed": false,
+  "category_note": "Breiter MINT-Wettbewerb mit 7 Fachgebieten (Biologie, Chemie, Physik, Technik, Mathe/Informatik, Geo- und Raumwissenschaften, Arbeitswelt); forschung als dominante Kategorie korrekt.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "beides",
+    "region": "de",
+    "effort": 3,
+    "audience": ["schueler"],
+    "grade_label": "ab Klasse 1 (mind. 4. Klasse / 15–21 Jahre für Jugend forscht)",
+    "notes": "Jugend forscht: 15–21 Jahre; Jugend forscht junior (ehem. Schüler experimentieren): ab 4. Klasse bis 14 Jahre. Einzel- oder Teamarbeit (max. 3 Personen)."
+  },
+  "prize": {
+    "label": "Bundessieger: bis zu 3.000 € + zahlreiche Sonderpreise (Reise, Praktika, ISEF/EUCYS-Einladung)",
+    "types": ["geld", "reise", "stipendium", "mentoring"],
+    "total_value_eur": null,
+    "per_round": [
+      {
+        "round": "Regionalwettbewerb",
+        "prize": "1. Preis: 75 €, 2. Preis: 60 €, 3. Preis: 45 € (beide Altersgruppen); Sieger qualifizieren sich für Landeswettbewerb"
+      },
+      {
+        "round": "Landeswettbewerb (Jugend forscht)",
+        "prize": "1. Preis: 250 €, 2. Preis: 200 €, 3. Preis: 150 €; Sieger qualifizieren sich für Bundeswettbewerb"
+      },
+      {
+        "round": "Landeswettbewerb (Jugend forscht junior)",
+        "prize": "1. Preis: 150 €, 2. Preis: 100 €, 3. Preis: 75 €"
+      },
+      {
+        "round": "Bundeswettbewerb",
+        "prize": "1. Preis: bis zu 3.000 € (Angabe laut Website: bis zu 3.000 €; andere Quellen nennen 2.500 €), 2. Preis: 2.000 €, 3. Preis: 1.500 €, 4. Preis: 1.000 €, 5. Preis: 500 €; dazu Sonderpreise: Reise zur Nobelpreisverleihung Stockholm, ISEF/EUCYS-Einladung, mehrwöchige Forschungspraktika"
+      }
+    ]
+  },
+  "funnel": [
+    {"name": "Anmeldungen gesamt (2025)", "count": 10350},
+    {"name": "Projekte gesamt (2025)", "count": 5664},
+    {"name": "Bundeswettbewerb (2025)", "count": 167}
+  ],
+  "deadline": {
+    "date": "2025-11-30",
+    "text": "Anmeldeschluss 30. November 2025, 23:59 Uhr; Abgabe schriftliche Ausarbeitung 18. Januar 2026; Bundeswettbewerb 2026: 28.–31. Mai 2026 in Herzogenaurach"
+  },
+  "participants_total": 10350,
+  "participants_final": 167,
+  "blurb": "Jugend forscht ist Deutschlands bekanntester Nachwuchswettbewerb für Schülerinnen und Schüler in MINT-Fächern. In sieben Fachgebieten präsentieren Teilnehmer ab der 4. Klasse bis 21 Jahre selbst entwickelte Forschungsprojekte auf Regional-, Landes- und Bundesebene. 2025 meldeten sich über 10.000 Jungforschende an; der 60. Bundeswettbewerb fand in Hamburg statt.",
+  "sources": [
+    "https://www.jugend-forscht.de/",
+    "https://www.jugend-forscht.de/teilnahme/ablauf/preise.html",
+    "https://www.jugend-forscht.de/presse/pressemitteilungen/archiv/jugend-forscht-2025-ueber-10-000-anmeldungen-fuer-die-jubilaeumsrunde-von-deutschlands-bekanntestem-nachwuchswettbewerb.html"
+  ],
+  "corrections": [
+    "Preisgelder präzisiert: Regional (75/60/45 €), Landes-JuFo (250/200/150 €), Landes-JuFo-junior (150/100/75 €), Bundeswettbewerb (bis 3.000 €, Platz 1–5).",
+    "Teilnehmerzahlen 2025 ergänzt: 10.350 Anmeldungen, 5.664 Projekte, 167 Bundesfinalteilnehmer.",
+    "Anmeldeschluss 30.11.2025 und Bundeswettbewerb Herzogenaurach 28.–31.5.2026 ergänzt.",
+    "Sonderpreise (ISEF, EUCYS, Nobelpreisreise, Praktika) ergänzt."
+  ],
+  "confidence": "high"
+}

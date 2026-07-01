@@ -1,0 +1,38 @@
+{
+  "id": "exciting-physics",
+  "name": "exciting physics",
+  "official_url": "https://www.dpg-physik.de/aktivitaeten-und-programme/wettbewerbe/wettbewerb-ep",
+  "category": "technik",
+  "category_changed": false,
+  "category_note": "Physik-Projektwettbewerb mit starkem Bau-/Konstruktionsanteil.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "team",
+    "region": "de",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "Klasse 5-13",
+    "notes": "Jährliche Konstruktionsaufgaben rund um Physik und Technik."
+  },
+  "prize": {
+    "label": "Preisgelder für die besten Beiträge je Wettbewerbsaufgabe",
+    "types": ["geld", "sachpreis"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Einreichung / Wettbewerb", "prize": "Bewertung der gebauten Lösung vor Ort"},
+      {"round": "Auszeichnung", "prize": "Preisgelder und Sachpreise für erfolgreiche Teams"}
+    ]
+  },
+  "funnel": [
+    {"name": "Aufgabe auswählen", "count": null},
+    {"name": "Konstruktion bauen", "count": null},
+    {"name": "Wettbewerbstag", "count": null}
+  ],
+  "deadline": {"date": null, "text": "Anmeldung je Wettbewerbsjahr im Sommer; Aufgaben jährlich neu"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "exciting physics stellt jährlich Konstruktionsaufgaben, bei denen Schüler:innen eine physikalisch funktionierende Lösung bauen. Für Projekte mit Hardware, Mechanik, Energie, Sensorik oder Experiment ist das deutlich passender als reine Aufgabenwettbewerbe.",
+  "sources": ["https://www.dpg-physik.de/aktivitaeten-und-programme/wettbewerbe/wettbewerb-ep"],
+  "corrections": ["neu ergänzt", "als Technik/Physik-Bauprojekt eingeordnet"],
+  "confidence": "high"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "jugenddemokratiepreis",
+  "name": "Jugenddemokratiepreis",
+  "official_url": "https://www.bpb.de/veranstaltungen/reihen/jugenddemokratiepreis/574622/jugenddemokratiepreis-2026/",
+  "category": "gesellschaft",
+  "category_changed": false,
+  "category_note": "Demokratieprojekt und Jugendengagement.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "team",
+    "region": "de",
+    "effort": 2,
+    "audience": ["schueler", "studierende", "junge_erwachsene"],
+    "grade_label": "14-27 Jahre",
+    "notes": "Ausgezeichnet werden junge Demokratieprojekte."
+  },
+  "age_min": 14,
+  "age_max": 27,
+  "prize": {
+    "label": "3.000 Euro Preisgeld und Sichtbarkeit für Demokratieprojekte",
+    "types": ["geld", "netzwerk"],
+    "total_value_eur": 3000,
+    "per_round": [
+      {"round": "Bewerbung", "prize": "Einreichung eines Demokratieprojekts"},
+      {"round": "Auszeichnung", "prize": "3.000 Euro Preisgeld für das ausgezeichnete Projekt"}
+    ]
+  },
+  "funnel": [
+    {"name": "Projektbewerbung", "count": null},
+    {"name": "Jury / Auswahl", "count": null},
+    {"name": "Preisverleihung", "count": null}
+  ],
+  "deadline": {"date": "2026-02-22", "text": "Bewerbung bis 22. Februar 2026"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Der Jugenddemokratiepreis der bpb prämiert junge Projekte, die Demokratie stärken. Er ist ein starker Match für Beteiligung, politische Bildung, Community-Projekte und Wirkung statt Wettbewerbsklausur.",
+  "sources": ["https://www.bpb.de/veranstaltungen/reihen/jugenddemokratiepreis/574622/jugenddemokratiepreis-2026/"],
+  "corrections": ["neu ergänzt", "Preisgeld, Alter und Frist ergänzt"],
+  "confidence": "high"
+}

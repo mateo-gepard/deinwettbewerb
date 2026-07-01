@@ -1,0 +1,40 @@
+{
+  "id": "mathematikwettbewerb-grundschulen-nrw",
+  "name": "Landesweiter Mathematikwettbewerb für Grundschulen in NRW",
+  "official_url": "https://www.schulministerium.nrw/mathematikwettbewerb-grundschulen",
+  "category": "mathematik",
+  "category_changed": false,
+  "category_note": "Grundschul-Mathematikwettbewerb.",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "einzel",
+    "region": "de",
+    "effort": 1,
+    "audience": ["schueler"],
+    "grade_label": "Klasse 4",
+    "notes": "Landesweiter Mathematikwettbewerb für Grundschulkinder in Nordrhein-Westfalen."
+  },
+  "facets": {"bundesland": "nordrhein-westfalen"},
+  "prize": {
+    "label": "Urkunden, Sachpreise und Landesauszeichnung",
+    "types": ["sachpreis"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Schulrunde", "prize": "Aufgabenrunde an der Schule"},
+      {"round": "Regional-/Landesrunde", "prize": "Urkunden und Sachpreise für erfolgreiche Teilnehmende"}
+    ]
+  },
+  "funnel": [
+    {"name": "Schulrunde", "count": null},
+    {"name": "Regionalrunde", "count": null},
+    {"name": "Landesauszeichnung", "count": null}
+  ],
+  "deadline": {"date": null, "text": "Schulrunde jährlich im Herbst; Termine über Schulen und Schulministerium"},
+  "fit_suppress": ["app", "software", "data"],
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Der landesweite Mathematikwettbewerb für Grundschulen in NRW ist ein niedrigschwelliger Mathe-Aufgabenwettbewerb für Klasse 4. Er ergänzt die App um ein seltenes Grundschulformat.",
+  "sources": ["https://www.schulministerium.nrw/mathematikwettbewerb-grundschulen"],
+  "corrections": ["neu ergänzt", "Grundschule und NRW-Facette ergänzt"],
+  "confidence": "medium"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "jugend-tanzt",
+  "name": "JUGEND TANZT",
+  "official_url": "https://deutscherbundesverbandtanz.de/wettbewerbe/bundeswettbewerb",
+  "category": "kunst",
+  "category_changed": false,
+  "category_note": "Tanz/Performance als Kunst-Kategorie.",
+  "labels": {
+    "kind": "hybrid",
+    "modus": "team",
+    "region": "de",
+    "effort": 3,
+    "audience": ["schueler", "studierende", "junge_erwachsene"],
+    "grade_label": "Kinder, Jugendliche und junge Erwachsene in Altersgruppen",
+    "notes": "Landeswettbewerbe qualifizieren für den Bundeswettbewerb."
+  },
+  "prize": {
+    "label": "Auszeichnungen, Bühne, Workshops und Austausch",
+    "types": ["sachpreis", "mentoring", "netzwerk", "reise"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Landeswettbewerb", "prize": "Qualifikation für den Bundeswettbewerb"},
+      {"round": "Bundeswettbewerb", "prize": "Auszeichnungen, Bühne und fachlicher Austausch"}
+    ]
+  },
+  "funnel": [
+    {"name": "Landeswettbewerb", "count": null},
+    {"name": "Bundeswettbewerb", "count": null},
+    {"name": "Auszeichnung / Austausch", "count": null}
+  ],
+  "deadline": {"date": null, "text": "Landeswettbewerbe; Bundeswettbewerb im Mai, Termine je Ausschreibung"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "JUGEND TANZT ist ein Bühnen- und Qualifikationsformat für junge Tanzgruppen. Das Matching sollte es als kreatives Team- und Performanceformat behandeln, nicht als allgemeinen Kunst-Abgabewettbewerb.",
+  "sources": ["https://deutscherbundesverbandtanz.de/wettbewerbe/bundeswettbewerb"],
+  "corrections": ["Tanz als eigenes kreatives Teamformat ergänzt", "zweijährlichen Bundesrhythmus in Rohdaten gesetzt"],
+  "confidence": "medium"
+}

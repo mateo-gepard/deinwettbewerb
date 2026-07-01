@@ -1,0 +1,106 @@
+{
+  "id": "prix-ars-electronica-u19",
+  "name": "Prix Ars Electronica u19-create your world",
+  "official_url": "https://ars.electronica.art/prix/en/categories/u19-create-your-world/",
+  "category": "kunst",
+  "category_changed": false,
+  "category_note": "Europaweite/internationale Erweiterung fuer den 300er-Ausbau.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "beides",
+    "region": "international",
+    "effort": 2,
+    "audience": [
+      "schueler",
+      "junge_erwachsene"
+    ],
+    "grade_label": "Unter 19 Jahre",
+    "notes": "Batch-1-Erweiterung; aktuelle Ausschreibungsdetails immer auf offizieller Seite pruefen."
+  },
+  "prize": {
+    "label": "Prix Ars Electronica Auszeichnungen, Geld-/Sachpreise, Festival-Sichtbarkeit",
+    "types": [
+      "geld",
+      "sachpreis",
+      "netzwerk",
+      "reise"
+    ],
+    "total_value_eur": null,
+    "per_round": [
+      {
+        "round": "Awards",
+        "prize": "Prix Ars Electronica Auszeichnungen, Geld-/Sachpreise, Festival-Sichtbarkeit"
+      },
+      {
+        "round": "Festival/presentation",
+        "prize": "Prix Ars Electronica Auszeichnungen, Geld-/Sachpreise, Festival-Sichtbarkeit"
+      }
+    ]
+  },
+  "funnel": [
+    {
+      "name": "Online submission",
+      "count": null
+    },
+    {
+      "name": "Jury",
+      "count": null
+    },
+    {
+      "name": "Awards",
+      "count": null
+    },
+    {
+      "name": "Festival/presentation",
+      "count": null
+    }
+  ],
+  "deadline": {
+    "date": null,
+    "text": "Jaehrlicher Prix-Call; aktuelle Deadline bei Ars Electronica pruefen"
+  },
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "u19-create your world ist die Jugendkategorie des Prix Ars Electronica. Eingereicht werden kreative digitale, kuenstlerische, technische oder gesellschaftliche Projekte von jungen Menschen unter 19.",
+  "team_size": {
+    "min": 1,
+    "max": null
+  },
+  "facets": {
+    "themen": [
+      "kunst",
+      "medien",
+      "informatik",
+      "design"
+    ],
+    "formate": [
+      "projekt",
+      "kreativ",
+      "praesentation"
+    ],
+    "reifegrad": [
+      "idee",
+      "konzept",
+      "prototyp",
+      "pilot"
+    ],
+    "kosten": "kostenlos",
+    "praesenz": [
+      "hybrid"
+    ],
+    "regionScope": "international",
+    "teamGroesse": {
+      "min": 1,
+      "max": null
+    }
+  },
+  "fit_suppress": [],
+  "sources": [
+    "https://ars.electronica.art/prix/en/categories/u19-create-your-world/"
+  ],
+  "corrections": [
+    "Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe",
+    "Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+  ],
+  "confidence": "medium"
+}

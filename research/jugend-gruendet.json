@@ -1,0 +1,46 @@
+{
+  "id": "jugend-gruendet",
+  "name": "JUGEND GRÜNDET",
+  "official_url": "https://www.jugend-gruendet.de/",
+  "category": "wirtschaft",
+  "category_changed": false,
+  "category_note": "",
+  "labels": {
+    "kind": "business",
+    "modus": "beides",
+    "region": "de",
+    "effort": 3,
+    "audience": ["schueler", "azubi"],
+    "grade_label": "Alle Schularten, Azubis bis 23 Jahre",
+    "notes": "Teilnahme einzeln oder in Teams bis 5 Personen; Schulen in Deutschland oder deutsche Auslandsschulen."
+  },
+  "prize": {
+    "label": "Reise ins Silicon Valley (1. Platz), Unternehmensbesuche, Sonderpreise; keine direkten Geldpreise für die Bundesfinalisten",
+    "types": ["reise", "netzwerk", "sachpreis"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Businessplan-Phase (Sep–Jan)", "prize": "Individuelles Feedback auf alle eingereichten Businesspläne"},
+      {"round": "Planspiel-Phase (Feb–Mai)", "prize": "Qualifikation der Top-Teams für Pitch Events"},
+      {"round": "Pitch Events (Frühjahr)", "prize": "Qualifikation für Bundesfinale"},
+      {"round": "Bundesfinale (Juni, Stuttgart 2026)", "prize": "1. Platz: Reise ins Silicon Valley (gesponsert von Porsche); 2. Platz: Unternehmensbesuch in Wolfsburg (Volkswagen); 3. Platz: Innovation Day bei McKinsey"},
+      {"round": "Sonderpreise (Bundesfinale)", "prize": "ALTANA-Chemiepreis: Forschungsbesuch in Wallingford/New York; CK-Holding-KI-Preis: Hochleistungsrechner; McKinsey-Diversity-Preis: Auszeichnung für diverse Teams; VW Social-Startup-Preis: Reise nach Wolfsburg; VW Planspiel-Sonderpreis: Reise nach Wolfsburg; Pikepartners Rechtsanwälte-Preis: Gründerwochenende München"}
+    ]
+  },
+  "funnel": [
+    {"name": "Businessplan-Phase", "count": null},
+    {"name": "Planspiel-Phase", "count": null},
+    {"name": "Pitch Events", "count": null},
+    {"name": "Bundesfinale (Top 10 Teams)", "count": 10}
+  ],
+  "deadline": {"date": "2026-01-07", "text": "Businessplan-Phase-Abgabe ca. Anfang Januar 2026; Planspiel-Phase endet ca. Anfang Mai 2026"},
+  "participants_total": null,
+  "participants_final": 10,
+  "blurb": "JUGEND GRÜNDET ist ein bundesweiter Online-Wettbewerb für Schüler:innen aller Schularten sowie Auszubildende bis 23 Jahre. In der Businessplan-Phase entwickeln Teams auf einer digitalen Plattform eine Geschäftsidee; in der Planspiel-Phase simulieren sie das Management eines Startups über acht virtuelle Jahre. Das Bundesfinale findet jährlich im Juni statt; 2026 in Stuttgart.",
+  "sources": [
+    "https://www.jugend-gruendet.de/wettbewerb/preise/",
+    "https://www.jugend-gruendet.de/wettbewerb/ablauf-phasen/",
+    "https://www.jugend-gruendet.de/wettbewerb/teilnahmebedingungen/"
+  ],
+  "corrections": ["Preise präzisiert: keine Geldpreise für Top-3 Bundesfinale, stattdessen Reisen und Unternehmensbesuche", "Sonderpreise vollständig aufgelistet", "Zielgruppe ergänzt: auch Azubis bis 23 Jahre", "Ablauf auf 4 Phasen aufgeteilt"],
+  "confidence": "high"
+}

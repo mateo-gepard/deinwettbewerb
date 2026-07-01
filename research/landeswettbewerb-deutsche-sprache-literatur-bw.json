@@ -1,0 +1,40 @@
+{
+  "id": "landeswettbewerb-deutsche-sprache-literatur-bw",
+  "name": "Landeswettbewerb Deutsche Sprache und Literatur Baden-Württemberg",
+  "official_url": "https://www.landeswettbewerb-deutsche-sprache.de/",
+  "category": "sprache",
+  "category_changed": false,
+  "category_note": "Deutsch, Literatur und Essayistik.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "einzel",
+    "region": "de",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "Oberstufe",
+    "notes": "Schriftliche Bearbeitung literarischer, sprachlicher oder essayistischer Aufgaben."
+  },
+  "facets": {"bundesland": "baden-wuerttemberg"},
+  "prize": {
+    "label": "Preise, Urkunden und Literatur-/Seminarförderung",
+    "types": ["sachpreis", "mentoring", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Einreichung", "prize": "Text oder Essay zu einer Aufgabenstellung einreichen"},
+      {"round": "Auszeichnung", "prize": "Urkunden, Preise und Förderangebote für erfolgreiche Teilnehmende"}
+    ]
+  },
+  "funnel": [
+    {"name": "Aufgabenwahl", "count": null},
+    {"name": "Textarbeit", "count": null},
+    {"name": "Auszeichnung", "count": null}
+  ],
+  "deadline": {"date": null, "text": "Einsendeschluss jährlich im Winter; aktuelle Frist auf der offiziellen Seite"},
+  "fit_suppress": ["data"],
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Der Landeswettbewerb Deutsche Sprache und Literatur Baden-Württemberg richtet sich an sprach- und literaturinteressierte Oberstufenschüler:innen. Er passt zu Essay, Analyse, Interpretation und kreativem Schreiben.",
+  "sources": ["https://www.landeswettbewerb-deutsche-sprache.de/"],
+  "corrections": ["neu ergänzt", "Baden-Württemberg-Facette und Oberstufenprofil ergänzt"],
+  "confidence": "medium"
+}

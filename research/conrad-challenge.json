@@ -1,0 +1,59 @@
+{
+  "id": "conrad-challenge",
+  "name": "The Conrad Challenge",
+  "official_url": "https://conrad.spacecenter.org/the-challenge/",
+  "category": "technik",
+  "category_changed": true,
+  "category_note": "Technische und naturwissenschaftliche Innovations-Challenge mit Business-/Pitch-Anteil; dominantes Matching sollte Engineering/Prototype plus Entrepreneurship sein.",
+  "labels": {
+    "kind": "business",
+    "modus": "team",
+    "region": "international",
+    "effort": 3,
+    "audience": ["schueler"],
+    "grade_label": "High-School-Schueler:innen, typischerweise 13-18 Jahre; Teams 2-5",
+    "notes": "Teams entwickeln Innovationen in Bereichen wie Aerospace & Aviation, Cyber-Technology & Security, Energy & Environment, Health & Nutrition oder Transforming Education through Technology."
+  },
+  "prize": {
+    "label": "Pete Conrad Scholar-Auszeichnung, Stipendien-/Scholarship-Chancen, Patent-Support, Sonderpreise und Innovation-Summit-Reise",
+    "types": ["stipendium", "reise", "mentoring", "netzwerk", "sachpreis"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Activation Stage", "prize": "Registrierung und Themenwahl; Zugang zu Challenge-Materialien"},
+      {"round": "Lean Canvas / Innovation Stage", "prize": "Juror:innenfeedback und Qualifikation fuer die naechste Runde"},
+      {"round": "Innovation Summit", "prize": "Finalistenteams werden zum Summit eingeladen; internationale Pitch- und Netzwerkchancen"},
+      {"round": "Pete Conrad Scholar / Awards", "prize": "Pete-Conrad-Scholar-Titel, Stipendien-/Scholarship-Chancen, Patent-Support und category/special awards"}
+    ]
+  },
+  "funnel": [
+    {"name": "Registrierte Projekte", "count": 1750},
+    {"name": "Innovation Stage", "count": null},
+    {"name": "Innovation Summit Finalists", "count": null},
+    {"name": "Pete Conrad Scholars", "count": null}
+  ],
+  "deadline": {"date": null, "text": "2025/26: Activation Stage 28. August bis 30. Oktober 2025, Innovation deadline 8. Januar 2026, Innovation Summit 22.-25. April 2026"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "The Conrad Challenge ist ein internationaler Innovationswettbewerb fuer High-School-Teams. Teams entwickeln technische oder wissenschaftlich fundierte Loesungen, formulieren ein Geschaefts-/Wirkungsmodell und pitchen beim Innovation Summit.",
+  "age_min": 13,
+  "age_max": 18,
+  "team_size": {"min": 2, "max": 5},
+  "facets": {
+    "themen": ["technik", "ingenieurwesen", "raumfahrt", "cybersecurity", "umwelt", "gesundheit", "wasser", "startup"],
+    "formate": ["projekt", "pitch", "praesentation"],
+    "reifegrad": ["konzept", "prototyp", "pilot"],
+    "kosten": "kostenlos",
+    "praesenz": ["hybrid"]
+  },
+  "sources": [
+    "https://conrad.spacecenter.org/the-challenge/",
+    "https://www.conradchallenge.org/conrad-challenge-china",
+    "https://conradchallenge.org/blog/2026-summit/"
+  ],
+  "corrections": [
+    "Kategorie von Wirtschaft zu Technik geaendert, damit Engineering-/Prototype-Projekte besser passen",
+    "Aufwand von mittel auf hoch korrigiert, da der Wettbewerb ueber mehrere Monate und mehrere Runden laeuft",
+    "Altersbereich, Teamgroesse, technische Themenfelder und Innovation-Summit-Funnel ergaenzt"
+  ],
+  "confidence": "medium"
+}

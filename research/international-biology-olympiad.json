@@ -1,0 +1,103 @@
+{
+  "id": "international-biology-olympiad",
+  "name": "International Biology Olympiad",
+  "official_url": "https://www.ibo-info.org/",
+  "category": "forschung",
+  "category_changed": false,
+  "category_note": "Europaweite/internationale Erweiterung fuer den 300er-Ausbau.",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "einzel",
+    "region": "international",
+    "effort": 3,
+    "audience": [
+      "schueler"
+    ],
+    "grade_label": "Schüler:innen; Teilnahme über nationale Auswahl",
+    "notes": "Aktuelle Teilnahmebedingungen und Fristen immer auf der offiziellen Seite pruefen."
+  },
+  "prize": {
+    "label": "Medaillen/Awards, Qualifikation oder Ranking je Ausgabe",
+    "types": [
+      "sachpreis",
+      "netzwerk",
+      "reise"
+    ],
+    "total_value_eur": null,
+    "per_round": [
+      {
+        "round": "Registrierung/Auswahl",
+        "prize": "Medaillen/Awards, Qualifikation oder Ranking je Ausgabe"
+      },
+      {
+        "round": "Wettbewerbsrunde",
+        "prize": "Medaillen/Awards, Qualifikation oder Ranking je Ausgabe"
+      },
+      {
+        "round": "Ranking/Awards",
+        "prize": "Medaillen/Awards, Qualifikation oder Ranking je Ausgabe"
+      }
+    ]
+  },
+  "funnel": [
+    {
+      "name": "Registrierung/Auswahl",
+      "count": null
+    },
+    {
+      "name": "Wettbewerbsrunde",
+      "count": null
+    },
+    {
+      "name": "Ranking/Awards",
+      "count": null
+    }
+  ],
+  "deadline": {
+    "date": null,
+    "text": "Ausschreibung/Frist je Ausgabe; aktuelle offizielle Seite pruefen"
+  },
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Internationale Biologie-Olympiade mit Theorie und Praxis; nationaler Auswahlweg je Land.",
+  "team_size": {
+    "min": 1,
+    "max": 1
+  },
+  "facets": {
+    "themen": [
+      "biologie",
+      "olympiade",
+      "labor",
+      "naturwissenschaft"
+    ],
+    "formate": [
+      "aufgabe",
+      "klausur",
+      "experiment"
+    ],
+    "reifegrad": [
+      "training",
+      "wettbewerb"
+    ],
+    "kosten": "unbekannt",
+    "praesenz": [
+      "online",
+      "praesenz"
+    ],
+    "regionScope": "international",
+    "teamGroesse": {
+      "min": 1,
+      "max": 1
+    }
+  },
+  "fit_suppress": [],
+  "sources": [
+    "https://www.ibo-info.org/"
+  ],
+  "corrections": [
+    "Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe",
+    "Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+  ],
+  "confidence": "medium"
+}

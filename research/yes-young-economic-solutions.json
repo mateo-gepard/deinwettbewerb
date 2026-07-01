@@ -1,0 +1,45 @@
+{
+  "id": "yes-young-economic-solutions",
+  "name": "YES! Young Economic Solutions",
+  "official_url": "https://www.young-economic-solutions.org/",
+  "category": "gesellschaft",
+  "category_changed": true,
+  "category_note": "Evidenzbasierter Wirtschafts-/Gesellschafts-/Politik-/Umweltloesungswettbewerb, kein Startup- oder Businessplanformat",
+  "labels": {
+    "kind": "hybrid",
+    "modus": "team",
+    "region": "de",
+    "effort": 3,
+    "audience": ["schueler"],
+    "grade_label": "Klasse 10-13",
+    "notes": "Teams arbeiten mit Forschenden an evidenzbasierten Loesungsideen und praesentieren sie bei Regional- und Bundesfinale."
+  },
+  "prize": {
+    "label": "Zertifikate, Fahrt-/Unterkunftskosten, bis zu 1.000 Euro Projektfoerderung fuer Regionalgewinner und Bundesfinale in Berlin",
+    "types": ["geld", "reise", "mentoring", "netzwerk", "sachpreis"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Anmeldung / Themenwahl", "prize": "Zusammenarbeit mit Forschenden und Lernplattform"},
+      {"round": "Regionalfinale", "prize": "Gewinnerteams erhalten bis zu 1.000 Euro Projektfoerderung fuer die Weiterentwicklung ihrer Ideen"},
+      {"round": "Bundesfinale", "prize": "Kosten fuer mehrtaegiges Finale mit Preisverleihung in Berlin inklusive Rahmenprogramm werden uebernommen; attraktive Preise fuer Gewinner"}
+    ]
+  },
+  "funnel": [
+    {"name": "Lernplattform / Forschungsphase", "count": null},
+    {"name": "Regionalfinale", "count": null},
+    {"name": "Bundesfinale Berlin", "count": null}
+  ],
+  "deadline": {"date": null, "text": "Anmeldung fuer YES! 2026 bis 21. Januar 2026; Regionalfinale im Juni/Juli"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "YES! ist ein grosser Schulwettbewerb fuer evidenzbasierte Loesungen zu wirtschaftlichen, gesellschaftlichen, politischen und oekologischen Herausforderungen. Teams ab Klasse 10 arbeiten mit Forschungsinstitutionen und praesentieren ihre Vorschlaege bei Regional- und Bundesfinale.",
+  "fit_suppress": ["startup", "business_model", "entrepreneurship", "pitch"],
+  "facets": {"themen": ["gesellschaft", "wirtschaft", "politik", "umwelt", "nachhaltigkeit"], "formate": ["projekt", "recherche", "praesentation"], "kosten": "kostenlos", "praesenz": ["hybrid"]},
+  "sources": [
+    "https://www.young-economic-solutions.org/",
+    "https://www.joachim-herz-stiftung.de/lernen/entrepreneurship-education/yes",
+    "https://www.schulministerium.nrw/yes-young-economic-solutions"
+  ],
+  "corrections": ["Kategorie von Wirtschaft auf Gesellschaft korrigiert", "Startup-/Pitch-Fehlsignale unterdrueckt", "Projektfoerderung bis 1.000 Euro und Kostenuebernahme ergaenzt"],
+  "confidence": "high"
+}

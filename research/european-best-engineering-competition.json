@@ -1,0 +1,99 @@
+{
+  "id": "european-best-engineering-competition",
+  "name": "European BEST Engineering Competition",
+  "official_url": "https://best.eu.org/courses/competitions/ebec/",
+  "category": "technik",
+  "category_changed": false,
+  "category_note": "Europaweite/internationale Erweiterung fuer den 300er-Ausbau.",
+  "labels": {
+    "kind": "hybrid",
+    "modus": "team",
+    "region": "eu",
+    "effort": 2,
+    "audience": [
+      "studierende"
+    ],
+    "grade_label": "Studierende an BEST-Hochschulstandorten",
+    "notes": "Batch-1-Erweiterung; aktuelle Ausschreibungsdetails immer auf offizieller Seite pruefen."
+  },
+  "prize": {
+    "label": "Case-Study- und Team-Design-Auszeichnungen, europaeisches Netzwerk und Finale",
+    "types": [
+      "sachpreis",
+      "netzwerk",
+      "reise"
+    ],
+    "total_value_eur": null,
+    "per_round": [
+      {
+        "round": "Nationale/regionale Runde",
+        "prize": "Case-Study- und Team-Design-Auszeichnungen, europaeisches Netzwerk und Finale"
+      },
+      {
+        "round": "Europaeisches Finale",
+        "prize": "Case-Study- und Team-Design-Auszeichnungen, europaeisches Netzwerk und Finale"
+      }
+    ]
+  },
+  "funnel": [
+    {
+      "name": "Lokale Runde",
+      "count": null
+    },
+    {
+      "name": "Nationale/regionale Runde",
+      "count": null
+    },
+    {
+      "name": "Europaeisches Finale",
+      "count": null
+    }
+  ],
+  "deadline": {
+    "date": null,
+    "text": "Lokale BEST-Runden je Universitaet; aktuelle Fristen lokal pruefen"
+  },
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "EBEC ist ein europaweiter Ingenieurwettbewerb von BEST. Studierendenteams loesen Case Studies oder Team-Design-Aufgaben und qualifizieren sich ueber lokale und regionale Stufen.",
+  "team_size": {
+    "min": 4,
+    "max": 4
+  },
+  "facets": {
+    "themen": [
+      "ingenieurwesen",
+      "hardware",
+      "programmieren",
+      "wirtschaft"
+    ],
+    "formate": [
+      "projekt",
+      "aufgaben",
+      "praesentation"
+    ],
+    "reifegrad": [
+      "idee",
+      "konzept",
+      "prototyp"
+    ],
+    "kosten": "gering",
+    "praesenz": [
+      "praesenz"
+    ],
+    "regionScope": "eu",
+    "teamGroesse": {
+      "min": 4,
+      "max": 4
+    }
+  },
+  "fit_suppress": [],
+  "sources": [
+    "https://best.eu.org/courses/competitions/ebec/"
+  ],
+  "corrections": [
+    "Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe",
+    "Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+  ],
+  "confidence": "medium"
+}

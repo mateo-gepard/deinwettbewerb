@@ -1,0 +1,43 @@
+{
+  "id": "pangea-mathematikwettbewerb",
+  "name": "Pangea-Mathematikwettbewerb",
+  "official_url": "https://www.pangea-wettbewerb.de/",
+  "category": "mathematik",
+  "category_changed": false,
+  "category_note": "",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "einzel",
+    "region": "de",
+    "effort": 1,
+    "audience": ["schueler"],
+    "grade_label": "Klasse 3–10",
+    "notes": "Kostenlos, online seit 2020; keine Weitergabe personenbezogener Daten"
+  },
+  "prize": {
+    "label": "Urkunden für alle; Geld- und Sachpreise (Gutscheine, Medaillen) im Finale",
+    "types": ["sachpreis"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Vorrunde", "prize": "Teilnahmeurkunde für alle"},
+      {"round": "Zwischenrunde (Top 500 je Klasse)", "prize": "Urkunde je nach Platzierung"},
+      {"round": "Finalrunde (Top 10 je Klasse)", "prize": "Geld- und Sachpreise (Gutscheine, Sachpreise, Medaillen); genaue €-Beträge nicht öffentlich ausgewiesen"}
+    ]
+  },
+  "funnel": [
+    {"name": "Vorrunde", "count": 67000},
+    {"name": "Zwischenrunde", "count": 4000},
+    {"name": "Finale", "count": 80}
+  ],
+  "deadline": {"date": "2026-02-24", "text": "Vorrunde 24. Feb. – 4. März 2026 (19. Pangea-Wettbewerb)"},
+  "participants_total": 67000,
+  "participants_final": 80,
+  "blurb": "Der Pangea-Mathematikwettbewerb richtet sich an Schülerinnen und Schüler der Klassen 3 bis 10 aller Schulformen und findet vollständig online statt. Die Vorrunde (Multiple Choice) läuft Ende Februar; die besten 500 je Klassenstufe kommen in die Zwischenrunde, aus der wiederum die Top 10 ins Finale einziehen. Die Teilnahme ist kostenlos.",
+  "sources": [
+    "https://www.pangea-wettbewerb.de/",
+    "https://de.wikipedia.org/wiki/Pangea-Mathematikwettbewerb",
+    "https://pangea-wettbewerb.at/wettbewerb/preise"
+  ],
+  "corrections": ["Teilnehmerzahl auf ~67.000 (2025) konkretisiert; Runden-Bezeichnung 'Zwischenrunde' statt 'Zweite Runde' laut offiziellem Wortlaut; €-Beträge nicht öffentlich verfügbar"],
+  "confidence": "high"
+}

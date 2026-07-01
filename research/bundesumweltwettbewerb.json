@@ -1,0 +1,42 @@
+{
+  "id": "bundesumweltwettbewerb",
+  "name": "BundesUmweltWettbewerb (BUW)",
+  "official_url": "https://www.scienceolympiaden.de/buw",
+  "category": "umwelt",
+  "category_changed": false,
+  "category_note": "",
+  "labels": {
+    "kind": "projekt",
+    "modus": "beides",
+    "region": "de",
+    "effort": 3,
+    "audience": ["schueler"],
+    "grade_label": "10–20 Jahre",
+    "notes": "Zwei Altersgruppen: BUW I (bis ca. 15 J.) und BUW II (bis 20 J.); gefördert durch BMBFSFJ; seit 1990"
+  },
+  "prize": {
+    "label": "Hauptpreise 1.000–1.500 €, Sonderpreise bis 750 €; Gesamtpool ~25.000 €",
+    "types": ["geld", "sachpreis"],
+    "total_value_eur": 25000,
+    "per_round": [
+      {"round": "Einreichung (bis 15. März 2026)", "prize": "Alle eingereichten Projekte erhalten Urkunde"},
+      {"round": "Jurytagung (19. Juni 2026)", "prize": "Top 13 Projekte werden ausgewählt"},
+      {"round": "Preisverleihung (19. Sep. 2026)", "prize": "Hauptpreis BUW I: 1.000 €; Hauptpreis BUW II: 1.500 €; Sonderpreise BUW I: bis 500 €; Sonderpreise BUW II: bis 750 €; thematische Sonderpreise (Geografie, Gewässer, Klima, Literatur, Nachhaltigkeit etc.)"}
+    ]
+  },
+  "funnel": [
+    {"name": "Einreichung", "count": null},
+    {"name": "Top 13 (Haupt- und Sonderpreise)", "count": 13}
+  ],
+  "deadline": {"date": "2026-03-15", "text": "Anmeldeschluss 15. März 2026; Preisverleihung 19. Sep. 2026"},
+  "participants_total": null,
+  "participants_final": 13,
+  "blurb": "Der BundesUmweltWettbewerb (BUW) prämiert seit 1990 herausragende Umwelt- und Nachhaltigkeitsprojekte von Jugendlichen (10–20 Jahre) in zwei Altersgruppen. Thema 2026: ‚Vom Wissen zum nachhaltigen Handeln'. Die 13 besten Projekte erhalten Haupt- und Sonderpreise; der Gesamtpreispool beträgt ca. 25.000 €.",
+  "sources": [
+    "https://www.scienceolympiaden.de/buw",
+    "https://www.schulministerium.nrw/bundesumweltwettbewerb-202526",
+    "https://www.leibniz-ipn.de/en/the-ipn/current/news/eco-contest-five-top-prizes-and-14-special-prizes-awarded-at-the-bundesumweltwettbewerb"
+  ],
+  "corrections": ["Veranstalter präzisiert: IPN (Leibniz-Institut), gefördert durch BMBFSFJ; Preise konkretisiert (Hauptpreis BUW I 1.000 €, BUW II 1.500 €, Sonderpreise bis 500/750 €, Gesamtpool ~25.000 €); Deadline 15. März 2026 ergänzt; Jurytagung und Preisverleihungstermine ergänzt"],
+  "confidence": "high"
+}

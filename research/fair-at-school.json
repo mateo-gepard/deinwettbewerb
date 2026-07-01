@@ -1,0 +1,47 @@
+{
+  "id": "fair-at-school",
+  "name": "fair@school",
+  "official_url": "https://www.fair-at-school.de/",
+  "category": "gesellschaft",
+  "category_changed": false,
+  "category_note": "Schulprojekte für Respekt, Vielfalt und gegen Diskriminierung.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "team",
+    "region": "de",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "allgemein- und berufsbildende Schulen; Projektteams aus Schüler:innen, Lehrkräften oder Schulgemeinschaft",
+    "notes": "Projektwettbewerb für vorbildliche Schulprojekte gegen Diskriminierung."
+  },
+  "prize": {
+    "label": "Drei gleichwertige Geldpreise à 3.000 €; Einladung zur Preisverleihung in Berlin",
+    "types": ["geld", "reise", "netzwerk"],
+    "total_value_eur": 9000,
+    "per_round": [
+      {"round": "Einreichung", "prize": "Bewerbung mit Schulprojekt"},
+      {"round": "Jurybewertung", "prize": "Auswahl der Gewinnerteams"},
+      {"round": "Preisverleihung", "prize": "Drei Geldpreise à 3.000 € und Einladung zur Preisverleihung in Berlin"}
+    ]
+  },
+  "funnel": [
+    {"name": "Projekt einreichen", "count": null},
+    {"name": "Jurybewertung", "count": null},
+    {"name": "Gewinnerteams", "count": 3}
+  ],
+  "deadline": {
+    "date": "2026-01-31",
+    "text": "Bewerbungsfrist 2025/26: 31. Januar 2026; nächster jährlicher Zyklus voraussichtlich Januar 2027"
+  },
+  "participants_total": null,
+  "participants_final": 3,
+  "blurb": "fair@school zeichnet Schulprojekte aus, die sich für Vielfalt, Respekt und gegen Diskriminierung einsetzen. Der Wettbewerb ist eine Initiative von Cornelsen und der Antidiskriminierungsstelle des Bundes.",
+  "sources": [
+    "https://www.fair-at-school.de/",
+    "https://www.fair-at-school.de/2026/aufgabe",
+    "https://www.fair-at-school.de/2026/bedingungen",
+    "https://www.antidiskriminierungsstelle.de/DE/was-wir-machen/projekte/fair-at-school/schulwettbewerb_2025.html"
+  ],
+  "corrections": ["neu in lokalen Zusatzdatensatz aufgenommen"],
+  "confidence": "high"
+}

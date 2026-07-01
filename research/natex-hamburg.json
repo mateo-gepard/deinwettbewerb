@@ -1,0 +1,39 @@
+{
+  "id": "natex-hamburg",
+  "name": "NATEX",
+  "official_url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-schule-und-berufsbildung/themen/mint/natex",
+  "category": "forschung",
+  "category_changed": false,
+  "category_note": "Hamburger Naturwissenschafts-Experimentalwettbewerb.",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "einzel",
+    "region": "de",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "Klasse 4-10",
+    "notes": "Zwei experimentelle Aufgabenrunden pro Schuljahr."
+  },
+  "facets": {"bundesland": "hamburg"},
+  "prize": {
+    "label": "Urkunden, Sachpreise und Auszeichnung der besten Arbeiten",
+    "types": ["sachpreis"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Runde 1", "prize": "Bewertung der eingereichten Experimente"},
+      {"round": "Runde 2 / Landesauszeichnung", "prize": "Urkunden und Sachpreise für besonders gute Arbeiten"}
+    ]
+  },
+  "funnel": [
+    {"name": "Aufgabe 1", "count": null},
+    {"name": "Aufgabe 2", "count": null},
+    {"name": "Auszeichnung", "count": null}
+  ],
+  "deadline": {"date": null, "text": "zwei Aufgabenrunden pro Schuljahr; aktuelle Termine auf der offiziellen Seite"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "NATEX ist ein Hamburger Wettbewerb für naturwissenschaftliches Experimentieren in Klassen 4-10. Er passt zu Schüler:innen, die konkrete Experimente durchführen und ihre Ergebnisse nachvollziehbar dokumentieren wollen.",
+  "sources": ["https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-schule-und-berufsbildung/themen/mint/natex"],
+  "corrections": ["neu ergänzt", "Hamburg-Facette und Experimentalformat ergänzt"],
+  "confidence": "medium"
+}

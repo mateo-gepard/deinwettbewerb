@@ -1,0 +1,39 @@
+{
+  "id": "bio-logisch-nrw",
+  "name": "bio-logisch!",
+  "official_url": "https://www.bio-logisch-nrw.de/",
+  "category": "forschung",
+  "category_changed": false,
+  "category_note": "Biologie-Experimentierwettbewerb, daher Forschung statt allgemeine Umwelt.",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "einzel",
+    "region": "de",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "Klasse 5-10",
+    "notes": "Landeswettbewerb Nordrhein-Westfalen mit biologischen Aufgaben und Experimenten."
+  },
+  "facets": {"bundesland": "nordrhein-westfalen"},
+  "prize": {
+    "label": "Urkunden, Landesauszeichnungen und Einladung zur Feierstunde",
+    "types": ["sachpreis", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Aufgabenbearbeitung", "prize": "Bewertung der eingereichten Lösungen und Experimente"},
+      {"round": "Landesauszeichnung", "prize": "Urkunden, Sachpreise und Einladung der Besten zur Feierstunde"}
+    ]
+  },
+  "funnel": [
+    {"name": "Aufgabenrunde", "count": null},
+    {"name": "Landesbewertung", "count": null},
+    {"name": "Auszeichnung", "count": null}
+  ],
+  "deadline": {"date": "2026-07-22", "text": "Einsendeschluss 22. Juli 2026"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "bio-logisch! ist ein NRW-Wettbewerb für biologische Experimente und Aufgaben der Klassen 5-10. Er passt zu naturwissenschaftlicher Neugier, Beobachtung, Auswertung und eigenständigem Experimentieren.",
+  "sources": ["https://www.bio-logisch-nrw.de/"],
+  "corrections": ["neu ergänzt", "NRW-Facette und genaue Frist 2026 ergänzt"],
+  "confidence": "high"
+}

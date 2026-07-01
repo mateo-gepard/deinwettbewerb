@@ -1,0 +1,62 @@
+{
+  "id": "natur-im-fokus",
+  "name": "Natur im Fokus",
+  "official_url": "https://www.natur-im-fokus.bayern.de/",
+  "category": "kunst",
+  "category_changed": false,
+  "category_note": "Naturfoto-Wettbewerb; Umwelt/Natur ist wichtiges Thema, aber die Wettbewerbsleistung ist fotografisch-kuenstlerisch.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "einzel",
+    "region": "de",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "7-18 Jahre, Wohnsitz Bayern",
+    "notes": "2026 Kategorien Liebenswerte Natur, Bedrohte Natur und Sonderpreis Artenkenntnis; Bilder muessen in Bayern aufgenommen sein."
+  },
+  "prize": {
+    "label": "Erlebniswochenende, Naturfoto-Erlebnisse, Jahresabos, Buecher und vier Sonderpreise",
+    "types": ["sachpreis", "reise", "mentoring"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Einreichung", "prize": "Bis zu zwei Bilder pro Themen-Kategorie, maximal vier Bilder; Einsendeschluss 30. September 2026"},
+      {"round": "Altersklassen", "prize": "Auszeichnung in drei Altersklassen: 7-10, 11-14 und 15-18 Jahre"},
+      {"round": "1. Preise", "prize": "Erlebniswochenende mit Begleitperson inklusive Fotoseminar mit Profi-Naturfotograf Ingo Zahlheimer"},
+      {"round": "Weitere Preise", "prize": "2. Preise, 3. Preise als Jahresabonnements der Zeitschrift natur, illustrierte Buecher und vier Sonderpreise"}
+    ]
+  },
+  "funnel": [
+    {"name": "Fotoeinreichung", "count": null},
+    {"name": "Jury und Altersklassen", "count": null},
+    {"name": "Preisverleihung", "count": null},
+    {"name": "Erlebniswochenende", "count": null}
+  ],
+  "deadline": {"date": "2026-09-30", "text": "Fotos einreichen bis 30. September 2026"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Natur im Fokus ist ein bayerischer Naturfoto-Wettbewerb fuer Kinder und Jugendliche von 7 bis 18 Jahren. 2026 werden Fotos zur liebenswerten oder bedrohten Natur sowie zum Sonderpreis Artenkenntnis gesucht; alle Motive muessen in Bayern aufgenommen sein.",
+  "age_min": 7,
+  "age_max": 18,
+  "team_size": {"min": 1, "max": 1},
+  "fit_suppress": ["startup", "business_model", "entrepreneurship", "pitch", "hardware", "sensor", "engineering"],
+  "facets": {
+    "themen": ["kunst", "umwelt", "nachhaltigkeit", "foto", "natur"],
+    "formate": ["projekt", "kreativ"],
+    "reifegrad": ["idee", "konzept", "prototyp"],
+    "kosten": "kostenlos",
+    "praesenz": ["hybrid"],
+    "regionScope": "regional",
+    "bundesland": "Bayern"
+  },
+  "sources": [
+    "https://www.natur-im-fokus.bayern.de/",
+    "https://www.natur-im-fokus.bayern.de/wettbewerb/teilnahme/index.html",
+    "https://www.natur-im-fokus.bayern.de/wettbewerb/gewinne/index.html"
+  ],
+  "corrections": [
+    "Aufwand von hoch auf mittel gesetzt, weil Fotoeinreichung statt mehrmonatigem Pflichtprojekt",
+    "Altersklassen, Bayern-Motivpflicht, Kategorien 2026 und Einsendeschluss 30. September 2026 ergaenzt",
+    "Preisstruktur mit Erlebniswochenende, Jahresabos, Buechern und Sonderpreisen verifiziert"
+  ],
+  "confidence": "high"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "deutscher-jugendfotopreis",
+  "name": "Deutscher Jugendfotopreis",
+  "official_url": "https://www.jugendfotopreis.de/",
+  "category": "kunst",
+  "category_changed": false,
+  "category_note": "Bundeswettbewerb fuer junge Fotografie; klare Kunst-/Medienzuordnung.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "beides",
+    "region": "de",
+    "effort": 3,
+    "audience": ["schueler", "studierende", "junge_erwachsene"],
+    "grade_label": "bis 25 Jahre",
+    "notes": "Bundeswettbewerb fuer junge Fotografie; kostenlose Teilnahme. 2025/26 ist abgeschlossen, Programm und Ausstellung laufen 2026."
+  },
+  "prize": {
+    "label": "Preise im Gesamtwert von 14.000 Euro, Festivalwochenende, Ausstellung und Vernetzung",
+    "types": ["geld", "sachpreis", "reise", "mentoring", "netzwerk"],
+    "total_value_eur": 14000,
+    "per_round": [
+      {"round": "Einreichung", "prize": "Kostenlose Teilnahme fuer junge Fotograf:innen bis 25 Jahre"},
+      {"round": "Jury", "prize": "Auswahl von praemierten Arbeiten; 2026 werden 40 praemierte Arbeiten in der Ausstellung ECHT JETZT gezeigt"},
+      {"round": "Festivalwochenende", "prize": "Preisverleihung, Workshops, Photo Walks, Talks, Reviews und Portfolio-/Mentoring-Gespraeche"},
+      {"round": "Ausstellung", "prize": "Ausstellung ECHT JETZT im KIT - Kunst im Tunnel, Duesseldorf, 20. September bis 15. November 2026"}
+    ]
+  },
+  "funnel": [
+    {"name": "Einreichung 2025/26", "count": null},
+    {"name": "Jury", "count": null},
+    {"name": "Preistraeger:innen-Wochenende", "count": null},
+    {"name": "Ausstellung ECHT JETZT", "count": 40}
+  ],
+  "deadline": {"date": null, "text": "Einreichung 2025/26 abgeschlossen; naechster Einsendeschluss noch nicht veroeffentlicht"},
+  "participants_total": null,
+  "participants_final": 40,
+  "blurb": "Der Deutsche Jugendfotopreis ist ein bundesweiter, kostenloser Fotowettbewerb fuer junge Menschen bis 25 Jahre. Der Jahrgang 2025/26 ist abgeschlossen; 2026 laufen Festivalwochenende, Preisverleihung und die Ausstellung ECHT JETZT in Duesseldorf.",
+  "age_max": 25,
+  "team_size": {"min": 1, "max": null},
+  "fit_suppress": ["startup", "business_model", "entrepreneurship", "pitch", "hardware", "sensor", "engineering"],
+  "facets": {
+    "themen": ["kunst", "foto", "medien", "design"],
+    "formate": ["projekt", "kreativ", "praesentation", "camp"],
+    "reifegrad": ["idee", "konzept", "prototyp", "pilot"],
+    "kosten": "kostenlos",
+    "praesenz": ["hybrid"]
+  },
+  "sources": [
+    "https://www.jugendfotopreis.de/",
+    "https://www.jugendfotopreis.de/programm",
+    "https://www.jugendfotopreis.de/archiv?year=2026"
+  ],
+  "corrections": [
+    "Alte pauschale Deadline durch ehrlichen Status ersetzt: 2025/26 abgeschlossen, naechster Einsendeschluss noch nicht veroeffentlicht",
+    "Preiswert 2026 auf 14.000 Euro, Festivalwochenende und Ausstellung ECHT JETZT ergaenzt",
+    "Altersgrenze bis 25 Jahre und kostenlose Teilnahme verifiziert"
+  ],
+  "confidence": "high"
+}

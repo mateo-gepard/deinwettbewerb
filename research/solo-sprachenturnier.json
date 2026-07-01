@@ -1,0 +1,57 @@
+{
+  "id": "solo-sprachenturnier",
+  "name": "Sprachenturnier des Bundeswettbewerbs Fremdsprachen",
+  "official_url": "https://www.bundeswettbewerb-fremdsprachen.de/sprachenturnier",
+  "category": "sprache",
+  "category_changed": false,
+  "category_note": "Finale des Einzelwettbewerbs SOLO mit mehrsprachigen Aufgaben, Theaterstuecken und Praesentationen.",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "einzel",
+    "region": "de",
+    "effort": 3,
+    "audience": ["schueler"],
+    "grade_label": "Qualifizierte aus SOLO/SOLO Plus, typischerweise Klasse 8-13",
+    "notes": "Finalformat fuer die besten SOLO-Teilnehmenden; 2025 qualifizierten sich 65, 55 Finalist:innen traten mit je zwei Wettbewerbssprachen an."
+  },
+  "prize": {
+    "label": "Stipendien, Geldpreise, Urkunden und Sonderpreise",
+    "types": ["geld", "stipendium", "sachpreis", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Qualifikation", "prize": "Qualifikation ueber SOLO/SOLO Plus und Landesebene"},
+      {"round": "Bundesfinale", "prize": "2025: 1. Preise mit ISLI-Seminar-Stipendium und 300 Euro Preisgeld"},
+      {"round": "Weitere Preise", "prize": "2025: drei zweite Preise mit ISLI-Seminar-Stipendium; zehn dritte Preise mit 250 Euro; zusaetzlich vier Sonderpreise"}
+    ]
+  },
+  "funnel": [
+    {"name": "SOLO/SOLO Plus", "count": 2000},
+    {"name": "Landesqualifikation", "count": 65},
+    {"name": "Sprachenturnier", "count": 55},
+    {"name": "Preistraeger:innen", "count": 15}
+  ],
+  "deadline": {"date": null, "text": "Finale der qualifizierten SOLO-Teilnehmenden; naechster Termin noch nicht veroeffentlicht"},
+  "participants_total": 2000,
+  "participants_final": 55,
+  "blurb": "Das Sprachenturnier ist das Bundesfinale der besten SOLO-Teilnehmenden im Bundeswettbewerb Fremdsprachen. Die Finalist:innen arbeiten mit zwei Wettbewerbssprachen und zeigen ihr Koennen unter anderem in mehrsprachigen Theaterstuecken und Praesentationen.",
+  "team_size": {"min": 1, "max": 1},
+  "fit_suppress": ["startup", "business_model", "entrepreneurship", "pitch", "hardware", "sensor", "engineering", "low_barrier", "creative", "media"],
+  "facets": {
+    "themen": ["sprache", "fremdsprache"],
+    "formate": ["aufgaben", "praesentation", "debatte"],
+    "reifegrad": ["keine_idee", "idee"],
+    "kosten": "kostenlos",
+    "praesenz": ["praesenz"]
+  },
+  "sources": [
+    "https://www.bundeswettbewerb-fremdsprachen.de/sprachenturnier",
+    "https://www.bundeswettbewerb-fremdsprachen.de/solo",
+    "https://www.bundeswettbewerb-fremdsprachen.de/solo-plus"
+  ],
+  "corrections": [
+    "Aufwand von niedrig auf hoch gesetzt, weil es ein mehrtaegiges Bundesfinale fuer Qualifizierte ist",
+    "Konkrete Preisstruktur 2025 mit ISLI-Stipendium, 300 Euro, 250 Euro und Sonderpreisen ergaenzt",
+    "Nicht als niedrigschwelliger Einstieg markiert; low_barrier unterdrueckt"
+  ],
+  "confidence": "high"
+}

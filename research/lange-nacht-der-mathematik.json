@@ -1,0 +1,46 @@
+{
+  "id": "lange-nacht-der-mathematik",
+  "name": "Lange Nacht der Mathematik",
+  "official_url": "https://www.mathenacht.de/",
+  "category": "mathematik",
+  "category_changed": false,
+  "category_note": "",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "team",
+    "region": "de",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "Klassen 5–13",
+    "notes": "Bundesweiter Teamwettbewerb, online über eine Wettbewerbsnacht."
+  },
+  "prize": {
+    "label": "Anerkennung, Ergebnislisten und schulische Urkunden; keine zentral ausgewiesenen Geldpreise",
+    "types": ["sachpreis"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Runde 1", "prize": "Weiterkommen bei korrekt gelösten Aufgaben"},
+      {"round": "Runde 2", "prize": "Weiterkommen in die Schlussrunde"},
+      {"round": "Runde 3", "prize": "Platzierung in der Jahrgangswertung; schulische Anerkennung/Urkunden je nach Schule"}
+    ]
+  },
+  "funnel": [
+    {"name": "Runde 1", "count": null},
+    {"name": "Runde 2", "count": null},
+    {"name": "Runde 3", "count": null}
+  ],
+  "deadline": {
+    "date": "2026-11-20",
+    "text": "Wettbewerbsnacht voraussichtlich Freitag vor Totensonntag, 20./21. November 2026"
+  },
+  "participants_total": 12812,
+  "participants_final": null,
+  "blurb": "Die Lange Nacht der Mathematik ist ein bundesweiter Teamwettbewerb, bei dem Schülergruppen von abends bis in den Morgen Mathematikaufgaben in mehreren Runden lösen. Er richtet sich an ein breites Schulpublikum und läuft überwiegend online über die Wettbewerbsplattform.",
+  "sources": [
+    "https://www.mathenacht.de/",
+    "https://de.wikipedia.org/wiki/Lange_Nacht_der_Mathematik",
+    "https://www.rudolph-brandes-gymnasium.de/projekte-2/lange-nacht-der-mathematik/"
+  ],
+  "corrections": ["neu in lokalen Zusatzdatensatz aufgenommen"],
+  "confidence": "medium"
+}

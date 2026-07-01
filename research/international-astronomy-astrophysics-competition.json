@@ -1,0 +1,103 @@
+{
+  "id": "international-astronomy-astrophysics-competition",
+  "name": "International Astronomy and Astrophysics Competition",
+  "official_url": "https://iaac.space/",
+  "category": "forschung",
+  "category_changed": false,
+  "category_note": "Europaweite/internationale Erweiterung fuer den 300er-Ausbau.",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "einzel",
+    "region": "international",
+    "effort": 2,
+    "audience": [
+      "schueler",
+      "studierende"
+    ],
+    "grade_label": "Schüler:innen und Studierende; Altersgruppen je Runde",
+    "notes": "Aktuelle Teilnahmebedingungen und Fristen immer auf der offiziellen Seite pruefen."
+  },
+  "prize": {
+    "label": "Medaillen/Awards, Qualifikation oder Ranking je Ausgabe",
+    "types": [
+      "sachpreis",
+      "netzwerk"
+    ],
+    "total_value_eur": null,
+    "per_round": [
+      {
+        "round": "Registrierung/Auswahl",
+        "prize": "Medaillen/Awards, Qualifikation oder Ranking je Ausgabe"
+      },
+      {
+        "round": "Wettbewerbsrunde",
+        "prize": "Medaillen/Awards, Qualifikation oder Ranking je Ausgabe"
+      },
+      {
+        "round": "Ranking/Awards",
+        "prize": "Medaillen/Awards, Qualifikation oder Ranking je Ausgabe"
+      }
+    ]
+  },
+  "funnel": [
+    {
+      "name": "Registrierung/Auswahl",
+      "count": null
+    },
+    {
+      "name": "Wettbewerbsrunde",
+      "count": null
+    },
+    {
+      "name": "Ranking/Awards",
+      "count": null
+    }
+  ],
+  "deadline": {
+    "date": null,
+    "text": "Ausschreibung/Frist je Ausgabe; aktuelle offizielle Seite pruefen"
+  },
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Online-Wettbewerb zu Astronomie und Astrophysik für Weltraum-, Physik- und Dateninteresse.",
+  "team_size": {
+    "min": 1,
+    "max": 1
+  },
+  "facets": {
+    "themen": [
+      "astronomie",
+      "physik",
+      "raumfahrt",
+      "online"
+    ],
+    "formate": [
+      "aufgabe",
+      "online",
+      "mehrstufig"
+    ],
+    "reifegrad": [
+      "training",
+      "wettbewerb"
+    ],
+    "kosten": "unbekannt",
+    "praesenz": [
+      "online",
+      "hybrid"
+    ],
+    "regionScope": "international",
+    "teamGroesse": {
+      "min": 1,
+      "max": 1
+    }
+  },
+  "fit_suppress": [],
+  "sources": [
+    "https://iaac.space/"
+  ],
+  "corrections": [
+    "Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe",
+    "Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+  ],
+  "confidence": "medium"
+}

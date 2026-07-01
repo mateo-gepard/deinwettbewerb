@@ -1,0 +1,62 @@
+{
+  "id": "dein-song-fuer-eine-welt",
+  "name": "Dein Song fuer EINE WELT!",
+  "official_url": "https://www.eineweltsong.de/",
+  "category": "kunst",
+  "category_changed": false,
+  "category_note": "Musik- und Songwriting-Wettbewerb mit entwicklungspolitischem Thema.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "beides",
+    "region": "de",
+    "effort": 2,
+    "audience": ["schueler", "studierende", "junge_erwachsene"],
+    "grade_label": "10-25 Jahre; Wohnsitz in Deutschland",
+    "notes": "Solo, Band, Chor oder andere Formation; eigene Songs zu globalen Themen, Nachhaltigkeit, Menschenrechten oder Entwicklungspolitik."
+  },
+  "prize": {
+    "label": "Top 5 je 1.000 Euro plus Studioproduktion, EINE-WELT-Album, Coaching; 1. Preis zusaetzlich Musikvideo, User-Voting- und Songtextpreise",
+    "types": ["geld", "sachpreis", "mentoring", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Einreichung", "prize": "Eigener Song mit EINE-WELT-Bezug; alle Teilnehmenden erhalten eine Urkunde"},
+      {"round": "Album-Auswahl", "prize": "Albumplaetze: professionelle Studioproduktion, Coaching und Veroeffentlichung auf dem EINE-WELT-Album"},
+      {"round": "Top 5 / Finale", "prize": "Je 1.000 Euro Preisgeld, Studioproduktion und Live-Finale in Berlin"},
+      {"round": "1. Preis", "prize": "EINE-WELT-Song/Hymne, 1.000 Euro, Studioproduktion, Coaching und professionelles Musikvideo"},
+      {"round": "User-Voting / Sonderpreise", "prize": "Publikumspreis mit Studioproduktion; Platz 2-5 im Voting je 100 Euro; Sonderpreis Bester Songtext 1.000 Euro"}
+    ]
+  },
+  "funnel": [
+    {"name": "Song-Einreichung", "count": 832},
+    {"name": "Albumplaetze", "count": 20},
+    {"name": "Top 5 Finale", "count": 5},
+    {"name": "EINE-WELT-Song", "count": 1}
+  ],
+  "deadline": {"date": null, "text": "Aktuelle Runde beendet; Einreichen von Songs ist erst Anfang 2027 wieder moeglich"},
+  "participants_total": 832,
+  "participants_final": 20,
+  "blurb": "Dein Song fuer EINE WELT! ist ein biennaler Songwriting-Wettbewerb fuer junge Menschen von 10 bis 25 Jahren. Gesucht werden eigene Songs zu globaler Entwicklung, Menschenrechten, Nachhaltigkeit und Zusammenleben.",
+  "age_min": 10,
+  "age_max": 25,
+  "team_size": {"min": 1, "max": null},
+  "fit_suppress": ["startup", "business_model", "entrepreneurship", "pitch", "hardware", "sensor", "engineering"],
+  "facets": {
+    "themen": ["kunst", "musik", "gesellschaft", "nachhaltigkeit", "entwicklung"],
+    "formate": ["projekt", "kreativ", "praesentation"],
+    "reifegrad": ["idee", "konzept", "prototyp"],
+    "kosten": "kostenlos",
+    "praesenz": ["hybrid"]
+  },
+  "sources": [
+    "https://www.eineweltsong.de/",
+    "https://www.eineweltsong.de/mitmachen/preise-des-song-contests",
+    "https://www.eineweltfueralle.de/ueber-den-schulwettbewerb-zur-entwicklungspolitik/song-contest-dein-song-fuer-eine-welt",
+    "https://www.engagement-global.de/de/mitteilung/jetzt-abstimmen-user-voting-zum-song-contest-dein-song-fuer-eine-welt-2025-gestartet"
+  ],
+  "corrections": [
+    "10-25 Jahre, biennaler Rhythmus und naechster Start Anfang 2027 ergaenzt",
+    "Top-5-, Album-, User-Voting- und Sonderpreisstruktur konkretisiert",
+    "832 Einreichungen der 2025er Runde ergaenzt"
+  ],
+  "confidence": "high"
+}

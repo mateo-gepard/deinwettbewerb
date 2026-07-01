@@ -1,0 +1,47 @@
+{
+  "id": "startup-teens-challenge",
+  "name": "STARTUP TEENS Businessplan-Challenge",
+  "official_url": "https://www.startupteens.de/challenge-link/bewerbung/",
+  "category": "wirtschaft",
+  "category_changed": false,
+  "category_note": "Echter Businessplan- und Pitch-Wettbewerb fuer Schueler:innen mit Startup-Ideen",
+  "labels": {
+    "kind": "business",
+    "modus": "beides",
+    "region": "de",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "14-19 Jahre; Schueler:innen an Schulen in Deutschland",
+    "notes": "Allein, zu zweit oder im Team moeglich; im Finale koennen bis zu 6 Teammitglieder teilnehmen."
+  },
+  "prize": {
+    "label": "Sieben Kategorien mit je 10.000 Euro Preisgeld, Mentoring und STARTUP TEENS Award",
+    "types": ["geld", "mentoring", "netzwerk"],
+    "total_value_eur": 70000,
+    "per_round": [
+      {"round": "Businessplan-Einreichung", "prize": "Alle Einreichenden erhalten eine Urkunde; Feedback/Pruefung durch Jury"},
+      {"round": "Top 5 je Kategorie", "prize": "Online-Voting und Jury-Auswahl der Finalist:innen"},
+      {"round": "Finale Berlin", "prize": "Siegerteam je Kategorie erhaelt 10.000 Euro, Mentoring und STARTUP TEENS Award"}
+    ]
+  },
+  "funnel": [
+    {"name": "Businessplan-Einreichung", "count": null},
+    {"name": "Top 5 je Kategorie", "count": 35},
+    {"name": "Finale Berlin", "count": 21},
+    {"name": "Siegerteams", "count": 7}
+  ],
+  "deadline": {"date": null, "text": "Abgabeschluss 2026 war 11. Mai 2026; neue Einreichung typischerweise im Fruehjahr"},
+  "participants_total": null,
+  "participants_final": 21,
+  "blurb": "STARTUP TEENS ist ein deutscher Businessplan-Wettbewerb fuer 14- bis 19-jaehrige Schueler:innen. Bewertet werden Realisierbarkeit, Innovationsgrad und Vollstaendigkeit des Businessplans; im Finale pitchen die besten Teams in Berlin.",
+  "age_min": 14,
+  "age_max": 19,
+  "team_size": {"min": 1, "max": null},
+  "facets": {"formate": ["pitch", "projekt", "praesentation"], "kosten": "kostenlos", "praesenz": ["hybrid"]},
+  "sources": [
+    "https://www.startupteens.de/challenge-link/bewerbung/",
+    "https://www.startupteens.de/news/unsere-challenge-gewinnerinnen-und-finalistinnen-2026/"
+  ],
+  "corrections": ["Modus auf beides korrigiert", "Team-/Finalgroesse und 7 x 10.000 Euro Preisgeld konkretisiert", "Funnel Top 5 je Kategorie -> 21 Finalteams -> 7 Siegerteams ergaenzt"],
+  "confidence": "high"
+}

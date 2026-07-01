@@ -1,0 +1,41 @@
+{
+  "id": "egoi-deutschland",
+  "name": "Deutsche Auswahl zur European Girls' Olympiad in Informatics (EGOI)",
+  "official_url": "https://bwinf.de/girls/egoi/",
+  "category": "informatik",
+  "category_changed": false,
+  "category_note": "",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "einzel",
+    "region": "international",
+    "effort": 3,
+    "audience": ["schueler"],
+    "grade_label": "Schülerinnen & nicht-binäre Personen (Klasse 5–13)",
+    "notes": "Nur für weibliche und nicht-binäre Teilnehmende; organisiert von girls@BWINF; EGOI 2026 in Cesenatico, Italien, 12.–18. Mai 2026"
+  },
+  "prize": {
+    "label": "Gold-, Silber-, Bronzemedaillen; ca. 50 % aller europäischen Teilnehmenden erhalten eine Medaille",
+    "types": ["reise"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Training & Qualifikationsrunden (Discord/Präsenzcamps)", "prize": "Kein formaler Preis; Qualifikation fürs deutsche Team"},
+      {"round": "EGOI (international)", "prize": "Gold-/Silber-/Bronzemedaille + Honorable Mention; Reise & Unterkunft gestellt (Sponsor: Jane Street, QuantCo)"}
+    ]
+  },
+  "funnel": [
+    {"name": "Trainings-/Qualifikationsphase (DE)", "count": null},
+    {"name": "Deutsches EGOI-Team", "count": 4}
+  ],
+  "deadline": {"date": null, "text": "Bewerbung ganzjährig per E-Mail an egoi@bwinf.de möglich; Qualifikationsrunden Dez.–Mai"},
+  "participants_total": null,
+  "participants_final": 4,
+  "blurb": "girls@BWINF bereitet deutschlandweit weibliche und nicht-binäre Schülerinnen auf die European Girls' Olympiad in Informatics (EGOI) vor. Das Training findet wöchentlich per Discord und in Präsenzcamps statt; die Qualifikationsrunden laufen von Dezember bis Mai. EGOI 2026 fand vom 12.–18. Mai 2026 in Cesenatico, Italien statt.",
+  "sources": [
+    "https://bwinf.de/girls/egoi/",
+    "https://egoi2026.it/",
+    "https://egoi.org/regulations/"
+  ],
+  "corrections": ["EGOI 2026 in Italien (Cesenatico), nicht Slowenien wie irrtümlich in manchen Quellen; Teamgröße auf 4 Personen gesetzt (Standardgröße EGOI-Teams); Teilnehmerzahl am deutschen Trainingsprogramm unbekannt"],
+  "confidence": "medium"
+}

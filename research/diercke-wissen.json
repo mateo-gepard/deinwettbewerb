@@ -1,0 +1,44 @@
+{
+  "id": "diercke-wissen",
+  "name": "Diercke WISSEN",
+  "official_url": "https://diercke.de/wissen",
+  "category": "gesellschaft",
+  "category_changed": true,
+  "category_note": "Geographie-Wissenswettbewerb; eher Geographie/Gesellschaft als naturwissenschaftliches Experiment",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "einzel",
+    "region": "de",
+    "effort": 1,
+    "audience": ["schueler"],
+    "grade_label": "Klasse 7-10",
+    "notes": "Schul-, Landes- und Bundesebene; Diercke WISSEN Junior fuer juengere Klassen ist ein eigener Bereich."
+  },
+  "prize": {
+    "label": "Urkunden und Sachpreise; Bundesfinale/Bundessieger-Auszeichnung",
+    "types": ["sachpreis", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Schulrunde", "prize": "Schulsieger:in; Urkunde/Anerkennung je Schule"},
+      {"round": "Landesrunde", "prize": "Landessieger:in; Qualifikation fuer das Bundesfinale"},
+      {"round": "Bundesfinale", "prize": "Bundessieger-Auszeichnung und Sachpreise; keine stabilen oeffentlichen Euro-Betraege ausgewiesen"}
+    ]
+  },
+  "funnel": [
+    {"name": "Schulrunde", "count": 300000},
+    {"name": "Landesrunde", "count": null},
+    {"name": "Bundesfinale", "count": 16}
+  ],
+  "deadline": {"date": null, "text": "Schulrunde Januar/Februar jaehrlich; Bundesfinale im Juni"},
+  "participants_total": 300000,
+  "participants_final": 16,
+  "blurb": "Diercke WISSEN ist ein mehrstufiger Geographie-Wissenswettbewerb fuer die Klassen 7 bis 10. Er laeuft ueber Schul- und Landesrunden bis zum Bundesfinale und prueft geographisches Allgemeinwissen, Kartenverstaendnis und raeumliches Denken.",
+  "fit_suppress": ["experiment", "research", "science", "health"],
+  "facets": {"themen": ["geowissenschaft", "gesellschaft"], "formate": ["quiz", "aufgaben"], "kosten": "kostenlos", "praesenz": ["praesenz"]},
+  "sources": [
+    "https://diercke.de/wissen",
+    "https://diercke.de/diercke-wissen-regelwerk"
+  ],
+  "corrections": ["Kategorie von Forschung auf Gesellschaft korrigiert", "Forschungs-/Experiment-Fehlsignale unterdrueckt", "mehrstufigen Funnel mit Schul-/Landes-/Bundesrunde ergaenzt"],
+  "confidence": "medium"
+}

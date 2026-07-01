@@ -1,0 +1,60 @@
+{
+  "id": "schuelerzeitungswettbewerb-der-laender",
+  "name": "Schuelerzeitungswettbewerb der Laender",
+  "official_url": "https://schuelerzeitung.de/",
+  "category": "sprache",
+  "category_changed": false,
+  "category_note": "Journalismus-/Redaktionswettbewerb fuer Schuelerzeitungen mit starkem Gesellschaftsbezug.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "team",
+    "region": "de",
+    "effort": 3,
+    "audience": ["schueler"],
+    "grade_label": "Redaktionen aller Schulformen; Bundesrunde ueber Landeswettbewerbe und Sonderpreise",
+    "notes": "Print- und Online-Schuelerzeitungen; Schulkategorien und wechselnde Sonderpreise."
+  },
+  "prize": {
+    "label": "Geld- und Sachpreise, Sonderpreise bis 1.000 Euro, Preisverleihung im Bundesrat und Schuelerzeitungskongress",
+    "types": ["geld", "sachpreis", "reise", "netzwerk", "mentoring"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Landeswettbewerb", "prize": "Qualifikation der besten Schuelerzeitungen je Bundesland und Schulform"},
+      {"round": "Sonderpreis-Bewerbung", "prize": "Direkte Bewerbung auf Sonderpreise; 2025/26 Bewerbungsportal bis 31. Januar 2026"},
+      {"round": "Bundesjury", "prize": "Preise in sechs Schulkategorien, Onlinepreise und Sonderpreise"},
+      {"round": "Preisverleihung", "prize": "Einladung zur Preisverleihung im Bundesrat und Schuelerzeitungskongress; Sonderpreise teils bis 1.000 Euro"}
+    ]
+  },
+  "funnel": [
+    {"name": "Landeswettbewerbe", "count": null},
+    {"name": "Bundesjury", "count": null},
+    {"name": "Siegerzeitungen 2026", "count": 33},
+    {"name": "Preisverleihung Bundesrat", "count": null}
+  ],
+  "deadline": {"date": null, "text": "Runde 2025/26 beendet am 31. Januar 2026; naechste Bewerbungsphase typischerweise ab Herbst"},
+  "participants_total": null,
+  "participants_final": 33,
+  "blurb": "Der Schuelerzeitungswettbewerb der Laender zeichnet die besten Schuelerzeitungen Deutschlands aus. Redaktionen qualifizieren sich ueber Landeswettbewerbe oder bewerben sich direkt auf Sonderpreise.",
+  "team_size": {"min": 2, "max": null},
+  "fit_suppress": ["startup", "business_model", "entrepreneurship", "pitch", "hardware", "sensor", "engineering"],
+  "facets": {
+    "themen": ["sprache", "journalismus", "medien", "gesellschaft", "politik"],
+    "formate": ["projekt", "recherche", "kreativ"],
+    "reifegrad": ["konzept", "prototyp", "pilot"],
+    "kosten": "kostenlos",
+    "praesenz": ["hybrid"]
+  },
+  "sources": [
+    "https://schuelerzeitung.de/",
+    "https://schuelerzeitung.de/mitmachen",
+    "https://wettbewerb.schuelerzeitung.de/",
+    "https://jugendpresse.de/projekte/sch%C3%BClerzeitungswettbewerb-der-l%C3%A4nder",
+    "https://www.schulministerium.nrw/schuelerzeitungswettbewerb-der-laender"
+  ],
+  "corrections": [
+    "Bundesrunde ueber Landeswettbewerbe und Sonderpreise praezisiert",
+    "31. Januar 2026 als Ende der Runde 2025/26 und 33 Siegerzeitungen ergaenzt",
+    "Preisverleihung im Bundesrat und Sonderpreise bis 1.000 Euro ergaenzt"
+  ],
+  "confidence": "high"
+}

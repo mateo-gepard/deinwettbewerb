@@ -1,0 +1,41 @@
+{
+  "id": "schueler-experimentieren",
+  "name": "Jugend forscht junior (Schüler experimentieren)",
+  "official_url": "https://www.jugend-forscht.de/teilnahme/alterssparten/jugend-forscht-junior.html",
+  "category": "forschung",
+  "category_changed": false,
+  "category_note": "",
+  "labels": {
+    "kind": "projekt",
+    "modus": "beides",
+    "region": "de",
+    "effort": 3,
+    "audience": ["schueler"],
+    "grade_label": "Ab Klasse 4 bis max. 14 Jahre",
+    "notes": "Juniorsparte von Jugend forscht; bis 3 Personen je Projekt; endet i. d. R. auf Landesebene (kein Bundeswettbewerb in dieser Sparte, Ausnahme einige Bundesländer)"
+  },
+  "prize": {
+    "label": "Geldpreise auf Regional- und Landesebene; Sachpreise auf allen Ebenen",
+    "types": ["geld", "sachpreis"],
+    "total_value_eur": 150,
+    "per_round": [
+      {"round": "Regionalwettbewerb (ab Feb. 2026)", "prize": "1. Preis je Fachgebiet: 75 €; dazu Sachpreise und Urkunden"},
+      {"round": "Landeswettbewerb (März/April 2026)", "prize": "1. Preis: 150 €; weitere Plätze: gestaffelte Geld- und Sachpreise; Qualifikation zum Bundeswettbewerb nur in Ausnahmefällen (Jugend forscht junior endet regulär auf Landesebene)"}
+    ]
+  },
+  "funnel": [
+    {"name": "Regionalwettbewerbe", "count": null},
+    {"name": "Landeswettbewerbe", "count": null}
+  ],
+  "deadline": {"date": "2025-11-30", "text": "Anmeldeschluss 30. November 2025 (Runde 2026)"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Jugend forscht junior (früher: Schüler experimentieren) ist die Juniorsparte von Jugend forscht für Schülerinnen und Schüler ab Klasse 4 bis max. 14 Jahre. Projekte in sieben Fachgebieten werden auf Regional- und Landesebene bewertet; ein bundesweiter Wettbewerb findet in dieser Sparte regulär nicht statt.",
+  "sources": [
+    "https://www.jugend-forscht.de/teilnahme/alterssparten/jugend-forscht-junior.html",
+    "https://www.jugend-forscht.de/teilnahme/ablauf/preise.html",
+    "https://www.jugend-forscht.de/presse/pressemitteilungen/archiv/endspurt-bei-jugend-forscht-am-30-november-ist-anmeldeschluss-fuer-die-wettbewerbsrunde-2026.html"
+  ],
+  "corrections": ["Name korrigiert: offizielle Bezeichnung ist 'Jugend forscht junior' (nicht 'Schüler experimentieren', das ist der frühere Name); Preise konkretisiert: 75 € Regional, 150 € Land; kein Bundeswettbewerb in dieser Sparte (Ausnahme einige Länder); Anmeldeschluss 30. Nov. 2025 ergänzt"],
+  "confidence": "high"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "world-scholars-cup",
+  "name": "World Scholar's Cup",
+  "official_url": "https://www.scholarscup.org/",
+  "category": "gesellschaft",
+  "category_changed": false,
+  "category_note": "Interdisziplinärer Debattier-, Schreib- und Wissenswettbewerb.",
+  "labels": {
+    "kind": "hybrid",
+    "modus": "team",
+    "region": "international",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "Schüler:innen in Junior- und Senior-Divisionen",
+    "notes": "Teamformat mit Debatte, Schreiben, Wissen und globalen Runden."
+  },
+  "team_size": {"min": 3, "max": 3},
+  "prize": {
+    "label": "Medaillen, Qualifikation und internationale Runden",
+    "types": ["sachpreis", "reise", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Regional Round", "prize": "Medaillen und Qualifikation für globale Runden"},
+      {"round": "Global Round / Tournament of Champions", "prize": "Internationale Bühne, Awards und Netzwerk"}
+    ]
+  },
+  "funnel": [
+    {"name": "Regional Round", "count": null},
+    {"name": "Global Round", "count": null},
+    {"name": "Tournament of Champions", "count": null}
+  ],
+  "deadline": {"date": null, "text": "Regionalrunden und globale Runden jährlich; Termine je Standort"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "World Scholar's Cup ist ein internationales Teamformat mit Debatte, Schreiben, Quiz und interdisziplinären Themen. Es passt zu Sprache, Gesellschaft, Präsentation, Teamarbeit und internationaler Bühne.",
+  "sources": ["https://www.scholarscup.org/"],
+  "corrections": ["neu ergänzt", "Teamgröße und internationale Runden ergänzt"],
+  "confidence": "medium"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "apple-swift-student-challenge",
+  "name": "Swift Student Challenge",
+  "official_url": "https://developer.apple.com/swift-student-challenge/",
+  "category": "informatik",
+  "category_changed": false,
+  "category_note": "Coding-/App-Projektwettbewerb.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "einzel",
+    "region": "international",
+    "effort": 2,
+    "audience": ["schueler", "studierende"],
+    "grade_label": "Schüler:innen und Studierende",
+    "notes": "Einreichung eines interaktiven Swift-App-Projekts."
+  },
+  "prize": {
+    "label": "Auszeichnung, Developer-Programm-Vorteile und Apple-Netzwerk",
+    "types": ["sachpreis", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "App Playground", "prize": "Interaktives Swift-Projekt entwickeln und einreichen"},
+      {"round": "Auswahl", "prize": "Auszeichnung als Winner oder Distinguished Winner mit Apple-Netzwerk und Sachleistungen"}
+    ]
+  },
+  "funnel": [
+    {"name": "Idee / Swift-Projekt", "count": null},
+    {"name": "Einreichung", "count": null},
+    {"name": "Auszeichnung", "count": null}
+  ],
+  "deadline": {"date": null, "text": "Einreichungsfenster jährlich; Termine auf der offiziellen Seite"},
+  "fit_suppress": ["hardware", "engineering"],
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Die Swift Student Challenge zeichnet interaktive App- und Coding-Projekte von Schüler:innen und Studierenden aus. Sie passt besonders gut zu Software, App-Ideen, Prototyping und kreativem Coding.",
+  "sources": ["https://developer.apple.com/swift-student-challenge/"],
+  "corrections": ["neu ergänzt", "Coding-/App-Fit und internationale Reichweite ergänzt"],
+  "confidence": "high"
+}

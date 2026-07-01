@@ -1,0 +1,38 @@
+{
+  "id": "bundespreis-ecodesign-nachwuchs",
+  "name": "Bundespreis Ecodesign - Nachwuchs",
+  "official_url": "https://www.bundespreis-ecodesign.de/de/wettbewerb/ausschreibung",
+  "category": "umwelt",
+  "category_changed": false,
+  "category_note": "Ecodesign wird primär als Nachhaltigkeit/Umwelt gematcht; Design- und Techniksignale bleiben über Tags erhalten.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "beides",
+    "region": "eu",
+    "effort": 3,
+    "audience": ["studierende", "junge_erwachsene"],
+    "grade_label": "Studierende und Nachwuchsdesigner:innen",
+    "notes": "Eingereicht werden nachhaltige Designkonzepte, Produkte, Services oder Systeme."
+  },
+  "prize": {
+    "label": "Bundesauszeichnung, Ausstellung, Öffentlichkeitswirkung und Fachnetzwerk",
+    "types": ["netzwerk", "mentoring"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Einreichung", "prize": "Bewertung durch Fachjury"},
+      {"round": "Nominierung / Auszeichnung", "prize": "Ausstellung, Kommunikation und Netzwerk des Bundespreises"}
+    ]
+  },
+  "funnel": [
+    {"name": "Einreichung", "count": null},
+    {"name": "Jurierung", "count": null},
+    {"name": "Nominierung / Auszeichnung", "count": null}
+  ],
+  "deadline": {"date": "2026-04-02", "text": "Bewerbung bis 2. April 2026; nächster jährlicher Zyklus erwartbar"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Der Bundespreis Ecodesign zeichnet nachhaltige Designlösungen aus. Die Nachwuchs-Kategorie passt zu Studierenden und jungen Gestalter:innen, die ökologische Wirkung mit Produkt-, Service- oder Systemdesign verbinden.",
+  "sources": ["https://www.bundespreis-ecodesign.de/de/wettbewerb/ausschreibung"],
+  "corrections": ["als Umwelt/Design-Projekt ergänzt", "Nachwuchs-Zielgruppe und EU-Reichweite ergänzt"],
+  "confidence": "high"
+}

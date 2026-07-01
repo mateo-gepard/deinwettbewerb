@@ -1,0 +1,104 @@
+{
+  "id": "schneider-go-green",
+  "name": "Schneider Go Green",
+  "official_url": "https://www.se.com/ww/en/about-us/sustainability/schneider-go-green/",
+  "category": "wirtschaft",
+  "category_changed": false,
+  "category_note": "Europaweite/internationale Erweiterung fuer den 300er-Ausbau.",
+  "labels": {
+    "kind": "business",
+    "modus": "team",
+    "region": "international",
+    "effort": 2,
+    "audience": [
+      "studierende"
+    ],
+    "grade_label": "Studierende in Bachelor/Master/MBA; Regeln je Ausgabe pruefen",
+    "notes": "Batch-1-Erweiterung; aktuelle Ausschreibungsdetails immer auf offizieller Seite pruefen."
+  },
+  "prize": {
+    "label": "Mentoring, globales Finale, Netzwerk und Preise/Karrierechancen",
+    "types": [
+      "mentoring",
+      "netzwerk",
+      "reise",
+      "sachpreis"
+    ],
+    "total_value_eur": null,
+    "per_round": [
+      {
+        "round": "Mentoring/selection",
+        "prize": "Mentoring, globales Finale, Netzwerk und Preise/Karrierechancen"
+      },
+      {
+        "round": "Global final",
+        "prize": "Mentoring, globales Finale, Netzwerk und Preise/Karrierechancen"
+      }
+    ]
+  },
+  "funnel": [
+    {
+      "name": "Registration",
+      "count": null
+    },
+    {
+      "name": "Idea submission",
+      "count": null
+    },
+    {
+      "name": "Mentoring/selection",
+      "count": null
+    },
+    {
+      "name": "Global final",
+      "count": null
+    }
+  ],
+  "deadline": {
+    "date": null,
+    "text": "Jaehrliche Challenge; aktuelle Deadline auf Schneider Electric pruefen"
+  },
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Schneider Go Green ist eine globale Studierendenchallenge fuer nachhaltige Energie- und Automatisierungsloesungen. Teams entwickeln innovative Konzepte und pitchen sie international.",
+  "team_size": {
+    "min": 2,
+    "max": 4
+  },
+  "facets": {
+    "themen": [
+      "energie",
+      "nachhaltigkeit",
+      "startup",
+      "ingenieurwesen"
+    ],
+    "formate": [
+      "pitch",
+      "projekt",
+      "praesentation"
+    ],
+    "reifegrad": [
+      "idee",
+      "konzept",
+      "prototyp"
+    ],
+    "kosten": "kostenlos",
+    "praesenz": [
+      "hybrid"
+    ],
+    "regionScope": "international",
+    "teamGroesse": {
+      "min": 2,
+      "max": 4
+    }
+  },
+  "fit_suppress": [],
+  "sources": [
+    "https://www.se.com/ww/en/about-us/sustainability/schneider-go-green/"
+  ],
+  "corrections": [
+    "Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe",
+    "Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+  ],
+  "confidence": "medium"
+}

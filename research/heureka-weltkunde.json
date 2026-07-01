@@ -1,0 +1,44 @@
+{
+  "id": "heureka-weltkunde",
+  "name": "HEUREKA! Weltkunde",
+  "official_url": "https://www.heureka-wettbewerb.de/weltkunde/",
+  "category": "gesellschaft",
+  "category_changed": false,
+  "category_note": "Geographie, Geschichte, Politik und Weltwissen; Gesellschaft ist dominanter Oberbegriff.",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "einzel",
+    "region": "de",
+    "effort": 1,
+    "audience": ["schueler"],
+    "grade_label": "Klassen 3–8",
+    "notes": "Eigenständiger HEUREKA-Teil im zweiten Schulhalbjahr."
+  },
+  "prize": {
+    "label": "Urkunden und Preise auf Schul-, Landes- und Bundesebene",
+    "types": ["sachpreis"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Schulwertung", "prize": "Teilnahmeurkunden und schulische Preise"},
+      {"round": "Landes-/Bundeswertung", "prize": "Platzierungsurkunden und Sachpreise für sehr gute Ergebnisse"}
+    ]
+  },
+  "funnel": [
+    {"name": "Schulteilnahme", "count": null},
+    {"name": "Landeswertung", "count": null},
+    {"name": "Bundeswertung", "count": null}
+  ],
+  "deadline": {
+    "date": null,
+    "text": "Wettbewerbszeitraum im zweiten Schulhalbjahr, typischerweise Frühjahr"
+  },
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "HEUREKA! Weltkunde ist der gesellschafts- und weltkundliche Teil der HEUREKA-Wettbewerbe. Schüler:innen beantworten Multiple-Choice-Fragen zu Geographie, Geschichte, Politik und Alltagswissen.",
+  "sources": [
+    "https://www.heureka-wettbewerb.de/weltkunde/",
+    "https://www.bildungsserver.de/wettbewerb.html?wettbewerbe_id=1641"
+  ],
+  "corrections": ["neu in lokalen Zusatzdatensatz aufgenommen"],
+  "confidence": "medium"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "dechemax",
+  "name": "DECHEMAX-Wettbewerb",
+  "official_url": "https://dechemax.de/",
+  "category": "forschung",
+  "category_changed": false,
+  "category_note": "Chemie/Biotechnologie/Technik-Schuelerwettbewerb, aber kein Hardware-Prototypenwettbewerb",
+  "labels": {
+    "kind": "hybrid",
+    "modus": "team",
+    "region": "de",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "Klasse 7-13",
+    "notes": "Teams von 2 bis 4 Personen; Runde 1 online, Runde 2 mit Experimenten/Recherche und Video."
+  },
+  "prize": {
+    "label": "Buchgutscheine in Runde 2; drei beste Teams erhalten DECHEMAX-Pokal und 250 Euro pro Teammitglied",
+    "types": ["geld", "sachpreis", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "1. Runde", "prize": "Woechentliche Online-Fragen von November bis Ende Januar; Qualifikation fuer Runde 2"},
+      {"round": "2. Runde", "prize": "Experimente/Recherche/Video; beste Einsendungen erhalten Buchgutscheine"},
+      {"round": "Siegerehrung", "prize": "Die drei besten Teams erhalten DECHEMAX-Pokal und 250 Euro pro Teammitglied"}
+    ]
+  },
+  "funnel": [
+    {"name": "1. Runde", "count": 1700},
+    {"name": "2. Runde", "count": 375},
+    {"name": "Siegerehrung", "count": 3}
+  ],
+  "deadline": {"date": null, "text": "Start im November; Anmeldung und erste Runde laut aktueller Ausschreibung"},
+  "participants_total": 1700,
+  "participants_final": 3,
+  "blurb": "DECHEMAX ist ein bundesweiter Teamwettbewerb zu Chemie, Biotechnologie und Technik. Die erste Runde laeuft online, die zweite Runde fordert Experimente, Recherche und Erklaerung; er sollte nicht als Hardware- oder Sensorplattform-Wettbewerb gerankt werden.",
+  "team_size": {"min": 2, "max": 4},
+  "fit_suppress": ["hardware", "sensor", "prototype", "engineering", "data", "health"],
+  "facets": {"themen": ["chemie", "biologie", "naturwissenschaft"], "formate": ["aufgaben", "experiment", "recherche"], "kosten": "kostenlos", "praesenz": ["hybrid"]},
+  "sources": [
+    "https://dechemax.de/",
+    "https://dechemax.de/Informationen/So%2Bfunktioniert%2Bder%2BWettbewerb.html"
+  ],
+  "corrections": ["Teamgroesse 2-4, Klasse 7-13 und Preis 250 Euro pro Teammitglied ergaenzt", "Hardware-/Sensor-/Prototyp-Fehlsignale unterdrueckt", "Teilnehmerzahlen 2025/26 aus DECHEMA-Kommunikation uebernommen"],
+  "confidence": "high"
+}

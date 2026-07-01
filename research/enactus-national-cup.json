@@ -1,0 +1,38 @@
+{
+  "id": "enactus-national-cup",
+  "name": "Enactus Germany National Cup",
+  "official_url": "https://www.enactus.de/",
+  "category": "wirtschaft",
+  "category_changed": false,
+  "category_note": "Studentische Social-Entrepreneurship-Projekte.",
+  "labels": {
+    "kind": "business",
+    "modus": "team",
+    "region": "de",
+    "effort": 3,
+    "audience": ["studierende"],
+    "grade_label": "Studierende",
+    "notes": "Enactus-Teams präsentieren soziale und nachhaltige Projekte im nationalen Wettbewerb."
+  },
+  "prize": {
+    "label": "Nationaler Titel, Netzwerk, Mentoring und internationale Anschlusschance",
+    "types": ["mentoring", "netzwerk", "reise"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Projektarbeit", "prize": "Social-Entrepreneurship-Projekte im Team umsetzen"},
+      {"round": "National Cup", "prize": "Nationaler Titel, Juryfeedback und Anschlusschance an internationale Enactus-Formate"}
+    ]
+  },
+  "funnel": [
+    {"name": "Projekt im Team", "count": null},
+    {"name": "National Cup", "count": null},
+    {"name": "Awards / Anschluss", "count": null}
+  ],
+  "deadline": {"date": null, "text": "National Cup jährlich; Termine über Enactus Germany"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Der Enactus Germany National Cup ist ein studentischer Wettbewerb für soziale und nachhaltige Projektteams. Er passt zu Impact, Entrepreneurship, Teamarbeit, Pitch und realer Umsetzung.",
+  "sources": ["https://www.enactus.de/"],
+  "corrections": ["neu ergänzt", "Studierenden-Impact- und Social-Business-Profil ergänzt"],
+  "confidence": "medium"
+}
