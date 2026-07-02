@@ -1,0 +1,103 @@
+{
+  "id": "ja-europe-enterprise-challenge",
+  "name": "JA Europe Enterprise Challenge",
+  "official_url": "https://gen-e.eu/enterprise-challenge/",
+  "category": "wirtschaft",
+  "category_changed": false,
+  "category_note": "Europaweite/internationale Erweiterung fuer den 300er-Ausbau.",
+  "labels": {
+    "kind": "business",
+    "modus": "team",
+    "region": "eu",
+    "effort": 3,
+    "audience": [
+      "studierende"
+    ],
+    "grade_label": "Post-secondary / university student startup teams in JA Europe programmes",
+    "notes": "Batch-1-Erweiterung; aktuelle Ausschreibungsdetails immer auf offizieller Seite pruefen."
+  },
+  "prize": {
+    "label": "Europaeisches Finale, Awards, Mentoring und Startup-Netzwerk",
+    "types": [
+      "sachpreis",
+      "mentoring",
+      "netzwerk",
+      "reise"
+    ],
+    "total_value_eur": null,
+    "per_round": [
+      {
+        "round": "Gen-E / European Final",
+        "prize": "Europaeisches Finale, Awards, Mentoring und Startup-Netzwerk"
+      },
+      {
+        "round": "Awards",
+        "prize": "Europaeisches Finale, Awards, Mentoring und Startup-Netzwerk"
+      }
+    ]
+  },
+  "funnel": [
+    {
+      "name": "National University Startup Programme",
+      "count": null
+    },
+    {
+      "name": "National Final",
+      "count": null
+    },
+    {
+      "name": "Gen-E / European Final",
+      "count": null
+    },
+    {
+      "name": "Awards",
+      "count": null
+    }
+  ],
+  "deadline": {
+    "date": null,
+    "text": "Qualifikation ueber nationale JA-Programme; europaeisches Finale jaehrlich"
+  },
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Die JA Europe Enterprise Challenge ist das europaeische Finale fuer studentische Gruendungsteams. Teams pitchen reale oder fruehe Ventures nach nationaler Qualifikation.",
+  "team_size": {
+    "min": 2,
+    "max": null
+  },
+  "facets": {
+    "themen": [
+      "startup",
+      "wirtschaft",
+      "finanzen"
+    ],
+    "formate": [
+      "pitch",
+      "projekt",
+      "praesentation"
+    ],
+    "reifegrad": [
+      "konzept",
+      "prototyp",
+      "pilot"
+    ],
+    "kosten": "kostenlos",
+    "praesenz": [
+      "hybrid"
+    ],
+    "regionScope": "eu",
+    "teamGroesse": {
+      "min": 2,
+      "max": null
+    }
+  },
+  "fit_suppress": [],
+  "sources": [
+    "https://gen-e.eu/enterprise-challenge/"
+  ],
+  "corrections": [
+    "Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe",
+    "Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+  ],
+  "confidence": "medium"
+}

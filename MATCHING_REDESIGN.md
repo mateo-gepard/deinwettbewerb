@@ -1,17 +1,23 @@
 # Matching-Redesign — Designdokument (zum Gegenlesen)
 
-Stand: 2026-06-30 · Status: **Zielsystem + Teilumsetzung**
+Stand: 2026-07-02 · Status: **weitgehend umgesetzt** (Schritte 1, 3, 4 + Tests; Schritt 2 offen)
 
 Ziel dieses Dokuments: das Matching von einem handgetunten Magic-Number-Addierer
 zu einem **dreischichtigen, deklarativ konfigurierten, erklärbaren** System umbauen,
 das die bereits vorhandene Datenbank (17 Facetten + 51 gewichtete fit-Tokens)
 endlich ausnutzt. Determinismus und Null-Laufzeitkosten bleiben erhalten.
 
-Dieses Dokument beschreibt das Zielsystem vollständig genug, um es danach
-ohne weitere Designentscheidungen umsetzen zu können. Schritt 1 ist inzwischen
-teilweise im Code: Klasse/Alter und Rolle laufen als hartes Gate mit separatem
-Bereich für nicht passende Zielgruppen. Die normalisierte 0..1-Passung,
-Config-Extraktion und erklärungsgekoppelte Dimensionen sind noch offen.
+Umsetzungsstand (§9-Migrationspfad):
+
+1. **Schicht 1 (Gates)** ✅ — Klasse/Alter/Rolle/Region als hartes Gate mit separatem Bereich.
+2. **Config-Extraktion** ⬜ — Konstanten leben weiter in `axisDims()`; Python/JS-Doppelpflege besteht.
+3. **Schicht 2 normalisiert** ✅ — `fitScore()` liefert absolutes fit ∈ [0,1], `tierForFit()` mit festen Schwellen (0.90/0.70/0.52/0.34, kalibriert 2026-07-02); Interessen matchen über `INTEREST_TOKENS` echte fit-Tokens, Ziel/Format kombinieren 0.75·max + 0.25·mean, leeres Profil geht in den Fallback (den < 0.35).
+4. **Erklärung an Score gekoppelt** ✅ — `reasons()`/`topReason()` lesen aus `axisDims()`.
+5. **fit_suppress-Rückbau** ⬜ — laufend.
+
+Schicht 3 (Dringlichkeit) ist als Sortier-Tie-Break umgesetzt: bei quasi-gleichem
+Fit (< 0.015) gewinnt die konkrete, nähere Frist — nie als Fit-Punkte.
+Die §8-Testprofile sind als `match_test.js` implementiert (22 Checks, `node match_test.js`).
 
 ---
 

@@ -1,0 +1,56 @@
+{
+  "id": "bundeswettbewerb-fremdsprachen-solo-plus",
+  "name": "Bundeswettbewerb Fremdsprachen SOLO Plus",
+  "official_url": "https://www.bundeswettbewerb-fremdsprachen.de/solo-plus",
+  "category": "sprache",
+  "category_changed": false,
+  "category_note": "Anspruchsvoller Einzelwettbewerb fuer zwei Fremdsprachen in der Oberstufe.",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "einzel",
+    "region": "de",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "Klasse 10 bis Abitur; zwei Wettbewerbssprachen",
+    "notes": "SOLO Plus richtet sich an fortgeschrittene Sprachprofile und fuehrt ueber mehrere Stufen bis zu Bundesauszeichnungen."
+  },
+  "prize": {
+    "label": "Geld- und Sachpreise, Stipendien-/Foerderchancen und Bundesauszeichnungen",
+    "types": ["geld", "sachpreis", "stipendium", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Anmeldung / Vorbereitung", "prize": "Teilnahme in zwei Fremdsprachen und Wettbewerbsunterlagen"},
+      {"round": "Aufgabenrunde", "prize": "Bewertung der schriftlichen, muendlichen und/oder medialen Sprachleistungen"},
+      {"round": "Bundesauswahl", "prize": "Geld- und Sachpreise sowie Stipendien-/Foerderchancen fuer besonders erfolgreiche Teilnehmende"}
+    ]
+  },
+  "funnel": [
+    {"name": "Anmeldung", "count": null},
+    {"name": "Aufgabenrunde", "count": null},
+    {"name": "Bundesauswahl", "count": null},
+    {"name": "Preistraeger:innen", "count": null}
+  ],
+  "deadline": {"date": "2026-10-06", "text": "Anmeldung bis 6. Oktober 2026; Wettbewerbsrunden im Schuljahr 2026/27"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "SOLO Plus ist die anspruchsvollere Einzelkategorie des Bundeswettbewerbs Fremdsprachen fuer aeltere Schueler:innen. Teilnehmende treten mit zwei Fremdsprachen an und koennen Bundespreise sowie Foerderchancen erreichen.",
+  "team_size": {"min": 1, "max": 1},
+  "fit_suppress": ["startup", "business_model", "entrepreneurship", "pitch", "hardware", "sensor", "engineering", "prototype"],
+  "facets": {
+    "themen": ["sprache", "fremdsprache"],
+    "formate": ["aufgaben", "debatte", "praesentation"],
+    "reifegrad": ["keine_idee", "idee"],
+    "kosten": "kostenlos",
+    "praesenz": ["hybrid"]
+  },
+  "sources": [
+    "https://www.bundeswettbewerb-fremdsprachen.de/solo-plus",
+    "https://www.bundeswettbewerb-fremdsprachen.de/"
+  ],
+  "corrections": [
+    "Klassenbereich auf Klasse 10 bis Abitur praezisiert",
+    "Anmeldeschluss 6. Oktober 2026 und zweisprachigen Charakter ergaenzt",
+    "Startup-/Technik-Fehlsignale unterdrueckt"
+  ],
+  "confidence": "medium"
+}

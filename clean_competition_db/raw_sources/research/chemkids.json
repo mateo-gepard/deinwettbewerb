@@ -1,0 +1,42 @@
+{
+  "id": "chemkids",
+  "name": "Chemkids",
+  "official_url": "https://www.chemkids.de/",
+  "category": "forschung",
+  "category_changed": false,
+  "category_note": "Chemie-Experimentalwettbewerb fuer juengere Schueler:innen",
+  "labels": {
+    "kind": "projekt",
+    "modus": "einzel",
+    "region": "de",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "Klasse 4-8 (Berlin, Brandenburg, Sachsen-Anhalt, Sachsen, Niedersachsen, Thueringen)",
+    "notes": "Zwei experimentelle Aufgabenrunden pro Schuljahr; Experimente werden zu Hause oder in der Schule dokumentiert und eingesendet."
+  },
+  "prize": {
+    "label": "Urkunden und Sachpreise; die besten Einsendungen werden ausgezeichnet",
+    "types": ["sachpreis"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Aufgabenrunde", "prize": "Teilnahmeurkunde bzw. Anerkennung fuer eingereichte Experimentierberichte"},
+      {"round": "Auszeichnung", "prize": "Sachpreise/Urkunden fuer besonders gute Einsendungen; keine oeffentlich stabilen Euro-Betraege ausgewiesen"}
+    ]
+  },
+  "funnel": [
+    {"name": "Aufgabenrunde", "count": null},
+    {"name": "Auszeichnung", "count": null}
+  ],
+  "deadline": {"date": null, "text": "Zwei Aufgabenrunden pro Schuljahr; Einsendeschluss Herbst/Fruehjahr laut aktueller Aufgabe"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Chemkids ist ein Chemie-Experimentalwettbewerb fuer Schueler:innen der Klassen 4 bis 8 in sechs Bundeslaendern. Die Teilnehmenden bearbeiten alltagsnahe Chemieaufgaben, fuehren einfache Experimente durch und dokumentieren ihre Beobachtungen.",
+  "fit_suppress": ["olympiad"],
+  "facets": {"formate": ["projekt", "experiment"]},
+  "sources": [
+    "https://www.chemkids.de/",
+    "https://www.mnu.de/wettbewerbe"
+  ],
+  "corrections": ["Aufwand von hoch auf mittel korrigiert", "Preisangaben auf Urkunden/Sachpreise ohne erfundene Euro-Betraege praezisiert", "Teilnahmegebiet und Klassen 4-8 ergaenzt"],
+  "confidence": "medium"
+}

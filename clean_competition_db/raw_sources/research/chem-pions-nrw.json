@@ -1,0 +1,39 @@
+{
+  "id": "chem-pions-nrw",
+  "name": "Chem-pions",
+  "official_url": "https://www.schulministerium.nrw/chem-pions",
+  "category": "forschung",
+  "category_changed": false,
+  "category_note": "Chemie-Experimentierwettbewerb für NRW.",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "einzel",
+    "region": "de",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "Klasse 5-10",
+    "notes": "Chemieaufgaben und Experimente für Schüler:innen aus Nordrhein-Westfalen."
+  },
+  "facets": {"bundesland": "nordrhein-westfalen"},
+  "prize": {
+    "label": "Urkunden, Sachpreise und Landesauszeichnungen",
+    "types": ["sachpreis", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Aufgabenrunde", "prize": "Einreichung experimenteller Lösungen"},
+      {"round": "Auszeichnung", "prize": "Urkunden und Sachpreise für erfolgreiche Teilnehmende"}
+    ]
+  },
+  "funnel": [
+    {"name": "Aufgabe veröffentlichen", "count": null},
+    {"name": "Experiment / Lösung", "count": null},
+    {"name": "Landesauszeichnung", "count": null}
+  ],
+  "deadline": {"date": null, "text": "jährliche Aufgabenrunde; Einsendeschluss je Runde auf der offiziellen Seite"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Chem-pions ist ein NRW-Chemiewettbewerb mit experimentellen Aufgaben für Klassen 5-10. Er ist gut für Schüler:innen, die ohne großes Langzeitprojekt praktische Labor- und Alltagschemie ausprobieren wollen.",
+  "sources": ["https://www.schulministerium.nrw/chem-pions"],
+  "corrections": ["neu ergänzt", "NRW-Facette und Chemie-Experimentprofil ergänzt"],
+  "confidence": "medium"
+}

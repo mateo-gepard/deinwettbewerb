@@ -1,0 +1,47 @@
+{
+  "id": "jugend-testet",
+  "name": "Jugend testet",
+  "official_url": "https://www.jugend-testet.de/",
+  "category": "forschung",
+  "category_changed": true,
+  "category_note": "Verbraucher- und Testprojekt mit Untersuchungsmethodik; kein Startup-/Businessplan-Wettbewerb",
+  "labels": {
+    "kind": "projekt",
+    "modus": "beides",
+    "region": "de",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "12-19 Jahre",
+    "notes": "Schueler:innen testen Produkte oder Dienstleistungen nach selbst entwickelten Kriterien; Teilnahme einzeln, zu zweit oder im Team moeglich."
+  },
+  "prize": {
+    "label": "Je Kategorie Warentests und Dienstleistungen: 1. Preis 2.500 Euro, 2. Preis 2.000 Euro, 3. Preis 1.500 Euro",
+    "types": ["geld", "sachpreis", "netzwerk"],
+    "total_value_eur": 12000,
+    "per_round": [
+      {"round": "Einreichung Testbericht", "prize": "Teilnahme am Wettbewerb und Bewertung durch Stiftung Warentest"},
+      {"round": "Kategorie Warentests", "prize": "1. Preis 2.500 Euro, 2. Preis 2.000 Euro, 3. Preis 1.500 Euro"},
+      {"round": "Kategorie Dienstleistungstests", "prize": "1. Preis 2.500 Euro, 2. Preis 2.000 Euro, 3. Preis 1.500 Euro"},
+      {"round": "Sonder-/Anerkennungspreise", "prize": "Weitere Auszeichnungen je nach Ausschreibung moeglich"}
+    ]
+  },
+  "funnel": [
+    {"name": "Anmeldung", "count": null},
+    {"name": "Testphase und Bericht", "count": null},
+    {"name": "Preisverleihung", "count": null}
+  ],
+  "deadline": {"date": "2026-11-30", "text": "Anmeldung typischerweise bis Ende November; Testberichte Anfang des Folgejahres laut aktueller Ausschreibung"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Bei Jugend testet entwickeln junge Menschen eigene Testkriterien, pruefen Produkte oder Dienstleistungen und schreiben einen Testbericht. Der Wettbewerb ist methodisch und verbraucherorientiert; er soll nicht als Startup- oder Businessplan-Wettbewerb gerankt werden.",
+  "age_min": 12,
+  "age_max": 19,
+  "fit_suppress": ["startup", "business_model", "business_general", "entrepreneurship", "pitch", "finance", "simulation"],
+  "facets": {"themen": ["gesellschaft"], "formate": ["projekt", "recherche"], "kosten": "kostenlos", "praesenz": ["online"]},
+  "sources": [
+    "https://www.jugend-testet.de/",
+    "https://www.test.de/jugendtestet/"
+  ],
+  "corrections": ["Kategorie von Wirtschaft auf Forschung korrigiert", "Business-/Startup-Fehlsignale unterdrueckt", "Preisgeld je Kategorie konkretisiert", "Alter 12-19 Jahre ergaenzt"],
+  "confidence": "medium"
+}

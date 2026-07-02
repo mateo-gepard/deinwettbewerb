@@ -1,0 +1,40 @@
+{
+  "id": "otto-wels-preis",
+  "name": "Otto-Wels-Preis für Demokratie",
+  "official_url": "https://www.spdfraktion.de/ottowelspreis",
+  "category": "gesellschaft",
+  "category_changed": false,
+  "category_note": "Demokratie und historische/politische Bildung.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "beides",
+    "region": "de",
+    "effort": 2,
+    "audience": ["schueler", "junge_erwachsene"],
+    "grade_label": "16-20 Jahre",
+    "notes": "Kreative und politische Beiträge zum jeweiligen Jahresthema Demokratie."
+  },
+  "age_min": 16,
+  "age_max": 20,
+  "prize": {
+    "label": "Geldpreise und Einladung zur Preisverleihung in Berlin",
+    "types": ["geld", "reise", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Einreichung", "prize": "Beitrag zum Jahresthema einreichen"},
+      {"round": "Auszeichnung", "prize": "Geldpreise und Preisverleihung in Berlin"}
+    ]
+  },
+  "funnel": [
+    {"name": "Thema / Beitrag", "count": null},
+    {"name": "Einreichung", "count": null},
+    {"name": "Preisverleihung", "count": null}
+  ],
+  "deadline": {"date": null, "text": "Bewerbung jährlich im Winter; aktuelle Frist auf der offiziellen Seite"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Der Otto-Wels-Preis für Demokratie richtet sich an junge Menschen mit politischen, historischen oder kreativen Beiträgen. Für Demokratie-, Erinnerungskultur- und Gesellschaftsprojekte ist er deutlich relevanter als allgemeine Kunst- oder Essaywettbewerbe.",
+  "sources": ["https://www.spdfraktion.de/ottowelspreis"],
+  "corrections": ["neu ergänzt", "Altersfenster und Demokratie-Matching ergänzt"],
+  "confidence": "medium"
+}

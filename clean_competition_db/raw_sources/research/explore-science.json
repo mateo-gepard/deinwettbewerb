@@ -1,0 +1,43 @@
+{
+  "id": "explore-science",
+  "name": "Explore Science Wettbewerbe",
+  "official_url": "https://www.explore-science.info/",
+  "category": "forschung",
+  "category_changed": false,
+  "category_note": "MINT-Erlebnis- und Schulwettbewerbe mit wechselnden Jahresthemen",
+  "labels": {
+    "kind": "projekt",
+    "modus": "team",
+    "region": "de",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "je Wettbewerb unterschiedliche Alters-/Klassenstufen",
+    "notes": "Explore Science bietet an mehreren Standorten Schuelerwettbewerbe zu wechselnden naturwissenschaftlich-technischen Aufgaben."
+  },
+  "prize": {
+    "label": "Geld- und Sachpreise je Standort/Wettbewerb, oft z. B. 500/300/200/100 Euro fuer Platz 1-4",
+    "types": ["geld", "sachpreis"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Standort-Wettbewerb", "prize": "Je Aufgabe/Standort Geld- und Sachpreise; bei mehreren Explore-Science-Wettbewerben werden die ersten Plaetze mit gestaffelten Geldpreisen ausgezeichnet"},
+      {"round": "Auszeichnung", "prize": "Urkunden/Preisverleihung vor Ort; konkrete Betraege haengen vom Standort und der Aufgabe ab"}
+    ]
+  },
+  "funnel": [
+    {"name": "Anmeldung je Standort", "count": null},
+    {"name": "Wettbewerbstag", "count": null},
+    {"name": "Siegerehrung", "count": null}
+  ],
+  "deadline": {"date": "2026-08-24", "text": "Explore Science 2026: Standortfristen je Wettbewerb, u. a. Bremen bis 24. August 2026"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Explore Science kombiniert MINT-Mitmachangebote mit konkreten Schuelerwettbewerben. Teams entwickeln je nach Standort Aufgabe oder Experiment, reichen ihre Loesung ein und treten beim Wissenschaftsfestival an.",
+  "fit_suppress": ["health"],
+  "facets": {"kosten": "kostenlos", "praesenz": ["praesenz"]},
+  "sources": [
+    "https://www.explore-science.info/",
+    "https://www.explore-science.info/bremen/wettbewerbe"
+  ],
+  "corrections": ["Aufwand von hoch auf mittel korrigiert", "Preislabel von reinem Bildungserlebnis auf Geld-/Sachpreise je Standort konkretisiert", "Standortabhaengige Fristen ergaenzt"],
+  "confidence": "medium"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "regeneron-isef",
+  "name": "Regeneron International Science and Engineering Fair",
+  "official_url": "https://www.societyforscience.org/isef/",
+  "category": "forschung",
+  "category_changed": false,
+  "category_note": "Internationales Forschungsfinale für Schüler:innen.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "beides",
+    "region": "international",
+    "effort": 3,
+    "audience": ["schueler"],
+    "grade_label": "High School / Sekundarstufe II",
+    "notes": "Teilnahme über angeschlossene nationale oder regionale Science Fairs."
+  },
+  "prize": {
+    "label": "Stipendien, Awards, Sonderpreise und internationales Forschungsnetzwerk",
+    "types": ["geld", "stipendium", "netzwerk", "reise"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Qualifikation", "prize": "Qualifikation über angeschlossene Science Fairs"},
+      {"round": "ISEF Finale", "prize": "Awards, Stipendien, Sonderpreise und internationale Forschungsbühne"}
+    ]
+  },
+  "funnel": [
+    {"name": "Affiliated Fair", "count": null},
+    {"name": "Qualifikation", "count": null},
+    {"name": "Regeneron ISEF", "count": null}
+  ],
+  "deadline": {"date": null, "text": "Qualifikation über angeschlossene Wettbewerbe; Finale jährlich"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Regeneron ISEF ist ein internationales Spitzenformat für Schülerforschung. Es passt zu sehr starken Forschungs-, Experimentier-, Daten- und Engineering-Projekten mit internationaler Anschlussfähigkeit.",
+  "sources": ["https://www.societyforscience.org/isef/"],
+  "corrections": ["neu ergänzt", "internationales Science-Fair-Finale ergänzt"],
+  "confidence": "high"
+}

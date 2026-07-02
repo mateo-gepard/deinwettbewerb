@@ -1,0 +1,37 @@
+{
+  "counts": {
+    "additional_competitions": 181,
+    "categories": 9,
+    "competition_audience": 354,
+    "competition_facets": 6202,
+    "competition_fit_weights": 3610,
+    "competition_funnel": 956,
+    "competition_modus": 376,
+    "competition_prize_types": 810,
+    "competition_tags": 5239,
+    "competitions": 300,
+    "enrichment": 300,
+    "label_vocabularies": 51,
+    "research_audience": 399,
+    "research_corrections": 717,
+    "research_prize_rounds": 817,
+    "research_prize_types": 810,
+    "research_records": 300,
+    "research_sources": 531
+  },
+  "desktop_copy": "/Users/mateomamaladze/Desktop/clean_competition_db",
+  "files": {
+    "exports": "exports/",
+    "raw_sources": "raw_sources/",
+    "schema": "schema.sql",
+    "sqlite": "competitions.sqlite"
+  },
+  "generated_at": "2026-07-02T07:01:33.257688+00:00",
+  "notes": [
+    "competitions.js / window.COMPS_DATA is treated as the canonical app-ready dataset.",
+    "research/*.json records are preserved and normalized into research_* tables.",
+    "raw_json columns keep the full original record for lossless traceability.",
+    "Nested object/list cell values are serialized as JSON text in flat SQLite columns."
+  ],
+  "source_project": "/Users/mateomamaladze/Desktop/Wettbewerbsfinder"
+}

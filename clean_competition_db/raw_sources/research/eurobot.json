@@ -1,0 +1,106 @@
+{
+  "id": "eurobot",
+  "name": "Eurobot",
+  "official_url": "https://www.eurobot.org/",
+  "category": "technik",
+  "category_changed": false,
+  "category_note": "Europaweite/internationale Erweiterung fuer den 300er-Ausbau.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "team",
+    "region": "eu",
+    "effort": 3,
+    "audience": [
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "grade_label": "Studierende und junge Erwachsene; Altersregeln je Ausgabe prüfen",
+    "notes": "Aktuelle Teilnahmebedingungen und Fristen immer auf der offiziellen Seite pruefen."
+  },
+  "prize": {
+    "label": "Awards, Anerkennung und Netzwerk je Ausgabe",
+    "types": [
+      "sachpreis",
+      "netzwerk",
+      "reise"
+    ],
+    "total_value_eur": null,
+    "per_round": [
+      {
+        "round": "Registrierung",
+        "prize": "Awards, Anerkennung und Netzwerk je Ausgabe"
+      },
+      {
+        "round": "Projektarbeit/Einreichung",
+        "prize": "Awards, Anerkennung und Netzwerk je Ausgabe"
+      },
+      {
+        "round": "Jury/Awards",
+        "prize": "Awards, Anerkennung und Netzwerk je Ausgabe"
+      }
+    ]
+  },
+  "funnel": [
+    {
+      "name": "Registrierung",
+      "count": null
+    },
+    {
+      "name": "Projektarbeit/Einreichung",
+      "count": null
+    },
+    {
+      "name": "Jury/Awards",
+      "count": null
+    }
+  ],
+  "deadline": {
+    "date": null,
+    "text": "Ausschreibung/Frist je Ausgabe; aktuelle offizielle Seite pruefen"
+  },
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Europäischer autonomer Robotikwettbewerb mit Mechanik, Elektronik, Software und Spielfeldstrategie.",
+  "team_size": {
+    "min": 2,
+    "max": 10
+  },
+  "facets": {
+    "themen": [
+      "robotik",
+      "autonomie",
+      "technik",
+      "programmierung",
+      "engineering"
+    ],
+    "formate": [
+      "projekt",
+      "prototyp",
+      "live_challenge"
+    ],
+    "reifegrad": [
+      "idee",
+      "konzept",
+      "prototyp"
+    ],
+    "kosten": "unbekannt",
+    "praesenz": [
+      "online",
+      "praesenz"
+    ],
+    "regionScope": "eu",
+    "teamGroesse": {
+      "min": 2,
+      "max": 10
+    }
+  },
+  "fit_suppress": [],
+  "sources": [
+    "https://www.eurobot.org/"
+  ],
+  "corrections": [
+    "Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe",
+    "Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+  ],
+  "confidence": "medium"
+}

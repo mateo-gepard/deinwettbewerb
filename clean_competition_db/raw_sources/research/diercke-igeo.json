@@ -1,0 +1,49 @@
+{
+  "id": "diercke-igeo",
+  "name": "Diercke iGeo Wettbewerb",
+  "official_url": "https://dierckeigeo.home.blog/",
+  "category": "gesellschaft",
+  "category_changed": true,
+  "category_note": "Geographie-Wettbewerb (bilingual Englisch); kein naturwissenschaftlicher Forschungswettbewerb im engeren Sinne. Nächstpassende Kategorie wäre 'forschung', aber Geographie/Länderkunde dominiert. Da kein passendes Vokabular vorhanden, bleibt 'gesellschaft' als Notlösung; Veranstalter selbst nennt es Geographiewettbewerb. Hinweis: Kategorie unsicher.",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "einzel",
+    "region": "international",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "ab Klasse 10 (16–19 Jahre)",
+    "notes": "Findet alle zwei Schuljahre statt; alle Aufgaben auf Englisch. Vier Bundessieger bilden das Deutsche Nationalteam für die Internationale Geographie-Olympiade (iGeo)."
+  },
+  "prize": {
+    "label": "Qualifikation zur iGeo; kein Geldpreis",
+    "types": ["reise"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Schulwettbewerb (Sep. 2025)", "prize": "Qualifikation zum Landeswettbewerb; Urkunde"},
+      {"round": "Bundesfinale (Nov. 2025, Erfurt)", "prize": "Top 4: Aufnahme ins Deutsche Nationalteam, Einladung zum Trainingslager (Gotha, Frühjahr 2026)"},
+      {"round": "iGeo 2026 (Istanbul, Aug. 2026)", "prize": "Reise nach Istanbul, Medaillen und internationale Auszeichnungen durch iGeo-Ausrichter"}
+    ]
+  },
+  "funnel": [
+    {"name": "Schulwettbewerb", "count": null},
+    {"name": "Landeswettbewerbe", "count": null},
+    {"name": "Bundesfinale", "count": 14},
+    {"name": "Nationalteam / iGeo", "count": 4}
+  ],
+  "deadline": {"date": "2025-10-31", "text": "Meldung zum Landeswettbewerb ca. Oktober 2025 (genaues Datum variiert nach Bundesland)"},
+  "participants_total": null,
+  "participants_final": 14,
+  "blurb": "Diercke iGeo ist ein englischsprachiger Geographie-Wettbewerb für Schülerinnen und Schüler ab Klasse 10, der alle zwei Jahre stattfindet. Aus einem Schulwettbewerb und Landessiegen werden 14 Bundesfinalist:innen ermittelt; die vier Besten bilden das Deutsche Nationalteam für die Internationale Geographie-Olympiade (iGeo). Die 22. iGeo 2026 findet vom 11.–17. August in Istanbul statt.",
+  "sources": [
+    "https://dierckeigeo.home.blog/",
+    "https://dierckeigeo.home.blog/ueber-den-wettbewerb/"
+  ],
+  "corrections": [
+    "official_url korrigiert: https://dierckeigeo.home.blog/ statt https://diercke.de/diercke-igeo (Diercke.de verweist lediglich auf den Blog)",
+    "Kategorie geändert von 'forschung' auf 'gesellschaft' (kein forschungsorientierter MINT-Wettbewerb; Geographie/Länderkunde dominiert) — Unsicherheit in category_note vermerkt",
+    "Runden präzisiert: Schulwettbewerb → Landeswettbewerb → Bundesfinale → Nationalteam/iGeo",
+    "Preise ergänzt: kein Geldpreis; Hauptpreis ist Nationalteamaufnahme + Reise zur iGeo Istanbul 2026",
+    "Nationalteam 2026 identifiziert: Tilman (Saarland), Artur (Sachsen), Merle (Schleswig-Holstein), Fiona (Hessen)"
+  ],
+  "confidence": "high"
+}

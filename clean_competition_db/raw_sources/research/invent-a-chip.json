@@ -1,0 +1,43 @@
+{
+  "id": "invent-a-chip",
+  "name": "INVENT a CHIP",
+  "official_url": "https://www.invent-a-chip.de/invent-a-chip",
+  "category": "technik",
+  "category_changed": false,
+  "category_note": "Mikrochip-, Elektronik- und Hardwarewettbewerb",
+  "labels": {
+    "kind": "hybrid",
+    "modus": "beides",
+    "region": "de",
+    "effort": 3,
+    "audience": ["schueler"],
+    "grade_label": "Klasse 8-13",
+    "notes": "BMBF/VDE-Schuelerwettbewerb zu Chipideen; die Wettbewerbsrunde 2026 ist laut offizieller Seite beendet, die neue Runde startet Ende 2026."
+  },
+  "prize": {
+    "label": "Workshoptage, Coaching, Auszeichnungen und Sach-/Foerderpreise",
+    "types": ["sachpreis", "mentoring", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Ideen-/Aufgabenphase", "prize": "Auswahl der besten Chipideen bzw. Loesungen fuer die naechste Stufe"},
+      {"round": "Workshop-/Camp-Phase", "prize": "Praxisworkshops, fachliches Coaching und Arbeit an Chipdesign/Elektronik"},
+      {"round": "Finale", "prize": "Auszeichnungen und Sach-/Foerderpreise; keine stabilen oeffentlichen Euro-Betraege ausgewiesen"}
+    ]
+  },
+  "funnel": [
+    {"name": "Aufgaben-/Ideenphase", "count": null},
+    {"name": "Workshop/Camp", "count": null},
+    {"name": "Finale", "count": null}
+  ],
+  "deadline": {"date": "2026-08-23", "text": "Wettbewerbsrunde 2026 beendet; IaC-Camp-Abgabe bis 23. August 2026, neue Runde startet Ende 2026"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "INVENT a CHIP ist ein bundesweiter Schuelerwettbewerb von BMBF und VDE rund um Mikrochip-Ideen und Elektronik. Er passt zu Hardware-, Sensorik-, Elektronik- und Prototyp-Projekten deutlich besser als zu reinem App- oder KI-Matching.",
+  "facets": {"kosten": "kostenlos", "praesenz": ["hybrid"]},
+  "sources": [
+    "https://www.invent-a-chip.de/invent-a-chip",
+    "https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/mint/mint-wettbewerbe/artikel.782932.php"
+  ],
+  "corrections": ["Klassenstufe auf 8-13 korrigiert", "Modus auf beides gesetzt", "Aufwand auf hoch gesetzt", "Preisangaben ohne erfundene Euro-Betraege praezisiert"],
+  "confidence": "medium"
+}

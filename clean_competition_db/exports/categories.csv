@@ -1,0 +1,10 @@
+id,short,label,color,tint
+forschung,Forschung,Forschung & Natur,#2438D6,#E3E6FB
+mathematik,Mathematik,Mathematik,#D8431F,#FBE3DC
+informatik,Informatik,Informatik & KI,#0F8A5F,#DBF0E7
+technik,Technik,Technik & Robotik,#3A6EA5,#DCE8F4
+wirtschaft,Wirtschaft,Wirtschaft & Startup,#B8801A,#F6EACB
+sprache,Sprache,Sprache & Literatur,#7A3CC9,#ECE0FA
+gesellschaft,Gesellschaft,Gesellschaft & Politik,#C24E7A,#FADFE9
+umwelt,Umwelt,Umwelt & Nachhaltigkeit,#5E8C1E,#E8F2D6
+kunst,Kunst & Musik,"Kunst, Musik & Medien",#1D9AA8,#D6F0F2

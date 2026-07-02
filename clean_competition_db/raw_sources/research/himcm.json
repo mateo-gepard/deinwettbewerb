@@ -1,0 +1,39 @@
+{
+  "id": "himcm",
+  "name": "High School Mathematical Contest in Modeling",
+  "official_url": "https://www.comap.com/contests/himcm-midmcm",
+  "category": "mathematik",
+  "category_changed": false,
+  "category_note": "Mathematisches Modellieren für Schulteams.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "team",
+    "region": "international",
+    "effort": 3,
+    "audience": ["schueler"],
+    "grade_label": "High School / Sekundarstufe II",
+    "notes": "Teams arbeiten mehrere Tage an einem mathematischen Modellierungsproblem."
+  },
+  "prize": {
+    "label": "Internationale Awards, Zertifikate und Ranking",
+    "types": ["sachpreis", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Contest Window", "prize": "Teambericht zu einem Modellierungsproblem einreichen"},
+      {"round": "Judging", "prize": "Internationale Auszeichnungskategorien und Zertifikate"}
+    ]
+  },
+  "funnel": [
+    {"name": "Problemwahl", "count": null},
+    {"name": "Modell / Bericht", "count": null},
+    {"name": "Judging / Awards", "count": null}
+  ],
+  "deadline": {"date": null, "text": "Contest jährlich im November; Registrierung über COMAP"},
+  "fit_suppress": ["software", "coding"],
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "HiMCM ist ein internationaler Modellierungswettbewerb für Schulteams. Er ist ideal für Mathe-, Daten-, Simulation- und Schreibprofile mit hohem analytischem Anspruch.",
+  "sources": ["https://www.comap.com/contests/himcm-midmcm"],
+  "corrections": ["neu ergänzt", "High-School-Modellierungsformat ergänzt"],
+  "confidence": "medium"
+}

@@ -1,0 +1,104 @@
+{
+  "id": "european-social-innovation-competition",
+  "name": "European Social Innovation Competition",
+  "official_url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-prizes/european-social-innovation-competition_en",
+  "category": "gesellschaft",
+  "category_changed": false,
+  "category_note": "Europaweite/internationale Erweiterung fuer den 300er-Ausbau.",
+  "labels": {
+    "kind": "business",
+    "modus": "beides",
+    "region": "eu",
+    "effort": 3,
+    "audience": [
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "grade_label": "Teams, Organisationen und Innovator:innen aus EU/Horizon-Europe-Laendern; Altersgrenze nicht schulisch",
+    "notes": "Batch-1-Erweiterung; aktuelle Ausschreibungsdetails immer auf offizieller Seite pruefen."
+  },
+  "prize": {
+    "label": "EU-Preisgeld, Sichtbarkeit und Social-Innovation-Netzwerk",
+    "types": [
+      "geld",
+      "netzwerk",
+      "mentoring"
+    ],
+    "total_value_eur": null,
+    "per_round": [
+      {
+        "round": "Finalists",
+        "prize": "EU-Preisgeld, Sichtbarkeit und Social-Innovation-Netzwerk"
+      },
+      {
+        "round": "Awards",
+        "prize": "EU-Preisgeld, Sichtbarkeit und Social-Innovation-Netzwerk"
+      }
+    ]
+  },
+  "funnel": [
+    {
+      "name": "Call application",
+      "count": null
+    },
+    {
+      "name": "Shortlist/Semi-final",
+      "count": null
+    },
+    {
+      "name": "Finalists",
+      "count": null
+    },
+    {
+      "name": "Awards",
+      "count": null
+    }
+  ],
+  "deadline": {
+    "date": null,
+    "text": "Jaehrlicher Call; aktuelle Deadline auf EIC-Seite pruefen"
+  },
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Die European Social Innovation Competition praemiert soziale Innovationen zu wechselnden gesellschaftlichen Themen. Sie ist geeignet fuer Impact-Teams, studentische Projekte und fruehe Social Ventures.",
+  "team_size": {
+    "min": 1,
+    "max": null
+  },
+  "facets": {
+    "themen": [
+      "gesellschaft",
+      "startup",
+      "politik",
+      "nachhaltigkeit"
+    ],
+    "formate": [
+      "pitch",
+      "projekt",
+      "praesentation"
+    ],
+    "reifegrad": [
+      "konzept",
+      "prototyp",
+      "pilot"
+    ],
+    "kosten": "kostenlos",
+    "praesenz": [
+      "hybrid"
+    ],
+    "regionScope": "eu",
+    "teamGroesse": {
+      "min": 1,
+      "max": null
+    }
+  },
+  "fit_suppress": [],
+  "sources": [
+    "https://eic.ec.europa.eu/eic-funding-opportunities/eic-prizes/european-social-innovation-competition_en"
+  ],
+  "corrections": [
+    "Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe",
+    "Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+  ],
+  "confidence": "medium"
+}

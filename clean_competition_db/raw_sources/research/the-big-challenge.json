@@ -1,0 +1,39 @@
+{
+  "id": "the-big-challenge",
+  "name": "The Big Challenge",
+  "official_url": "https://www.thebigchallenge.com/de/",
+  "category": "sprache",
+  "category_changed": false,
+  "category_note": "",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "einzel",
+    "region": "de",
+    "effort": 1,
+    "audience": ["schueler"],
+    "grade_label": "Klasse 3–9",
+    "notes": "45 Min. Multiple-Choice-Englischtest, direkt in der Schule; Papier- oder Online-Version; Teilnahmegebühr 4,30–4,50 € pro Schüler:in"
+  },
+  "prize": {
+    "label": "Sachpreise, Sprachreise nach England, Urkunden und Medaillen für Jahrgangsbeste",
+    "types": ["sachpreis", "reise"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Schulwettbewerb (März 2026)", "prize": "Alle Teilnehmenden: Urkunde, Poster, Bleistift; Jahrgangsbeste innerhalb der Schule: Medaille; Landes-/Bundessieger: besondere Hauptpreise (z. B. Sprachreise nach England, Nintendo Switch 2, Freizeitpark-Jahreskarten)"}
+    ]
+  },
+  "funnel": [
+    {"name": "Schulwettbewerb", "count": 250000}
+  ],
+  "deadline": {"date": "2027-01-31", "text": "Anmeldeschluss Runde 2027 ca. Ende Januar (2026: 31. Jan. / 16. März endgültig); Wettbewerb März 2027"},
+  "participants_total": 250000,
+  "participants_final": null,
+  "blurb": "The Big Challenge ist ein jährlicher Englischwettbewerb für Schüler:innen der Klassen 3–9, der als 45-minütiger Multiple-Choice-Test in der Schule stattfindet (Papier oder Online). Jedes Jahr nehmen über 250.000 Schüler:innen in Deutschland teil. Preise werden auf Schul-, Landes- und Bundesebene vergeben.",
+  "sources": [
+    "https://www.thebigchallenge.com/de/",
+    "https://www.thebigchallenge.com/de/teacher/contest/",
+    "https://www.thebigchallenge.com/de/preise"
+  ],
+  "corrections": ["Klassen 3–9 ergänzt (Seed hatte keine Klassen); Teilnehmerzahl ~250.000 ergänzt; Preisdetails konkretisiert"],
+  "confidence": "high"
+}

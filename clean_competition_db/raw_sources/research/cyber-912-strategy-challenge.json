@@ -1,0 +1,103 @@
+{
+  "id": "cyber-912-strategy-challenge",
+  "name": "Cyber 9/12 Strategy Challenge",
+  "official_url": "https://www.atlanticcouncil.org/programs/scowcroft-center-for-strategy-and-security/cyber-statecraft-initiative/cyber-912/",
+  "category": "gesellschaft",
+  "category_changed": false,
+  "category_note": "Europaweite/internationale Erweiterung fuer den 300er-Ausbau.",
+  "labels": {
+    "kind": "hybrid",
+    "modus": "team",
+    "region": "international",
+    "effort": 2,
+    "audience": [
+      "studierende"
+    ],
+    "grade_label": "Studierende in Teams; regionale Regeln je Austragungsort",
+    "notes": "Batch-1-Erweiterung; aktuelle Ausschreibungsdetails immer auf offizieller Seite pruefen."
+  },
+  "prize": {
+    "label": "Policy-Challenge, Juryfeedback, Netzwerk und Awards",
+    "types": [
+      "sachpreis",
+      "netzwerk",
+      "mentoring"
+    ],
+    "total_value_eur": null,
+    "per_round": [
+      {
+        "round": "Oral presentation rounds",
+        "prize": "Policy-Challenge, Juryfeedback, Netzwerk und Awards"
+      },
+      {
+        "round": "Final/Awards",
+        "prize": "Policy-Challenge, Juryfeedback, Netzwerk und Awards"
+      }
+    ]
+  },
+  "funnel": [
+    {
+      "name": "Application",
+      "count": null
+    },
+    {
+      "name": "Written brief",
+      "count": null
+    },
+    {
+      "name": "Oral presentation rounds",
+      "count": null
+    },
+    {
+      "name": "Final/Awards",
+      "count": null
+    }
+  ],
+  "deadline": {
+    "date": null,
+    "text": "Regionale Challenge-Termine und Bewerbungsfristen je Standort pruefen"
+  },
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Cyber 9/12 ist ein internationaler Strategie- und Policy-Wettbewerb. Studierendenteams analysieren ein Cyberkrisen-Szenario und praesentieren politische Handlungsoptionen vor Expert:innen.",
+  "team_size": {
+    "min": 3,
+    "max": 4
+  },
+  "facets": {
+    "themen": [
+      "cybersecurity",
+      "politik",
+      "gesellschaft",
+      "informatik"
+    ],
+    "formate": [
+      "aufgaben",
+      "praesentation",
+      "debatte"
+    ],
+    "reifegrad": [
+      "keine_idee",
+      "idee",
+      "konzept"
+    ],
+    "kosten": "kostenlos",
+    "praesenz": [
+      "hybrid"
+    ],
+    "regionScope": "international",
+    "teamGroesse": {
+      "min": 3,
+      "max": 4
+    }
+  },
+  "fit_suppress": [],
+  "sources": [
+    "https://www.atlanticcouncil.org/programs/scowcroft-center-for-strategy-and-security/cyber-statecraft-initiative/cyber-912/"
+  ],
+  "corrections": [
+    "Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe",
+    "Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+  ],
+  "confidence": "medium"
+}

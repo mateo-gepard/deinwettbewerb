@@ -1,0 +1,71 @@
+{
+  "audience": [
+    "schueler",
+    "azubi",
+    "studierende",
+    "studis",
+    "junge_erwachsene"
+  ],
+  "category": [
+    "forschung",
+    "gesellschaft",
+    "informatik",
+    "kunst",
+    "mathematik",
+    "sprache",
+    "technik",
+    "umwelt",
+    "wirtschaft"
+  ],
+  "effort": [
+    "1 niedrig",
+    "2 mittel",
+    "3 hoch"
+  ],
+  "facets.format": [
+    "projekt",
+    "pitch",
+    "aufgaben",
+    "olympiade",
+    "quiz",
+    "planspiel",
+    "praesentation",
+    "debatte",
+    "kreativ",
+    "experiment",
+    "recherche",
+    "camp"
+  ],
+  "facets.frist": [
+    "bald",
+    "laufend",
+    "offen",
+    "unbekannt"
+  ],
+  "kind": [
+    "aufgabe",
+    "projekt",
+    "business",
+    "hybrid"
+  ],
+  "modus": [
+    "solo",
+    "team",
+    "beides",
+    "einzel"
+  ],
+  "prize.types": [
+    "geld",
+    "sachpreis",
+    "stipendium",
+    "reise",
+    "mentoring",
+    "netzwerk",
+    "praktikum"
+  ],
+  "region": [
+    "de",
+    "eu",
+    "international"
+  ]
+}

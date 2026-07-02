@@ -1,0 +1,147 @@
+[
+ {
+  "id": "leo-leo-como-lees",
+  "name": "Leo, leo – ¿Cómo lees? / ¿Qué lees?",
+  "cat": "sprache",
+  "org": "Länderpartner / Instituto Cervantes / Schulpartner",
+  "url": "https://www.leo-leo-hessen.com/",
+  "prize": "Urkunden & Kleinpreise",
+  "rounds": [
+   "Schulrunde",
+   "Regionalrunde (Halbfinale)",
+   "Finale (Instituto Cervantes FfM)"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "philosophischer-essay",
+  "name": "Landes- und Bundeswettbewerb Philosophischer Essay",
+  "cat": "gesellschaft",
+  "org": "Länderkoordination / Bundesnetz Philosophischer Essay",
+  "url": "https://www.phil-essay.de/startseite/",
+  "prize": "Preise & Landessieger-Ehrungen",
+  "rounds": [
+   "Schulrunde / Landeswettbewerb",
+   "Bundeswettbewerb"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "philosophiearena",
+  "name": "PhilosophieArena",
+  "cat": "kunst",
+  "org": "DNWE / Partner",
+  "url": "https://dnwe.de/schuelerwettbewerb/",
+  "prize": "Preise & Bundessieger-Titel",
+  "rounds": [
+   "Schulrunde",
+   "Bundeswettbewerb"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "dein-song-fuer-eine-welt",
+  "name": "Dein Song für EINE WELT!",
+  "cat": "kunst",
+  "org": "Engagement Global / BMZ",
+  "url": "https://www.eineweltsong.de/",
+  "prize": "Professioneller Musikvideodreht",
+  "rounds": [
+   "Song einreichen",
+   "Studio-Coaching",
+   "Großfinale"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "jugend-creativ",
+  "name": "jugend creativ",
+  "cat": "kunst",
+  "org": "Volksbanken und Raiffeisenbanken",
+  "url": "https://www.jugendcreativ.de/",
+  "prize": "Bundessiegerpreise & Internationale Auszeichnung",
+  "rounds": [
+   "Ortssieger:innen",
+   "Landessieger:innen",
+   "Bundessieger:innen",
+   "Internationale Auszeichnung"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "internationaler-comic-wettbewerb-fuer-jugendliche",
+  "name": "Internationaler Comic-Wettbewerb für Jugendliche",
+  "cat": "sprache",
+  "org": "Bayerisches Staatsministerium mit Partnern",
+  "url": "https://www.km.bayern.de/wettbewerb/wettbewerb-fuer-kreative-sprachfans-comics-erwecken-franzoesische-und-japanische-sprachen-zum-leben",
+  "prize": "Sachpreise & Ausstellung",
+  "rounds": [
+   "Einreichung",
+   "Ausstellung der Sieger"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "manga-wettbewerb-der-djg-berlin",
+  "name": "Manga-Wettbewerb der DJG Berlin",
+  "cat": "kunst",
+  "org": "Deutsch-Japanische Gesellschaft Berlin",
+  "url": "https://djg-berlin.de/manga-wettbewerb/",
+  "prize": "Japanreise (1. Pl.) & Manga-Materialien",
+  "rounds": [
+   "Einreichung",
+   "Finalauswahl (24 TN)",
+   "Preisverleihung"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "schuelerzeitungswettbewerb-der-laender",
+  "name": "Schülerzeitungswettbewerb der Länder",
+  "cat": "sprache",
+  "org": "Länder / Jugendpresse Deutschland / Partner",
+  "url": "https://www.schuelerzeitung.de/wettbewerb/",
+  "prize": "18 Auszeichnungen + Sonderpreise",
+  "rounds": [
+   "Einreichung",
+   "Preisverleihung Bundesrat"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "schultheater-der-laender",
+  "name": "Schultheater der Länder",
+  "cat": "kunst",
+  "org": "Bundesverband Theater in Schulen",
+  "url": "https://www.schultheater-der-laender.de/",
+  "prize": "Festivaleinladung & Anerkennung",
+  "rounds": [
+   "Landesauswahl",
+   "Bundesfestival Frankfurt"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "theatertreffen-der-jugend",
+  "name": "Theatertreffen der Jugend",
+  "cat": "kunst",
+  "org": "Berliner Festspiele",
+  "url": "https://www.berlinerfestspiele.de/treffen-junge-szene/theatertreffen-der-jugend",
+  "prize": "Festivaleinladung Berlin",
+  "rounds": [
+   "Bewerbung",
+   "Berliner Festspiele Einladung"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ }
+]

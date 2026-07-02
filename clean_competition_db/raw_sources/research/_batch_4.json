@@ -1,0 +1,148 @@
+[
+ {
+  "id": "diercke-igeo",
+  "name": "Diercke iGeo Wettbewerb",
+  "cat": "forschung",
+  "org": "Diercke / Westermann",
+  "url": "https://diercke.de/diercke-igeo",
+  "prize": "Deutschland-Team zur iGeo",
+  "rounds": [
+   "Regionale Runde",
+   "Nationales Finale",
+   "iGeo-Team"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "robocupjunior-germany",
+  "name": "RoboCupJunior Germany",
+  "cat": "technik",
+  "org": "RoboCup Deutschland e. V.",
+  "url": "https://robocup.de/junior",
+  "prize": "Trophäen & German-Open-Teilnahme",
+  "rounds": [
+   "9 Regionalturniere",
+   "German Open Finale"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "world-robot-olympiad",
+  "name": "World Robot Olympiad Deutschland",
+  "cat": "technik",
+  "org": "TECHNIK BEGEISTERT e. V.",
+  "url": "https://www.worldrobotolympiad.de/",
+  "prize": "Trophäen & Weltfinale-Ticket",
+  "rounds": [
+   "Regionale Wettbewerbe",
+   "Deutschlandfinale",
+   "Weltfinale"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "first-lego-league-challenge",
+  "name": "FIRST LEGO League Challenge",
+  "cat": "technik",
+  "org": "HANDS on TECHNOLOGY e. V.",
+  "url": "https://www.first-lego-league.org/de/angebote/challenge",
+  "prize": "Medaillen, Urkunden & Trophäen",
+  "rounds": [
+   "Vorbereitungsphase (12 Wo.)",
+   "Vorrunden (3 Matches)",
+   "Viertel/Halbfinale",
+   "Finale"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "solarmobil-deutschland",
+  "name": "SolarMobil Deutschland",
+  "cat": "technik",
+  "org": "SolarMobil Deutschland gV",
+  "url": "https://solarmobil-deutschland.de/",
+  "prize": "DM-Titel & Sachpreise",
+  "rounds": [
+   "Qualifikation",
+   "DM Dortmund"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "deutscher-cansat-wettbewerb",
+  "name": "Deutscher CanSat-Wettbewerb",
+  "cat": "technik",
+  "org": "CanSat Deutschland / Luft- und Raumfahrtpartner",
+  "url": "https://www.cansat.de/",
+  "prize": "ESA-Besuch (ESTEC) für Sieger",
+  "rounds": [
+   "Mission Planning",
+   "Bau & Test",
+   "Launch & Analyse",
+   "Finale"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "astro-pi-challenge",
+  "name": "European Astro Pi Challenge",
+  "cat": "technik",
+  "org": "ESA Education / Raspberry Pi Foundation",
+  "url": "https://astro-pi.org/",
+  "prize": "Zertifikate & ISS-Code läuft im All",
+  "rounds": [
+   "Mission Zero (~1 h)",
+   "Mission Space Lab (~4 Mo.)"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "moon-camp-challenge",
+  "name": "Moon Camp Challenge",
+  "cat": "umwelt",
+  "org": "ESA Education / ESERO",
+  "url": "https://mooncampchallenge.org/",
+  "prize": "Urkunden & Astronauten-Livestream",
+  "rounds": [
+   "Entwurf & Einreichung"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "technovation-girls",
+  "name": "Technovation Girls",
+  "cat": "wirtschaft",
+  "org": "Technovation",
+  "url": "https://technovationchallenge.org/",
+  "prize": "Preise & globale Vernetzung",
+  "rounds": [
+   "Entwicklungsphase",
+   "Einreichung",
+   "Weltfinale"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "european-statistical-competition",
+  "name": "European Statistical Competition",
+  "cat": "wirtschaft",
+  "org": "Eurostat und nationale Statistikämter",
+  "url": "https://ec.europa.eu/eurostat/de/web/education-corner/european-statistics-competition",
+  "prize": "Preis & Preisverleihung",
+  "rounds": [
+   "Nationale Vorrunde",
+   "Europäisches Finale"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ }
+]

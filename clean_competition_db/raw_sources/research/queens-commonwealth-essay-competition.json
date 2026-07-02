@@ -1,0 +1,101 @@
+{
+  "id": "queens-commonwealth-essay-competition",
+  "name": "The Queen’s Commonwealth Essay Competition",
+  "official_url": "https://www.royalcwsociety.org/essay-competition",
+  "category": "sprache",
+  "category_changed": false,
+  "category_note": "Europaweite/internationale Erweiterung fuer den 300er-Ausbau.",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "einzel",
+    "region": "international",
+    "effort": 2,
+    "audience": [
+      "schueler"
+    ],
+    "grade_label": "Junge Schreibende bis 18 Jahre; Alterskategorien Junior/Senior",
+    "notes": "Batch-1-Erweiterung; aktuelle Ausschreibungsdetails immer auf offizieller Seite pruefen."
+  },
+  "prize": {
+    "label": "Gold/Silver/Bronze Awards, Certificates und Reise/Preisverleihung fuer Top Winners",
+    "types": [
+      "sachpreis",
+      "reise",
+      "netzwerk"
+    ],
+    "total_value_eur": null,
+    "per_round": [
+      {
+        "round": "Awards by category",
+        "prize": "Gold/Silver/Bronze Awards, Certificates und Reise/Preisverleihung fuer Top Winners"
+      },
+      {
+        "round": "Top winner ceremony",
+        "prize": "Gold/Silver/Bronze Awards, Certificates und Reise/Preisverleihung fuer Top Winners"
+      }
+    ]
+  },
+  "funnel": [
+    {
+      "name": "Essay submission",
+      "count": null
+    },
+    {
+      "name": "Judging",
+      "count": null
+    },
+    {
+      "name": "Awards by category",
+      "count": null
+    },
+    {
+      "name": "Top winner ceremony",
+      "count": null
+    }
+  ],
+  "deadline": {
+    "date": null,
+    "text": "Jaehrlicher Essay-Call; aktuelle Deadline pruefen"
+  },
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Die Queen’s Commonwealth Essay Competition ist ein internationaler Schreibwettbewerb fuer junge Menschen. Essays behandeln gesellschaftliche, kulturelle und globale Themen im Commonwealth-Kontext.",
+  "team_size": {
+    "min": 1,
+    "max": 1
+  },
+  "facets": {
+    "themen": [
+      "sprache",
+      "literatur",
+      "gesellschaft",
+      "politik"
+    ],
+    "formate": [
+      "aufgaben",
+      "recherche"
+    ],
+    "reifegrad": [
+      "keine_idee",
+      "idee"
+    ],
+    "kosten": "kostenlos",
+    "praesenz": [
+      "online"
+    ],
+    "regionScope": "international",
+    "teamGroesse": {
+      "min": 1,
+      "max": 1
+    }
+  },
+  "fit_suppress": [],
+  "sources": [
+    "https://www.royalcwsociety.org/essay-competition"
+  ],
+  "corrections": [
+    "Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe",
+    "Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+  ],
+  "confidence": "medium"
+}

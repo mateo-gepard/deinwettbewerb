@@ -1,0 +1,99 @@
+{
+  "id": "romania-master-of-mathematics",
+  "name": "Romanian Master of Mathematics",
+  "official_url": "https://rmms.lbi.ro/rmm/",
+  "category": "mathematik",
+  "category_changed": false,
+  "category_note": "Europaweite/internationale Erweiterung fuer den 300er-Ausbau.",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "einzel",
+    "region": "international",
+    "effort": 3,
+    "audience": [
+      "schueler"
+    ],
+    "grade_label": "Oberstufen-Schueler:innen in leistungsstarken National-/Schulteams",
+    "notes": "Batch-1-Erweiterung; aktuelle Ausschreibungsdetails immer auf offizieller Seite pruefen."
+  },
+  "prize": {
+    "label": "Medaillen, internationale Mathematik-Erfahrung und Team-Netzwerk",
+    "types": [
+      "sachpreis",
+      "netzwerk",
+      "reise"
+    ],
+    "total_value_eur": null,
+    "per_round": [
+      {
+        "round": "Jury scoring",
+        "prize": "Medaillen, internationale Mathematik-Erfahrung und Team-Netzwerk"
+      },
+      {
+        "round": "Medals",
+        "prize": "Medaillen, internationale Mathematik-Erfahrung und Team-Netzwerk"
+      }
+    ]
+  },
+  "funnel": [
+    {
+      "name": "Team invitation/selection",
+      "count": null
+    },
+    {
+      "name": "Contest papers",
+      "count": null
+    },
+    {
+      "name": "Jury scoring",
+      "count": null
+    },
+    {
+      "name": "Medals",
+      "count": null
+    }
+  ],
+  "deadline": {
+    "date": null,
+    "text": "Teilnahme ueber eingeladene/laenderbasierte Teams; aktuelle Ausgabe pruefen"
+  },
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Romanian Master of Mathematics ist ein hochrangiger internationaler Mathematikwettbewerb fuer Schueler:innen. Er eignet sich fuer sehr starke Olympiade-Profile und Nationalteam-nahe Teilnehmende.",
+  "team_size": {
+    "min": 1,
+    "max": 1
+  },
+  "facets": {
+    "themen": [
+      "mathe",
+      "logik"
+    ],
+    "formate": [
+      "aufgaben",
+      "olympiade"
+    ],
+    "reifegrad": [
+      "keine_idee",
+      "idee"
+    ],
+    "kosten": "gering",
+    "praesenz": [
+      "praesenz"
+    ],
+    "regionScope": "international",
+    "teamGroesse": {
+      "min": 1,
+      "max": 1
+    }
+  },
+  "fit_suppress": [],
+  "sources": [
+    "https://rmms.lbi.ro/rmm/"
+  ],
+  "corrections": [
+    "Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe",
+    "Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+  ],
+  "confidence": "medium"
+}

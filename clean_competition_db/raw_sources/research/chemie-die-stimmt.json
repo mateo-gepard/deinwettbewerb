@@ -1,0 +1,45 @@
+{
+  "id": "chemie-die-stimmt",
+  "name": "Chemie – die stimmt!",
+  "official_url": "https://www.chemie-die-stimmt.de/",
+  "category": "forschung",
+  "category_changed": false,
+  "category_note": "Chemie-Olympiade für die Unterstufe; eindeutig forschung",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "einzel",
+    "region": "de",
+    "effort": 3,
+    "audience": ["schueler"],
+    "grade_label": "Klasse 8–10",
+    "notes": "4 Runden; Schulpreis (nicht Individualpreis) mit €-Beträgen; Sieger vertreten Deutschland bei internationaler IChO"
+  },
+  "prize": {
+    "label": "Schulpreise: Gold 2.500 €, 3× Silber je 500 €; Urkunden, Buchpreise, Sachpreise für Einzelpersonen",
+    "types": ["geld", "sachpreis"],
+    "total_value_eur": 4000,
+    "per_round": [
+      {"round": "1. Runde – Hausarbeit/Klausur (Einsendeschluss ~30.11.)", "prize": "Qualifikation für 2. Runde"},
+      {"round": "2. Runde – Landesausscheid (März)", "prize": "Qualifikation für 3. Runde; Urkunden"},
+      {"round": "3. Runde – Regionalausscheid (Mai/Juni)", "prize": "Qualifikation für Bundesfinale; Urkunden"},
+      {"round": "4. Runde – Bundesfinale Leipzig (September)", "prize": "Schulpreis Gold: 2.500 € (erfolgreichste Schule Deutschland); 3× Schulpreis Silber: je 500 € (West/Süd/Nord/Mitte); Urkunden und Sachpreise für Einzelpersonen"}
+    ]
+  },
+  "funnel": [
+    {"name": "1. Runde", "count": 5100},
+    {"name": "2. Runde", "count": 844},
+    {"name": "3. Runde", "count": null},
+    {"name": "Bundesfinale", "count": 15}
+  ],
+  "deadline": {"date": "2026-11-30", "text": "Einsendeschluss 1. Runde: ca. 30. November 2026 (genaues Datum für 2026/27 noch nicht veröffentlicht)"},
+  "participants_total": 5100,
+  "participants_final": 15,
+  "blurb": "Chemie – die stimmt! ist die bundesweite Chemie-Olympiade für Schülerinnen und Schüler der Klassen 8–10, veranstaltet vom Förderverein Chemie-Olympiade e.V. (FChO). In vier Runden von der Hausarbeit bis zum Bundesfinale in Leipzig werden die besten 15 Teilnehmenden ermittelt. Den erfolgreichsten Schulen werden Geldpreise (Gold: 2.500 €, Silber: 3× 500 €) verliehen. 2025/26 wurde mit über 5.100 Teilnahmen ein neuer Rekord erzielt.",
+  "sources": [
+    "https://www.chemie-die-stimmt.de/",
+    "https://www.chemie-die-stimmt.de/archiv/reportagen/2025-bundesfinale/",
+    "https://www.chemie-die-stimmt.de/info/aktuelles/"
+  ],
+  "corrections": ["Teilnehmerzahlen präzisiert: >5.100 Runde 1 (Rekord), 844 qualifiziert für Runde 2, 15 im Finale", "Preisbeträge bestätigt: Gold 2.500 €, Silber 3× 500 €", "Preise sind Schulpreise, nicht Individualpreise"],
+  "confidence": "high"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "experimente-antworten",
+  "name": "Experimente antworten",
+  "official_url": "https://www.km.bayern.de/experimente-antworten",
+  "category": "forschung",
+  "category_changed": false,
+  "category_note": "Naturwissenschaftlicher Experimentalwettbewerb.",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "einzel",
+    "region": "de",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "Klasse 5-10",
+    "notes": "Drei Aufgabenrunden pro Schuljahr mit Alltagsmaterialien und naturwissenschaftlicher Auswertung."
+  },
+  "facets": {"bundesland": "bayern"},
+  "prize": {
+    "label": "Urkunden, Superpreise und Einladung zur Preisverleihung",
+    "types": ["sachpreis", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Runde 1-3", "prize": "Urkunden je nach Bearbeitung und Qualität"},
+      {"round": "Jahresauszeichnung", "prize": "Superpreis und Einladung zur zentralen Preisverleihung für besonders erfolgreiche Teilnehmende"}
+    ]
+  },
+  "funnel": [
+    {"name": "Runde 1", "count": null},
+    {"name": "Runde 2", "count": null},
+    {"name": "Runde 3 / Jahreswertung", "count": null}
+  ],
+  "deadline": {"date": null, "text": "drei Experimentierrunden pro Schuljahr; Termine je Aufgabe"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Experimente antworten ist ein bayerischer Wettbewerb für naturwissenschaftliches Experimentieren. Die Aufgaben sind eher kurz bis mittel und eignen sich für Schüler:innen, die mit Alltagsmaterialien sauber beobachten, messen und erklären wollen.",
+  "sources": ["https://www.km.bayern.de/experimente-antworten"],
+  "corrections": ["neu ergänzt", "Bayern-Facette und dreistufige Jahresstruktur ergänzt"],
+  "confidence": "medium"
+}

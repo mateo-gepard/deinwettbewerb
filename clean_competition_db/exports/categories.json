@@ -1,0 +1,56 @@
+{
+  "forschung": {
+    "color": "#2438D6",
+    "label": "Forschung & Natur",
+    "short": "Forschung",
+    "tint": "#E3E6FB"
+  },
+  "gesellschaft": {
+    "color": "#C24E7A",
+    "label": "Gesellschaft & Politik",
+    "short": "Gesellschaft",
+    "tint": "#FADFE9"
+  },
+  "informatik": {
+    "color": "#0F8A5F",
+    "label": "Informatik & KI",
+    "short": "Informatik",
+    "tint": "#DBF0E7"
+  },
+  "kunst": {
+    "color": "#1D9AA8",
+    "label": "Kunst, Musik & Medien",
+    "short": "Kunst & Musik",
+    "tint": "#D6F0F2"
+  },
+  "mathematik": {
+    "color": "#D8431F",
+    "label": "Mathematik",
+    "short": "Mathematik",
+    "tint": "#FBE3DC"
+  },
+  "sprache": {
+    "color": "#7A3CC9",
+    "label": "Sprache & Literatur",
+    "short": "Sprache",
+    "tint": "#ECE0FA"
+  },
+  "technik": {
+    "color": "#3A6EA5",
+    "label": "Technik & Robotik",
+    "short": "Technik",
+    "tint": "#DCE8F4"
+  },
+  "umwelt": {
+    "color": "#5E8C1E",
+    "label": "Umwelt & Nachhaltigkeit",
+    "short": "Umwelt",
+    "tint": "#E8F2D6"
+  },
+  "wirtschaft": {
+    "color": "#B8801A",
+    "label": "Wirtschaft & Startup",
+    "short": "Wirtschaft",
+    "tint": "#F6EACB"
+  }
+}

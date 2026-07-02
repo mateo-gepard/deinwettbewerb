@@ -1,0 +1,147 @@
+[
+ {
+  "id": "mathematik-olympiade",
+  "name": "Mathematik-Olympiade in Deutschland",
+  "cat": "mathematik",
+  "org": "Bundesweite Mathematik-Wettbewerbe mit Länderpartnern",
+  "url": "https://www.mathe-wettbewerbe.de/mathematik-olympiade",
+  "prize": "Medaillen & Geldpreise",
+  "rounds": [
+   "Schulrunde",
+   "Regionalrunde",
+   "Landesrunde",
+   "Bundesrunde"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "bundeswettbewerb-mathematik",
+  "name": "Bundeswettbewerb Mathematik",
+  "cat": "mathematik",
+  "org": "Bundesweite Mathematik-Wettbewerbe",
+  "url": "https://www.mathe-wettbewerbe.de/bundeswettbewerb-mathematik",
+  "prize": "Studienstiftung & Geldpreise",
+  "rounds": [
+   "Runde 1",
+   "Runde 2",
+   "Kolloquium"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "imo-auswahl",
+  "name": "Auswahlwettbewerb zur Internationalen Mathematik-Olympiade",
+  "cat": "mathematik",
+  "org": "Bundesweite Mathematik-Wettbewerbe",
+  "url": "https://www.mathe-wettbewerbe.de/internationale-mathematik-olympiade",
+  "prize": "Gold/Silber/Bronze + Studienstiftung",
+  "rounds": [
+   "Qualifikation",
+   "Auswahlklausuren",
+   "Seminare",
+   "IMO-Team"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "egmo-deutschland",
+  "name": "Deutsche Auswahl zur European Girls' Mathematical Olympiad",
+  "cat": "mathematik",
+  "org": "Bundesweite Mathematik-Wettbewerbe",
+  "url": "https://www.mathe-wettbewerbe.de/egmo-seminar-2026",
+  "prize": "Medaillen + Reise",
+  "rounds": [
+   "Qualifikation",
+   "Auswahlphase",
+   "EGMO-Team"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "kaenguru-der-mathematik",
+  "name": "Känguru-Wettbewerb Mathematik",
+  "cat": "mathematik",
+  "org": "Känguru der Mathematik e. V.",
+  "url": "https://www.mathe-kaenguru.de/",
+  "prize": "Urkunden & Preise für alle",
+  "rounds": [
+   "Schulwettbewerb"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "pangea-mathematikwettbewerb",
+  "name": "Pangea-Mathematikwettbewerb",
+  "cat": "mathematik",
+  "org": "Pangea Wettbewerbe e. V.",
+  "url": "https://www.pangea-wettbewerb.de/",
+  "prize": "Sachpreise & Urkunden",
+  "rounds": [
+   "Vorrunde",
+   "Zweite Runde",
+   "Regionalfinale"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "mathe-im-advent",
+  "name": "Mathe im Advent",
+  "cat": "mathematik",
+  "org": "Mathe im Leben gGmbH",
+  "url": "https://www.mathe-im-advent.de/",
+  "prize": "Spannende Preise für Klassen & Einzelne",
+  "rounds": [
+   "Advent-Rätsel"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "math-plus-adventskalender",
+  "name": "MATH+ Advent Calendar",
+  "cat": "mathematik",
+  "org": "MATH+ Cluster of Excellence",
+  "url": "https://www.mathekalender.de/wp/de/home-page-deutsch/",
+  "prize": "Urkunden & Berliner Preisfeier",
+  "rounds": [
+   "Advent-Aufgaben",
+   "Preisfeier FU Berlin"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "alympiade",
+  "name": "Alympiade",
+  "cat": "mathematik",
+  "org": "macht mathe / Freudenthal-Institut",
+  "url": "https://www.machtmathe.de/",
+  "prize": "Sachpreise & Urkunden",
+  "rounds": [
+   "Schulrunde",
+   "Finale"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "b-tag",
+  "name": "B-Tag",
+  "cat": "mathematik",
+  "org": "macht mathe / Freudenthal-Institut",
+  "url": "https://www.machtmathe.de/",
+  "prize": "Sachpreise & Urkunden",
+  "rounds": [
+   "Schulrunde",
+   "Finale"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ }
+]

@@ -1,0 +1,39 @@
+{
+  "id": "immc",
+  "name": "International Mathematical Modeling Challenge",
+  "official_url": "https://www.immchallenge.org/",
+  "category": "mathematik",
+  "category_changed": false,
+  "category_note": "Mathematische Modellierung mit Daten- und Berichtskomponente.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "team",
+    "region": "international",
+    "effort": 3,
+    "audience": ["schueler"],
+    "grade_label": "Sekundarstufe II",
+    "notes": "Teams erstellen mathematische Modelle und schriftliche Lösungsberichte."
+  },
+  "prize": {
+    "label": "Internationale Auszeichnungen, Zertifikate und Finalteilnahme",
+    "types": ["sachpreis", "netzwerk", "reise"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Nationale Runde", "prize": "Modellierungsbericht im Team einreichen"},
+      {"round": "Internationales Finale", "prize": "Internationale Auszeichnung, Zertifikate und Netzwerk"}
+    ]
+  },
+  "funnel": [
+    {"name": "Nationale Modellierungsrunde", "count": null},
+    {"name": "Auswahl", "count": null},
+    {"name": "Internationales Finale", "count": null}
+  ],
+  "deadline": {"date": null, "text": "nationale Runden und internationales Finale jährlich"},
+  "fit_suppress": ["software", "coding"],
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "IMMC ist ein internationaler Teamwettbewerb für mathematische Modellierung. Er passt zu Teams, die ein reales Problem mit Mathematik, Daten, Annahmen und schriftlicher Argumentation bearbeiten wollen.",
+  "sources": ["https://www.immchallenge.org/"],
+  "corrections": ["neu ergänzt", "Modellierungs- und Teamprofil ergänzt"],
+  "confidence": "medium"
+}

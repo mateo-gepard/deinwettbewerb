@@ -1,0 +1,104 @@
+{
+  "id": "biodesign-challenge",
+  "name": "Biodesign Challenge",
+  "official_url": "https://www.biodesignchallenge.org/",
+  "category": "forschung",
+  "category_changed": false,
+  "category_note": "Europaweite/internationale Erweiterung fuer den 300er-Ausbau.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "team",
+    "region": "international",
+    "effort": 3,
+    "audience": [
+      "studierende"
+    ],
+    "grade_label": "Studierende in Kursen/Teams teilnehmender Hochschulen",
+    "notes": "Batch-1-Erweiterung; aktuelle Ausschreibungsdetails immer auf offizieller Seite pruefen."
+  },
+  "prize": {
+    "label": "Awards, Summit-Praesentation, internationales Bio-/Design-Netzwerk",
+    "types": [
+      "sachpreis",
+      "netzwerk",
+      "mentoring",
+      "reise"
+    ],
+    "total_value_eur": null,
+    "per_round": [
+      {
+        "round": "Summit/Judging",
+        "prize": "Awards, Summit-Praesentation, internationales Bio-/Design-Netzwerk"
+      },
+      {
+        "round": "Awards",
+        "prize": "Awards, Summit-Praesentation, internationales Bio-/Design-Netzwerk"
+      }
+    ]
+  },
+  "funnel": [
+    {
+      "name": "Kurs-/Teamprojekt",
+      "count": null
+    },
+    {
+      "name": "Submission",
+      "count": null
+    },
+    {
+      "name": "Summit/Judging",
+      "count": null
+    },
+    {
+      "name": "Awards",
+      "count": null
+    }
+  ],
+  "deadline": {
+    "date": null,
+    "text": "Jaehrliche Hochschulteilnahme; aktuelle Termine auf Veranstalterseite pruefen"
+  },
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Die Biodesign Challenge verbindet Biologie, Design und Nachhaltigkeit. Studierende entwickeln Konzepte und Prototypen fuer Anwendungen mit lebenden Systemen, Biomaterialien oder Biotechnologie.",
+  "team_size": {
+    "min": 1,
+    "max": null
+  },
+  "facets": {
+    "themen": [
+      "biologie",
+      "design",
+      "nachhaltigkeit",
+      "ingenieurwesen"
+    ],
+    "formate": [
+      "projekt",
+      "kreativ",
+      "praesentation"
+    ],
+    "reifegrad": [
+      "idee",
+      "konzept",
+      "prototyp"
+    ],
+    "kosten": "kostenpflichtig",
+    "praesenz": [
+      "hybrid"
+    ],
+    "regionScope": "international",
+    "teamGroesse": {
+      "min": 1,
+      "max": null
+    }
+  },
+  "fit_suppress": [],
+  "sources": [
+    "https://www.biodesignchallenge.org/"
+  ],
+  "corrections": [
+    "Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe",
+    "Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+  ],
+  "confidence": "medium"
+}

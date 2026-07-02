@@ -1,0 +1,46 @@
+{
+  "id": "physik-im-advent",
+  "name": "PiA - Physik im Advent",
+  "official_url": "https://www.physik-im-advent.de/",
+  "category": "forschung",
+  "category_changed": false,
+  "category_note": "Physik-Experimentierkalender mit Aufgabenformat.",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "einzel",
+    "region": "international",
+    "effort": 1,
+    "audience": ["schueler"],
+    "grade_label": "vor allem Klassen 5–10; Teilnahme auch mit Klassen und Schulen möglich",
+    "notes": "Online-Adventskalender mit täglichen Experimenten und Antworten."
+  },
+  "prize": {
+    "label": "Urkunden für Teilnehmende; Sach- und Sonderpreise werden unter den besten Antworten ausgelost",
+    "types": ["sachpreis"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Tägliche Adventsaufgaben", "prize": "Punkte für richtige Antworten; persönliche Ergebnisurkunde"},
+      {"round": "Wochenenden / Sonderpreise", "prize": "Zusätzliche Sonderpreise unter guten Antworten"},
+      {"round": "Gesamtwertung", "prize": "Sachpreise für Einzelne, Klassen und Schulen in Altersstufen"}
+    ]
+  },
+  "funnel": [
+    {"name": "Registrierung", "count": null},
+    {"name": "24 Adventsaufgaben", "count": null},
+    {"name": "Auslosung / Gewinner", "count": null}
+  ],
+  "deadline": {
+    "date": "2026-12-24",
+    "text": "Adventskalender läuft vom 1. bis 24. Dezember 2026; Registrierung typischerweise ab 1. November"
+  },
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Physik im Advent ist ein kostenloser Online-Adventskalender der Deutschen Physikalischen Gesellschaft. Schüler:innen lösen vom 1. bis 24. Dezember täglich ein kleines Physikexperiment und sammeln Punkte für Einzel-, Klassen- oder Schulwertungen.",
+  "sources": [
+    "https://www.physik-im-advent.de/",
+    "https://www.physik-im-advent.de/winning",
+    "https://www.dpg-physik.de/aktivitaeten-und-programme/wettbewerbe/physik-im-advent"
+  ],
+  "corrections": ["neu in lokalen Zusatzdatensatz aufgenommen"],
+  "confidence": "high"
+}

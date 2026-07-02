@@ -1,0 +1,45 @@
+{
+  "id": "bolyai-teamwettbewerb-mathematik",
+  "name": "Bolyai-Teamwettbewerb Mathematik",
+  "official_url": "https://www.bolyaiteam.de/mathe/",
+  "category": "mathematik",
+  "category_changed": false,
+  "category_note": "",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "team",
+    "region": "international",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "Klassen 3–13",
+    "notes": "Teams aus 2–4 Schüler:innen einer Jahrgangsstufe; regionale Gruppenwertung und internationales Finale für Top-Teams."
+  },
+  "prize": {
+    "label": "Urkunden und Preise für die besten Teams; Qualifikation der besten Teams zum internationalen Finale",
+    "types": ["sachpreis", "reise", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Regional-/Gruppenwertung", "prize": "Die besten Teams jeder Jahrgangsstufe erhalten Preise und Urkunden"},
+      {"round": "Internationales Finale", "prize": "Qualifikation und internationale Finalteilnahme für beste Teams der Jahrgangsstufen 5–13"}
+    ]
+  },
+  "funnel": [
+    {"name": "Schulteam / Anmeldung", "count": null},
+    {"name": "Wettbewerbstag", "count": 23000},
+    {"name": "Internationales Finale", "count": null}
+  ],
+  "deadline": {
+    "date": "2027-01-13",
+    "text": "Wettbewerbstag Mitte Januar; Anmeldung davor über die Schule"
+  },
+  "participants_total": 23000,
+  "participants_final": null,
+  "blurb": "Der Bolyai-Teamwettbewerb ist ein Mathematikwettbewerb für Teams von zwei bis vier Schüler:innen. In Deutschland nehmen inzwischen zehntausende Schüler:innen teil; die besten Teams können sich für ein internationales Finale qualifizieren.",
+  "sources": [
+    "https://www.bolyaiteam.de/",
+    "https://www.bolyaiteam.de/mathe/",
+    "https://de.wikipedia.org/wiki/Internationaler_Mathematik-Teamwettbewerb_%E2%80%9EBolyai%E2%80%9C"
+  ],
+  "corrections": ["neu in lokalen Zusatzdatensatz aufgenommen"],
+  "confidence": "medium"
+}

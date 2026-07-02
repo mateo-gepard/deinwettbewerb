@@ -1,0 +1,58 @@
+{
+  "id": "gamestalente",
+  "name": "GamesTalente",
+  "official_url": "https://www.schuelerakademien.de/gamestalente",
+  "category": "kunst",
+  "category_changed": false,
+  "category_note": "Game-Kreativwettbewerb mit Coding/Design-Anteilen; wegen offener Beitragsformen dominiert Kunst/Medien.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "beides",
+    "region": "de",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "13-16 Jahre, Wohnsitz Deutschland",
+    "notes": "2026 abgeschlossen; Level 1 Wettbewerb, Level 2 kostenlose Akademie fuer die 50 Besten."
+  },
+  "prize": {
+    "label": "Top 50 werden zur kostenlosen GamesTalente-Akademie eingeladen",
+    "types": ["sachpreis", "mentoring", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Level 1 Wettbewerb", "prize": "Beitrag allein oder im Team einreichen: Text, Zeichnung, Code, Audio, Fan-Art, Review, Cosplay oder Spieleprototyp"},
+      {"round": "Jury", "prize": "Fachjury waehlt die Gewinner:innen aus"},
+      {"round": "Level 2 Akademie", "prize": "Die 50 Besten werden zur kostenlosen GamesTalente-Akademie 25. Juli bis 1. August 2026 in Weil der Stadt eingeladen; Anreise selbst organisieren, Unterstuetzung moeglich"}
+    ]
+  },
+  "funnel": [
+    {"name": "Level 1 Wettbewerb", "count": null},
+    {"name": "Fachjury", "count": null},
+    {"name": "GamesTalente-Akademie", "count": 50}
+  ],
+  "deadline": {"date": null, "text": "Wettbewerb 2026 abgeschlossen; naechster Einsendeschluss noch nicht veroeffentlicht"},
+  "participants_total": null,
+  "participants_final": 50,
+  "blurb": "GamesTalente ist ein Kreativwettbewerb fuer 13- bis 16-Jaehrige in Deutschland, die Games lieben. Eingereicht werden koennen sehr unterschiedliche Beitraege, von Text und Zeichnung bis Code oder Spieleprototyp; die 50 Besten gewinnen eine kostenlose Akademiewoche.",
+  "age_min": 13,
+  "age_max": 16,
+  "team_size": {"min": 1, "max": null},
+  "fit_suppress": ["hardware", "engineering", "sensor", "robotics", "automation"],
+  "facets": {
+    "themen": ["kunst", "informatik", "programmieren", "games", "design", "medien"],
+    "formate": ["projekt", "kreativ", "camp"],
+    "reifegrad": ["idee", "konzept", "prototyp"],
+    "kosten": "kostenlos",
+    "kostenDetail": "Wettbewerb und Akademie kostenlos; Anreise zur Akademie selbst organisieren, Unterstuetzung moeglich",
+    "praesenz": ["hybrid"]
+  },
+  "sources": [
+    "https://www.schuelerakademien.de/gamestalente",
+    "https://gamestalente.de/"
+  ],
+  "corrections": [
+    "Aufwand von hoch auf mittel gesetzt, weil Level-1-Beitrag frei und nicht zwingend mehrmonatiges Entwicklungsprojekt ist",
+    "2026-Frist als abgeschlossen markiert und nicht als offene Deadline fortgeschrieben",
+    "Top 50, kostenlose Akademie, Altersgrenze 13-16 und Kostenhinweise verifiziert"
+  ],
+  "confidence": "high"
+}

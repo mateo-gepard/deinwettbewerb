@@ -1,0 +1,104 @@
+{
+  "id": "eit-health-i-days",
+  "name": "EIT Health Innovation Days",
+  "official_url": "https://eithealth.eu/programmes/i-days/",
+  "category": "wirtschaft",
+  "category_changed": false,
+  "category_note": "Europaweite/internationale Erweiterung fuer den 300er-Ausbau.",
+  "labels": {
+    "kind": "hybrid",
+    "modus": "team",
+    "region": "eu",
+    "effort": 1,
+    "audience": [
+      "studierende"
+    ],
+    "grade_label": "Studierende aller Fachrichtungen an teilnehmenden Hochschulen",
+    "notes": "Batch-1-Erweiterung; aktuelle Ausschreibungsdetails immer auf offizieller Seite pruefen."
+  },
+  "prize": {
+    "label": "Lokale Awards, Teilnahme am Winners Event, Health-Innovation-Netzwerk",
+    "types": [
+      "netzwerk",
+      "mentoring",
+      "reise",
+      "sachpreis"
+    ],
+    "total_value_eur": null,
+    "per_round": [
+      {
+        "round": "Pitch/Jury",
+        "prize": "Lokale Awards, Teilnahme am Winners Event, Health-Innovation-Netzwerk"
+      },
+      {
+        "round": "Winners Event",
+        "prize": "Lokale Awards, Teilnahme am Winners Event, Health-Innovation-Netzwerk"
+      }
+    ]
+  },
+  "funnel": [
+    {
+      "name": "Lokaler i-Day",
+      "count": null
+    },
+    {
+      "name": "Team-Challenge",
+      "count": null
+    },
+    {
+      "name": "Pitch/Jury",
+      "count": null
+    },
+    {
+      "name": "Winners Event",
+      "count": null
+    }
+  ],
+  "deadline": {
+    "date": null,
+    "text": "Lokale i-Day-Termine je Hochschule; Registrierung aktuell pruefen"
+  },
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "EIT Health i-Days sind ein- bis zweitaegige Health-Innovation-Challenges fuer Studierende. Teams bearbeiten reale Gesundheitsprobleme, entwickeln Loesungen und pitchen vor einer Jury.",
+  "team_size": {
+    "min": 2,
+    "max": null
+  },
+  "facets": {
+    "themen": [
+      "gesundheit",
+      "startup",
+      "wirtschaft",
+      "design"
+    ],
+    "formate": [
+      "pitch",
+      "projekt",
+      "camp"
+    ],
+    "reifegrad": [
+      "idee",
+      "konzept"
+    ],
+    "kosten": "kostenlos",
+    "praesenz": [
+      "praesenz",
+      "hybrid"
+    ],
+    "regionScope": "eu",
+    "teamGroesse": {
+      "min": 2,
+      "max": null
+    }
+  },
+  "fit_suppress": [],
+  "sources": [
+    "https://eithealth.eu/programmes/i-days/"
+  ],
+  "corrections": [
+    "Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe",
+    "Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+  ],
+  "confidence": "medium"
+}

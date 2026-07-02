@@ -1,0 +1,48 @@
+{
+  "id": "jugendwettbewerb-informatik",
+  "name": "Jugendwettbewerb Informatik",
+  "official_url": "https://jwinf.de/",
+  "category": "informatik",
+  "category_changed": false,
+  "category_note": "",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "einzel",
+    "region": "de",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "Klasse 3–13",
+    "notes": "Levels: Bronze, Silber, Gold (ab 2026 neue Stufenbezeichnung). Runde 3 gemeinsam mit Bundeswettbewerb Informatik für Gold-Qualifizierte. Veranstalter: Bundesweite Informatikwettbewerbe (BWINF). Motto: 'Programmieren – leichter, als du denkst!'"
+  },
+  "prize": {
+    "label": "Urkunden für alle; Sachpreise ab Gold-Level in Runde 2; girls@BWINF Schulpreis bis 200 €",
+    "types": ["sachpreis"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Runde 1 (23. Feb. – 8. März 2026)", "prize": "Urkunde und kleine Anerkennung für alle Teilnehmenden"},
+      {"round": "Runde 2 (17. Apr. – 3. Mai 2026)", "prize": "Urkunden; Sachpreise ab Gold-Level; girls@BWINF Schulpreis: Gutschein bis 200 € für Informatikunterricht"},
+      {"round": "Runde 3 (ab 1. Sep. 2026, gemeinsam mit BwInf)", "prize": "Preise im Rahmen des Bundeswettbewerbs Informatik"}
+    ]
+  },
+  "funnel": [
+    {"name": "Runde 1 (2026)", "count": 73272},
+    {"name": "Runde 2 (2026)", "count": 30502},
+    {"name": "davon Gold-Level", "count": 4725}
+  ],
+  "deadline": {"date": "2026-03-08", "text": "Runde 1 endet 8. März 2026"},
+  "participants_total": 73272,
+  "participants_final": null,
+  "blurb": "Der Jugendwettbewerb Informatik (JwInf) ist ein niedrigschwelliger Programmierwettbewerb für Schülerinnen und Schüler der Klassen 3–13. In drei Levels (Bronze/Silber/Gold) steigt der Schwierigkeitsgrad; Gold-Qualifizierte nehmen an Runde 3 gemeinsam mit dem Bundeswettbewerb Informatik teil. 2026 nahmen über 73.000 Schülerinnen und Schüler an Runde 1 teil.",
+  "sources": [
+    "https://jwinf.de/",
+    "https://bwinf.de/jugendwettbewerb/2026/",
+    "https://bwinf.de/jugendwettbewerb/"
+  ],
+  "corrections": [
+    "Rundenstruktur aktualisiert: ab 2026 Levels Bronze/Silber/Gold statt Altersgruppen",
+    "Runde 3 ergänzt (Ist-Daten nannten nur 'Trainingsaufgaben' und 'Wettbewerb')",
+    "Teilnehmerzahlen ergänzt: Runde 1 (2026): 73.272; Runde 2: 30.502",
+    "Preise präzisiert: Sachpreise ab Gold in Runde 2; girls@BWINF Schulpreis bis 200 €"
+  ],
+  "confidence": "high"
+}

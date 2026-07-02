@@ -1,0 +1,105 @@
+{
+  "id": "european-youth-award",
+  "name": "European Youth Award",
+  "official_url": "https://eu-youthaward.org/",
+  "category": "informatik",
+  "category_changed": false,
+  "category_note": "Europaweite/internationale Erweiterung fuer den 300er-Ausbau.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "beides",
+    "region": "eu",
+    "effort": 2,
+    "audience": [
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "grade_label": "Junge digitale Innovator:innen; Altersgrenze je Ausschreibung pruefen",
+    "notes": "Batch-1-Erweiterung; aktuelle Ausschreibungsdetails immer auf offizieller Seite pruefen."
+  },
+  "prize": {
+    "label": "EYA-Auszeichnung, Mentoring, Festival/Netzwerk und europaeische Sichtbarkeit",
+    "types": [
+      "mentoring",
+      "netzwerk",
+      "reise",
+      "sachpreis"
+    ],
+    "total_value_eur": null,
+    "per_round": [
+      {
+        "round": "Winners selection",
+        "prize": "EYA-Auszeichnung, Mentoring, Festival/Netzwerk und europaeische Sichtbarkeit"
+      },
+      {
+        "round": "Festival/mentoring",
+        "prize": "EYA-Auszeichnung, Mentoring, Festival/Netzwerk und europaeische Sichtbarkeit"
+      }
+    ]
+  },
+  "funnel": [
+    {
+      "name": "Online submission",
+      "count": null
+    },
+    {
+      "name": "Online jury",
+      "count": null
+    },
+    {
+      "name": "Winners selection",
+      "count": null
+    },
+    {
+      "name": "Festival/mentoring",
+      "count": null
+    }
+  ],
+  "deadline": {
+    "date": null,
+    "text": "Jaehrlicher Call; aktuelle EYA-Fristen pruefen"
+  },
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Der European Youth Award zeichnet digitale Projekte junger Menschen aus, die gesellschaftliche Wirkung entfalten. Passend fuer Apps, Plattformen, Civic Tech, Impact- und Medienprojekte.",
+  "team_size": {
+    "min": 1,
+    "max": null
+  },
+  "facets": {
+    "themen": [
+      "informatik",
+      "startup",
+      "gesellschaft",
+      "medien"
+    ],
+    "formate": [
+      "projekt",
+      "pitch",
+      "praesentation"
+    ],
+    "reifegrad": [
+      "konzept",
+      "prototyp",
+      "pilot"
+    ],
+    "kosten": "kostenlos",
+    "praesenz": [
+      "hybrid"
+    ],
+    "regionScope": "eu",
+    "teamGroesse": {
+      "min": 1,
+      "max": null
+    }
+  },
+  "fit_suppress": [],
+  "sources": [
+    "https://eu-youthaward.org/"
+  ],
+  "corrections": [
+    "Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe",
+    "Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+  ],
+  "confidence": "medium"
+}

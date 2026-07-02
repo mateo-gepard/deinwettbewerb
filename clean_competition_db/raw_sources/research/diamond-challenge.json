@@ -1,0 +1,61 @@
+{
+  "id": "diamond-challenge",
+  "name": "Diamond Challenge",
+  "official_url": "https://diamondchallenge.org/competition/",
+  "category": "wirtschaft",
+  "category_changed": false,
+  "category_note": "Globaler High-School-Entrepreneurship-Wettbewerb mit Business-Innovation- und Social-Innovation-Tracks.",
+  "labels": {
+    "kind": "business",
+    "modus": "team",
+    "region": "international",
+    "effort": 3,
+    "audience": ["schueler"],
+    "grade_label": "High-School-Schueler:innen, 14-18 Jahre; Teams 2-4 plus Adult Advisor",
+    "notes": "Teams reichen Konzeptnarrativ, Kurzvideo und Pitch-Material ein; Tracks Business Innovation und Social Innovation."
+  },
+  "prize": {
+    "label": "Mehr als 100.000 US-Dollar Award-Pool; 2026 je Track 12.000/8.000/4.500 US-Dollar fuer Platz 1-3 plus Spezialpreise",
+    "types": ["geld", "mentoring", "netzwerk", "reise"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Initial submission", "prize": "Juror:innenfeedback und Qualifikation fuer Pitch-Runden"},
+      {"round": "Final round / Limitless World Summit", "prize": "70 Finalteams pitchten 2026 beim Summit vor Expert:innenjurys"},
+      {"round": "Business Innovation", "prize": "2026: 1. Platz 12.000 US-Dollar, 2. Platz 8.000 US-Dollar, 3. Platz 4.500 US-Dollar"},
+      {"round": "Social Innovation", "prize": "2026: 1. Platz 12.000 US-Dollar, 2. Platz 8.000 US-Dollar, 3. Platz 4.500 US-Dollar"},
+      {"round": "Topical prizes", "prize": "Zusatzpreise fuer spezialisierte Innovationsfelder und Summit-Challenges"}
+    ]
+  },
+  "funnel": [
+    {"name": "Submission", "count": null},
+    {"name": "Semifinal / pitch rounds", "count": null},
+    {"name": "Limitless World Summit Finalteams", "count": 70},
+    {"name": "Track winners", "count": 6}
+  ],
+  "deadline": {"date": null, "text": "2026: Einreichung bis 15. Januar 2026; naechster Zyklus typischerweise Herbst bis Januar"},
+  "participants_total": null,
+  "participants_final": 70,
+  "blurb": "Die Diamond Challenge der University of Delaware/Horn Entrepreneurship ist ein internationaler Entrepreneurship-Wettbewerb fuer High-School-Teams. Bewertet werden Business- oder Social-Venture-Konzepte, Evidenz, Pitch und Umsetzungsstaerke.",
+  "age_min": 14,
+  "age_max": 18,
+  "team_size": {"min": 2, "max": 4},
+  "facets": {
+    "themen": ["wirtschaft", "startup", "gesellschaft", "innovation"],
+    "formate": ["pitch", "projekt", "praesentation"],
+    "reifegrad": ["idee", "konzept", "prototyp", "pilot"],
+    "kosten": "kostenlos",
+    "praesenz": ["hybrid"]
+  },
+  "sources": [
+    "https://diamondchallenge.org/",
+    "https://diamondchallenge.org/competition/",
+    "https://www.udel.edu/research-innovation/horn/pre-college-programs/diamond-challenge/",
+    "https://horn.udel.edu/students-plant-seeds-for-change-at-the-2026-limitless-world-summit"
+  ],
+  "corrections": [
+    "Aufwand auf hoch gesetzt, da Einreichung, Pitch-Runden und Summit ueber Monate laufen",
+    "Teamgroesse 2-4, Alter 14-18 und Adult-Advisor-Hinweis ergaenzt",
+    "2026-Preisdetails und 70 Finalteams beim Limitless World Summit ergaenzt"
+  ],
+  "confidence": "high"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "informaticup",
+  "name": "GI InformatiCup",
+  "official_url": "https://informaticup.github.io/",
+  "category": "informatik",
+  "category_changed": false,
+  "category_note": "Projektorientierter Informatikwettbewerb für Studierende.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "team",
+    "region": "de",
+    "effort": 3,
+    "audience": ["studierende"],
+    "grade_label": "Studierende",
+    "notes": "Studierende entwickeln Lösungen zu einer jährlich gestellten Informatikaufgabe."
+  },
+  "prize": {
+    "label": "Geldpreise, Präsentation und GI-Netzwerk",
+    "types": ["geld", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Projektphase", "prize": "Einreichung der Lösung zur Jahresaufgabe"},
+      {"round": "Finale", "prize": "Präsentation und Geldpreise für ausgezeichnete Teams"}
+    ]
+  },
+  "funnel": [
+    {"name": "Aufgabe", "count": null},
+    {"name": "Projektabgabe", "count": null},
+    {"name": "Finalpräsentation", "count": null}
+  ],
+  "deadline": {"date": null, "text": "Projektphase und Finale jährlich; genaue Fristen auf der offiziellen Seite"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Der GI InformatiCup ist ein anspruchsvoller Projektwettbewerb für Studierende. Teams entwickeln und präsentieren Informatiklösungen zu einer jährlich wechselnden Aufgabe.",
+  "sources": ["https://informaticup.github.io/"],
+  "corrections": ["Studierenden-Zielgruppe und Projektcharakter ergänzt", "keine nicht belegte Preisgeldsumme eingetragen"],
+  "confidence": "medium"
+}

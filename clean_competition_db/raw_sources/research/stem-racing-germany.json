@@ -1,0 +1,40 @@
+{
+  "id": "stem-racing-germany",
+  "name": "STEM Racing Germany",
+  "official_url": "https://www.stemracing.de/",
+  "category": "technik",
+  "category_changed": false,
+  "category_note": "Technik/Engineering dominiert, mit Business- und Präsentationsanteilen.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "team",
+    "region": "de",
+    "effort": 3,
+    "audience": ["schueler"],
+    "grade_label": "Schüler:innen ab Sekundarstufe I",
+    "notes": "Teams entwickeln, fertigen, testen und präsentieren Miniatur-Rennwagen."
+  },
+  "team_size": {"min": 3, "max": 6},
+  "prize": {
+    "label": "Meisterschaftstitel, Sachpreise, Netzwerk und internationale Anschlusschance",
+    "types": ["sachpreis", "netzwerk", "reise"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Regionalmeisterschaft", "prize": "Qualifikation und regionale Auszeichnungen"},
+      {"round": "Deutsche Meisterschaft", "prize": "Deutscher Titel, Sachpreise und mögliche internationale Anschlusschance"}
+    ]
+  },
+  "funnel": [
+    {"name": "Team / Konzept", "count": null},
+    {"name": "Design, Fertigung und Test", "count": null},
+    {"name": "Regional- / Deutsche Meisterschaft", "count": null}
+  ],
+  "deadline": {"date": null, "text": "Regionalmeisterschaften und Deutsche Meisterschaft jährlich; Termine je Saison"},
+  "fit_suppress": ["startup", "business_model", "entrepreneurship"],
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "STEM Racing Germany ist ein Teamwettbewerb, bei dem Schüler:innen einen Miniatur-Rennwagen entwickeln und technisch wie organisatorisch präsentieren. Er ist ein starker Match für Hardware, CAD, Prototyping, Teamrollen und Präsentation.",
+  "sources": ["https://www.stemracing.de/"],
+  "corrections": ["neu ergänzt", "Engineering-, Prototyping- und Pitch-Signale ergänzt"],
+  "confidence": "medium"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "icho",
+  "name": "Internationale ChemieOlympiade in Deutschland",
+  "official_url": "https://www.scienceolympiaden.de/icho",
+  "category": "forschung",
+  "category_changed": false,
+  "category_note": "Chemie-Aufgabenwettbewerb und deutscher Auswahlweg zur International Chemistry Olympiad",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "einzel",
+    "region": "international",
+    "effort": 3,
+    "audience": ["schueler"],
+    "grade_label": "ab ca. 14 Jahren bzw. ab Klasse 8; bis 20 Jahre",
+    "notes": "Vier nationale Auswahlrunden; die besten vier bilden das deutsche IChO-Team."
+  },
+  "prize": {
+    "label": "Urkunden, Auswahlseminare, Nationalteam-Reise und internationale Gold-/Silber-/Bronzemedaillen",
+    "types": ["reise", "sachpreis", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "1. Runde", "prize": "Aufgabenrunde; Qualifikation fuer die 2. Runde und Teilnahmebescheinigung/Anerkennung"},
+      {"round": "2. Runde", "prize": "Klausurrunde; Qualifikation fuer Bundesrunde"},
+      {"round": "Bundesrunde", "prize": "Seminar-/Bundesrundenteilnahme, Urkunden und Auswahl fuer Finalrunde"},
+      {"round": "Finalrunde", "prize": "Auswahl der vier Mitglieder des deutschen IChO-Teams"},
+      {"round": "Internationale ChemieOlympiade", "prize": "Internationale Teilnahme mit Gold-, Silber- und Bronzemedaillen; Reise und Netzwerk"}
+    ]
+  },
+  "funnel": [
+    {"name": "1. Runde", "count": null},
+    {"name": "2. Runde", "count": null},
+    {"name": "Bundesrunde", "count": null},
+    {"name": "Finalrunde", "count": null},
+    {"name": "IChO-Team", "count": 4}
+  ],
+  "deadline": {"date": "2026-09-07", "text": "1. Runde zur IChO 2027: 1. April bis 7. September 2026"},
+  "participants_total": null,
+  "participants_final": 4,
+  "blurb": "Die Internationale ChemieOlympiade in Deutschland ist ein vierrundiger Auswahlwettbewerb fuer chemiebegeisterte Schueler:innen. Der Zyklus beginnt mit Aufgaben der ersten Runde und fuehrt ueber Bundes- und Finalrunde zum vierkoepfigen deutschen IChO-Team.",
+  "age_min": 14,
+  "age_max": 20,
+  "facets": {"formate": ["olympiade", "aufgaben"], "kosten": "kostenlos", "praesenz": ["hybrid"]},
+  "sources": [
+    "https://www.scienceolympiaden.de/icho",
+    "https://www.scienceolympiaden.de/icho/icho-internationale-chemie-olympiade/ablauf-des-wettbewerbs"
+  ],
+  "corrections": ["Region auf international gesetzt", "Aufwand auf hoch gesetzt", "IChO-Teamgroesse 4 und Rundenstruktur ergaenzt", "Deadline der 1. Runde 2027 konkretisiert"],
+  "confidence": "high"
+}

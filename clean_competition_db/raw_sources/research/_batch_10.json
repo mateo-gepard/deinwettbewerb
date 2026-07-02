@@ -1,0 +1,145 @@
+[
+ {
+  "id": "energiesparmeister",
+  "name": "Energiesparmeister",
+  "cat": "umwelt",
+  "org": "co2online / Bundespartner",
+  "url": "https://www.energiesparmeister.de/wettbewerb/",
+  "prize": "Anteil an 50.000 € (16 Bundessieger)",
+  "rounds": [
+   "Projektumsetzung & Einreichung",
+   "Experten-Jury (Apr.)",
+   "Preisverleihung BMWK Berlin"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "echt-kuh-l",
+  "name": "Echt kuh-l!",
+  "cat": "umwelt",
+  "org": "Bundesministerium für Landwirtschaft, Ernährung und Heimat",
+  "url": "https://www.echtkuh-l.de/",
+  "prize": "Auszeichnungen im Showroom",
+  "rounds": [
+   "Projekteinreichung",
+   "Showroom-Präsentation"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "be-smart-dont-start",
+  "name": "Be Smart – Don't Start",
+  "cat": "gesellschaft",
+  "org": "IFT-Nord / Länderpartner",
+  "url": "https://www.besmart.info/",
+  "prize": "Sachpreise & Klassenpreise",
+  "rounds": [
+   "Nicht-Raucher-Wettbewerb",
+   "Preisverleihung"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "philosophieolympiade-suedtirol",
+  "name": "Philosophieolympiade Südtirol",
+  "cat": "gesellschaft",
+  "org": "Deutsche Bildungsdirektion Südtirol",
+  "url": "https://deutsche-bildung.provinz.bz.it/de/didaktik-beratung/fd-philosophieolympiade",
+  "prize": "Preise & Landessieger-Titel",
+  "rounds": [
+   "Schulrunde",
+   "Landesfinale Südtirol"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ },
+ {
+  "id": "russisch-wettbewerbe-nrw",
+  "name": "Russisch-Wettbewerbe NRW",
+  "cat": "sprache",
+  "org": "Schulministerium NRW / Fachverbände",
+  "url": "https://www.schulministerium.nrw/russisch-wettbewerbe",
+  "prize": "Urkunden & Sachpreise",
+  "rounds": [
+   "Schulrunde",
+   "Landesfinale NRW"
+  ],
+  "isVariant": true,
+  "variantOf": "bundesolympiade-russisch"
+ },
+ {
+  "id": "philosophiearena-ki-runde",
+  "name": "PhilosophieArena Thematische Runde",
+  "cat": "kunst",
+  "org": "DNWE",
+  "url": "https://dnwe.de/schuelerwettbewerb/",
+  "prize": "Preise & Bundessieger-Titel",
+  "rounds": [
+   "Thematische Aufgabe",
+   "Bundeswettbewerb"
+  ],
+  "isVariant": true,
+  "variantOf": "philosophiearena"
+ },
+ {
+  "id": "young-economic-solutions-case-format",
+  "name": "YES! Case-Format",
+  "cat": "wirtschaft",
+  "org": "YES!",
+  "url": "https://young-economic-solutions.org/",
+  "prize": "Preise & Finalpräsentation",
+  "rounds": [
+   "Fallstudie bearbeiten",
+   "Regionales Finale"
+  ],
+  "isVariant": true,
+  "variantOf": "yes-young-economic-solutions"
+ },
+ {
+  "id": "worldrobotolympiad-future-innovators",
+  "name": "WRO Future Innovators",
+  "cat": "technik",
+  "org": "TECHNIK BEGEISTERT e. V.",
+  "url": "https://www.worldrobotolympiad.de/",
+  "prize": "Trophäen & Weltfinale-Ticket",
+  "rounds": [
+   "Regionale Wettbewerbe",
+   "Deutschlandfinale",
+   "WRO Weltfinale"
+  ],
+  "isVariant": true,
+  "variantOf": "world-robot-olympiad"
+ },
+ {
+  "id": "worldrobotolympiad-robomission",
+  "name": "WRO RoboMission",
+  "cat": "technik",
+  "org": "TECHNIK BEGEISTERT e. V.",
+  "url": "https://www.worldrobotolympiad.de/",
+  "prize": "Trophäen & Weltfinale-Ticket",
+  "rounds": [
+   "Regionale Wettbewerbe",
+   "Deutschlandfinale",
+   "WRO Weltfinale"
+  ],
+  "isVariant": true,
+  "variantOf": "world-robot-olympiad"
+ },
+ {
+  "id": "first-lego-league-explore",
+  "name": "FIRST LEGO League Explore",
+  "cat": "technik",
+  "org": "HANDS on TECHNOLOGY e. V.",
+  "url": "https://www.first-lego-league.org/de/angebote/explore",
+  "prize": "Medaillen & Urkunden",
+  "rounds": [
+   "Forschungsprojekt",
+   "Präsentation"
+  ],
+  "isVariant": false,
+  "variantOf": null
+ }
+]

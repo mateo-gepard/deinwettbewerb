@@ -1,0 +1,58 @@
+{
+  "id": "philosophischer-essay",
+  "name": "Landes- und Bundeswettbewerb Philosophischer Essay",
+  "official_url": "https://www.phil-essay.de/startseite/",
+  "category": "gesellschaft",
+  "category_changed": false,
+  "category_note": "Philosophisch-argumentativer Essaywettbewerb fuer die Oberstufe.",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "einzel",
+    "region": "de",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "Gymnasiale Oberstufe / Sekundarstufe II",
+    "notes": "Einzelessay zu philosophischen Impulsen; die besten 26 werden zur Winterakademie nach Muenster eingeladen."
+  },
+  "prize": {
+    "label": "Urkunden, Winterakademie, Buchpraesente, Philosophie-Magazin, Studienstiftung-Vorschlag und IPO-Reise fuer die zwei Besten",
+    "types": ["sachpreis", "stipendium", "reise", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Essay-Einreichung", "prize": "Alle Teilnehmenden erhalten Teilnahmeurkunden"},
+      {"round": "Winterakademie", "prize": "26 beste Essayschreiber:innen werden zur Philosophischen Winterakademie nach Muenster eingeladen; Freimagazine und Buchpraesente"},
+      {"round": "Top 5", "prize": "Vorschlag zur Aufnahme in die Studienstiftung und einjaehriges kostenloses Abo des Philosophie-Magazins"},
+      {"round": "Top 2 / IPO", "prize": "Fahrt- und Aufenthaltskosten zur Internationalen Philosophie-Olympiade"}
+    ]
+  },
+  "funnel": [
+    {"name": "Essay-Einreichung", "count": null},
+    {"name": "Winterakademie", "count": 26},
+    {"name": "Top 5", "count": 5},
+    {"name": "IPO-Team Deutschland", "count": 2}
+  ],
+  "deadline": {"date": "2026-12-06", "text": "Ausschreibung jeweils in der ersten Septemberhaelfte; regulaerer Einsendeschluss jaehrlich 6. Dezember, 2025/26 abweichend 20. November"},
+  "participants_total": null,
+  "participants_final": 26,
+  "blurb": "Der Philosophische Essay fordert Oberstufenschueler:innen auf, einen argumentativen Essay zu philosophischen Zitaten oder Impulsen zu schreiben. Die besten Essays fuehren zur Winterakademie und koennen bis zur Internationalen Philosophie-Olympiade reichen.",
+  "team_size": {"min": 1, "max": 1},
+  "fit_suppress": ["startup", "business_model", "entrepreneurship", "pitch", "hardware", "sensor", "engineering", "prototype", "prize_geld", "olympiad"],
+  "facets": {
+    "themen": ["gesellschaft", "philosophie", "ethik", "sprache"],
+    "formate": ["aufgaben", "recherche", "essay"],
+    "reifegrad": ["keine_idee", "idee"],
+    "kosten": "kostenlos",
+    "praesenz": ["hybrid"]
+  },
+  "sources": [
+    "https://www.phil-essay.de/startseite/",
+    "https://www.schulministerium.nrw/bundes-und-landeswettbewerb-philosophischer-essay",
+    "https://www.bezreg-muenster.de/themen/bildung-schule-und-sport/wettbewerbe-und-aktivitaeten/landes-und-bundeswettbewerb"
+  ],
+  "corrections": [
+    "Aufwand von niedrig auf mittel gesetzt",
+    "Geldpreis-Signal entfernt; Preise sind ideell/Sach/Studienstiftung/IPO-Reise",
+    "Winterakademie 26, Top 5 und IPO-Team 2 als Funnel ergaenzt"
+  ],
+  "confidence": "high"
+}

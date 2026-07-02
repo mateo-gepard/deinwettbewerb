@@ -1,0 +1,103 @@
+{
+  "id": "sony-world-photography-awards-youth",
+  "name": "Sony World Photography Awards - Youth Competition",
+  "official_url": "https://www.sonyworldphotographyawards.com/youth",
+  "category": "kunst",
+  "category_changed": false,
+  "category_note": "Europaweite/internationale Erweiterung fuer den 300er-Ausbau.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "einzel",
+    "region": "international",
+    "effort": 1,
+    "audience": [
+      "schueler",
+      "junge_erwachsene"
+    ],
+    "grade_label": "Junge Fotograf:innen im Youth-Altersfenster je Ausgabe",
+    "notes": "Aktuelle Teilnahmebedingungen und Fristen immer auf der offiziellen Seite pruefen."
+  },
+  "prize": {
+    "label": "Awards, Anerkennung und Netzwerk je Ausgabe",
+    "types": [
+      "sachpreis",
+      "netzwerk"
+    ],
+    "total_value_eur": null,
+    "per_round": [
+      {
+        "round": "Registrierung",
+        "prize": "Awards, Anerkennung und Netzwerk je Ausgabe"
+      },
+      {
+        "round": "Projektarbeit/Einreichung",
+        "prize": "Awards, Anerkennung und Netzwerk je Ausgabe"
+      },
+      {
+        "round": "Jury/Awards",
+        "prize": "Awards, Anerkennung und Netzwerk je Ausgabe"
+      }
+    ]
+  },
+  "funnel": [
+    {
+      "name": "Registrierung",
+      "count": null
+    },
+    {
+      "name": "Projektarbeit/Einreichung",
+      "count": null
+    },
+    {
+      "name": "Jury/Awards",
+      "count": null
+    }
+  ],
+  "deadline": {
+    "date": null,
+    "text": "Ausschreibung/Frist je Ausgabe; aktuelle offizielle Seite pruefen"
+  },
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Internationaler Fotowettbewerb für junge Fotograf:innen.",
+  "team_size": {
+    "min": 1,
+    "max": 1
+  },
+  "facets": {
+    "themen": [
+      "fotografie",
+      "kunst",
+      "storytelling"
+    ],
+    "formate": [
+      "foto",
+      "einreichung",
+      "online"
+    ],
+    "reifegrad": [
+      "idee",
+      "konzept",
+      "prototyp"
+    ],
+    "kosten": "unbekannt",
+    "praesenz": [
+      "online",
+      "hybrid"
+    ],
+    "regionScope": "international",
+    "teamGroesse": {
+      "min": 1,
+      "max": 1
+    }
+  },
+  "fit_suppress": [],
+  "sources": [
+    "https://www.sonyworldphotographyawards.com/youth"
+  ],
+  "corrections": [
+    "Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe",
+    "Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+  ],
+  "confidence": "medium"
+}

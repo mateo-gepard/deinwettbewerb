@@ -1,0 +1,4331 @@
+[
+  {
+    "akronym": "Junior.ING",
+    "deadline_einreichung": "Einreichung je nach Bundesland; Bundesfinale meist im Juni",
+    "domaenen": [
+      "ingenieurwesen"
+    ],
+    "id": "junior-ing",
+    "name": "Junior.ING Schülerwettbewerb",
+    "quelle": [
+      "https://www.junioring.ingenieure.de/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "Bundesingenieurkammer und Ingenieurkammern der Länder",
+    "typ": "projekt",
+    "url": "https://www.junioring.ingenieure.de/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "PiA",
+    "deadline_einreichung": "1. bis 24. Dezember",
+    "domaenen": [
+      "physik"
+    ],
+    "id": "physik-im-advent",
+    "name": "Physik im Advent",
+    "quelle": [
+      "https://www.physik-im-advent.de/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Deutsche Physikalische Gesellschaft",
+    "typ": "aufgabe",
+    "url": "https://www.physik-im-advent.de/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "KiA",
+    "deadline_einreichung": "1. bis 24. Dezember",
+    "domaenen": [
+      "informatik",
+      "mathematik"
+    ],
+    "id": "krypto-im-advent",
+    "name": "Krypto im Advent",
+    "quelle": [
+      "https://www.krypto-im-advent.de/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "Pädagogische Hochschule Karlsruhe / Karlsruher Institut für Technologie",
+    "typ": "aufgabe",
+    "url": "https://www.krypto-im-advent.de/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Bolyai Mathe",
+    "deadline_einreichung": "Wettbewerbstag Mitte Januar; Anmeldung davor",
+    "domaenen": [
+      "mathematik"
+    ],
+    "id": "bolyai-teamwettbewerb-mathematik",
+    "name": "Bolyai-Teamwettbewerb Mathematik",
+    "quelle": [
+      "https://www.bolyaiteam.de/mathe/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Bolyai-Teamwettbewerb Deutschland",
+    "typ": "aufgabe",
+    "url": "https://www.bolyaiteam.de/mathe/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Mathe-Nacht",
+    "deadline_einreichung": "Wettbewerbsnacht im November",
+    "domaenen": [
+      "mathematik"
+    ],
+    "id": "lange-nacht-der-mathematik",
+    "name": "Lange Nacht der Mathematik",
+    "quelle": [
+      "https://www.mathenacht.de/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Lange Nacht der Mathematik e. V.",
+    "typ": "aufgabe",
+    "url": "https://www.mathenacht.de/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "DNO",
+    "deadline_einreichung": "Regionalrunden im März",
+    "domaenen": [
+      "biologie"
+    ],
+    "id": "deutsche-neurowissenschaften-olympiade",
+    "name": "Deutsche Neurowissenschaften-Olympiade",
+    "quelle": [
+      "https://neurowissenschaften-olympiade.de/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Deutsche Neurowissenschaften-Olympiade e. V.",
+    "typ": "aufgabe",
+    "url": "https://neurowissenschaften-olympiade.de/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "IOAA Germany",
+    "deadline_einreichung": "Erste Runde meist Anfang Februar",
+    "domaenen": [
+      "physik",
+      "geowissenschaften"
+    ],
+    "id": "astronomie-olympiade-deutschland",
+    "name": "Deutsche Auswahl zur International Olympiad on Astronomy and Astrophysics",
+    "quelle": [
+      "https://www.ioaa-germany.de/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Astronomie-Olympiade Deutschland",
+    "typ": "aufgabe",
+    "url": "https://www.ioaa-germany.de/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "HEUREKA! MuN",
+    "deadline_einreichung": "Wettbewerbszeitraum Herbst",
+    "domaenen": [
+      "biologie",
+      "physik",
+      "chemie"
+    ],
+    "id": "heureka-mensch-und-natur",
+    "name": "HEUREKA! Mensch und Natur",
+    "quelle": [
+      "https://www.heureka-wettbewerb.de/mensch-und-natur/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "HEUREKA-Wettbewerbe",
+    "typ": "aufgabe",
+    "url": "https://www.heureka-wettbewerb.de/mensch-und-natur/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "HEUREKA! WK",
+    "deadline_einreichung": "Wettbewerbszeitraum Frühjahr",
+    "domaenen": [
+      "geistes_sozialwiss",
+      "geschichte"
+    ],
+    "id": "heureka-weltkunde",
+    "name": "HEUREKA! Weltkunde",
+    "quelle": [
+      "https://www.heureka-wettbewerb.de/weltkunde/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "HEUREKA-Wettbewerbe",
+    "typ": "aufgabe",
+    "url": "https://www.heureka-wettbewerb.de/weltkunde/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "fair@school",
+    "deadline_einreichung": "Einreichung bis Mitte Januar",
+    "domaenen": [
+      "geistes_sozialwiss"
+    ],
+    "id": "fair-at-school",
+    "name": "fair@school",
+    "quelle": [
+      "https://www.fair-at-school.de/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Cornelsen Verlag und ZEIT für die Schule",
+    "typ": "projekt",
+    "url": "https://www.fair-at-school.de/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "myDigitalWorld",
+    "deadline_einreichung": "Einreichung meist bis April",
+    "domaenen": [
+      "informatik",
+      "geistes_sozialwiss"
+    ],
+    "id": "mydigitalworld",
+    "name": "myDigitalWorld",
+    "quelle": [
+      "https://www.mydigitalworld.org/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "Deutschland sicher im Netz e. V.",
+    "typ": "projekt",
+    "url": "https://www.mydigitalworld.org/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "MoG",
+    "deadline_einreichung": "Hauptwettbewerb im März",
+    "domaenen": [
+      "mathematik",
+      "sprachen"
+    ],
+    "id": "mathematik-ohne-grenzen",
+    "name": "Mathematik ohne Grenzen",
+    "quelle": [
+      "https://bildung.rlp.de/lw-mog/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Verein zur Förderung des Wettbewerbs Mathematik ohne Grenzen e. V. und Landeskoordinationen",
+    "typ": "aufgabe",
+    "url": "https://bildung.rlp.de/lw-mog/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Náboj",
+    "deadline_einreichung": "Anmeldung meist bis März",
+    "domaenen": [
+      "mathematik"
+    ],
+    "id": "naboj-mathematik",
+    "name": "Náboj Mathematik",
+    "quelle": [
+      "https://math.naboj.org/de/de/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Náboj IT Team und lokale Universitätsstandorte",
+    "typ": "aufgabe",
+    "url": "https://math.naboj.org/de/de/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "ARW",
+    "deadline_einreichung": "erste Stufe ab Dezember",
+    "domaenen": [
+      "mathematik"
+    ],
+    "id": "adam-ries-wettbewerb",
+    "name": "Adam-Ries-Wettbewerb",
+    "quelle": [
+      "https://www.adam-ries-bund.de/wettbewerb/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Welterbe Montanregion Erzgebirge e. V. / Adam-Ries-Bund e. V.",
+    "typ": "aufgabe",
+    "url": "https://www.adam-ries-bund.de/wettbewerb/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "LWMB",
+    "deadline_einreichung": "1. Runde meist bis November",
+    "domaenen": [
+      "mathematik"
+    ],
+    "id": "landeswettbewerb-mathematik-bayern",
+    "name": "Landeswettbewerb Mathematik Bayern",
+    "quelle": [
+      "https://lwmb.de/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Bayerisches Staatsministerium für Unterricht und Kultus",
+    "typ": "aufgabe",
+    "url": "https://lwmb.de/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "LWM BW",
+    "deadline_einreichung": "1. Runde startet zum Schuljahresbeginn",
+    "domaenen": [
+      "mathematik"
+    ],
+    "id": "landeswettbewerb-mathematik-baden-wuerttemberg",
+    "name": "Landeswettbewerb Mathematik Baden-Württemberg",
+    "quelle": [
+      "https://www.landeswettbewerb-mathematik.de/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Ministerium für Kultus, Jugend und Sport Baden-Württemberg",
+    "typ": "aufgabe",
+    "url": "https://www.landeswettbewerb-mathematik.de/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "CSCG",
+    "deadline_einreichung": "Online-Qualifikation März bis Mai",
+    "domaenen": [
+      "informatik"
+    ],
+    "id": "cyber-security-challenge-germany",
+    "name": "Cyber Security Challenge Germany",
+    "quelle": [
+      "https://cscg.de/teilnehmen/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "NFITS e. V.",
+    "typ": "aufgabe",
+    "url": "https://cscg.de/teilnehmen/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler",
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "InformatiCup",
+    "deadline_einreichung": "Projektphase und Finale jährlich",
+    "domaenen": [
+      "informatik"
+    ],
+    "id": "informaticup",
+    "name": "GI InformatiCup",
+    "quelle": [
+      "https://informaticup.github.io/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Gesellschaft für Informatik e. V.",
+    "typ": "projekt",
+    "url": "https://informaticup.github.io/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Bundespreis Ecodesign",
+    "deadline_einreichung": "Bewerbung bis 2. April 2026",
+    "domaenen": [
+      "umwelt",
+      "kunst_musik",
+      "ingenieurwesen"
+    ],
+    "id": "bundespreis-ecodesign-nachwuchs",
+    "name": "Bundespreis Ecodesign - Nachwuchs",
+    "quelle": [
+      "https://www.bundespreis-ecodesign.de/de/wettbewerb/ausschreibung"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "Bundesumweltministerium, Umweltbundesamt und Internationales Design Zentrum Berlin",
+    "typ": "projekt",
+    "url": "https://www.bundespreis-ecodesign.de/de/wettbewerb/ausschreibung",
+    "verifikation": "verifiziert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Begegnung mit Osteuropa",
+    "deadline_einreichung": "Einsendeschluss 31. Januar 2027",
+    "domaenen": [
+      "geistes_sozialwiss",
+      "geschichte",
+      "kunst_musik",
+      "sprachen"
+    ],
+    "id": "begegnung-mit-osteuropa",
+    "name": "Schülerwettbewerb Begegnung mit Osteuropa",
+    "quelle": [
+      "https://www.bezreg-muenster.de/themen/bildung-schule-und-sport/wettbewerbe-und-aktivitaeten/nrw-europawettbewerbe/osteuropa"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "Land Nordrhein-Westfalen / Bezirksregierung Münster",
+    "typ": "projekt",
+    "url": "https://www.bezreg-muenster.de/themen/bildung-schule-und-sport/wettbewerbe-und-aktivitaeten/nrw-europawettbewerbe/osteuropa",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Jugend komponiert",
+    "deadline_einreichung": "Einreichung jährlich; Auswahl für Werkstätten",
+    "domaenen": [
+      "kunst_musik"
+    ],
+    "id": "jugend-komponiert",
+    "name": "Bundeswettbewerb Jugend komponiert",
+    "quelle": [
+      "https://www.jugend-komponiert.org/jugend-komponiert/bundeswettbewerb-jugend-komponiert"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Jeunesses Musicales Deutschland",
+    "typ": "projekt",
+    "url": "https://www.jugend-komponiert.org/jugend-komponiert/bundeswettbewerb-jugend-komponiert",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler",
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Jugend jazzt",
+    "deadline_einreichung": "Landesqualifikation; Bundesbegegnung im Mai",
+    "domaenen": [
+      "kunst_musik"
+    ],
+    "id": "jugend-jazzt",
+    "name": "Jugend jazzt",
+    "quelle": [
+      "https://www.jugendjazzt.eu/"
+    ],
+    "rhythmus": "zweijaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Deutscher Musikrat und Landesmusikräte",
+    "typ": "hybrid",
+    "url": "https://www.jugendjazzt.eu/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler",
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "JUGEND TANZT",
+    "deadline_einreichung": "Landeswettbewerbe; Bundeswettbewerb im Mai",
+    "domaenen": [
+      "kunst_musik"
+    ],
+    "id": "jugend-tanzt",
+    "name": "JUGEND TANZT",
+    "quelle": [
+      "https://deutscherbundesverbandtanz.de/wettbewerbe/bundeswettbewerb"
+    ],
+    "rhythmus": "zweijaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Deutscher Bundesverband Tanz e. V.",
+    "typ": "hybrid",
+    "url": "https://deutscherbundesverbandtanz.de/wettbewerbe/bundeswettbewerb",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler",
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "BW Gesang",
+    "deadline_einreichung": "Anmeldung 1. Juli bis 1. Oktober 2026",
+    "domaenen": [
+      "kunst_musik"
+    ],
+    "id": "bundeswettbewerb-gesang",
+    "name": "Bundeswettbewerb Gesang Berlin",
+    "quelle": [
+      "https://www.bwgesang.de/ook/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Bundeswettbewerb Gesang Berlin e. V.",
+    "typ": "hybrid",
+    "url": "https://www.bwgesang.de/ook/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "junge_erwachsene",
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "bio-logisch!",
+    "deadline_einreichung": "Einsendeschluss 22. Juli 2026",
+    "domaenen": [
+      "biologie"
+    ],
+    "id": "bio-logisch-nrw",
+    "name": "bio-logisch!",
+    "quelle": [
+      "https://www.bio-logisch-nrw.de/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Ministerium für Schule und Bildung des Landes Nordrhein-Westfalen",
+    "typ": "aufgabe",
+    "url": "https://www.bio-logisch-nrw.de/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Chem-pions",
+    "deadline_einreichung": "jährliche Aufgabenrunde; Einsendeschluss je Runde",
+    "domaenen": [
+      "chemie"
+    ],
+    "id": "chem-pions-nrw",
+    "name": "Chem-pions",
+    "quelle": [
+      "https://www.schulministerium.nrw/chem-pions"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Ministerium für Schule und Bildung des Landes Nordrhein-Westfalen",
+    "typ": "aufgabe",
+    "url": "https://www.schulministerium.nrw/chem-pions",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Experimente antworten",
+    "deadline_einreichung": "drei Experimentierrunden pro Schuljahr",
+    "domaenen": [
+      "physik",
+      "chemie",
+      "biologie"
+    ],
+    "id": "experimente-antworten",
+    "name": "Experimente antworten",
+    "quelle": [
+      "https://www.km.bayern.de/experimente-antworten"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Bayerisches Staatsministerium für Unterricht und Kultus",
+    "typ": "aufgabe",
+    "url": "https://www.km.bayern.de/experimente-antworten",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "NATEX",
+    "deadline_einreichung": "zwei Aufgabenrunden pro Schuljahr",
+    "domaenen": [
+      "physik",
+      "chemie",
+      "biologie"
+    ],
+    "id": "natex-hamburg",
+    "name": "NATEX",
+    "quelle": [
+      "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-schule-und-berufsbildung/themen/mint/natex"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Behörde für Schule und Berufsbildung Hamburg",
+    "typ": "aufgabe",
+    "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-schule-und-berufsbildung/themen/mint/natex",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "STEM Racing",
+    "deadline_einreichung": "Regionalmeisterschaften und Deutsche Meisterschaft jährlich",
+    "domaenen": [
+      "ingenieurwesen",
+      "informatik",
+      "wirtschaft"
+    ],
+    "id": "stem-racing-germany",
+    "name": "STEM Racing Germany",
+    "quelle": [
+      "https://www.stemracing.de/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Formel 1 in der Schule gGmbH / STEM Racing Germany",
+    "typ": "projekt",
+    "url": "https://www.stemracing.de/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "exciting physics",
+    "deadline_einreichung": "Anmeldung je Wettbewerbsjahr im Sommer",
+    "domaenen": [
+      "physik",
+      "ingenieurwesen"
+    ],
+    "id": "exciting-physics",
+    "name": "exciting physics",
+    "quelle": [
+      "https://www.dpg-physik.de/aktivitaeten-und-programme/wettbewerbe/wettbewerb-ep"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Deutsche Physikalische Gesellschaft e. V.",
+    "typ": "projekt",
+    "url": "https://www.dpg-physik.de/aktivitaeten-und-programme/wettbewerbe/wettbewerb-ep",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "W³",
+    "deadline_einreichung": "Schuljahr 2026/2027; Finale im Frühjahr",
+    "domaenen": [
+      "wirtschaft"
+    ],
+    "id": "wirtschaftswissen-im-wettbewerb",
+    "name": "Wirtschaftswissen im Wettbewerb",
+    "quelle": [
+      "https://wjd.de/projekte/wirtschaftswissen-im-wettbewerb/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Wirtschaftsjunioren Deutschland",
+    "typ": "aufgabe",
+    "url": "https://wjd.de/projekte/wirtschaftswissen-im-wettbewerb/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Jugend und Wirtschaft",
+    "deadline_einreichung": "Bewerbungsfrist meist Ende Mai",
+    "domaenen": [
+      "wirtschaft",
+      "sprachen",
+      "geistes_sozialwiss"
+    ],
+    "id": "jugend-und-wirtschaft",
+    "name": "Jugend und Wirtschaft",
+    "quelle": [
+      "https://www.jugendundwirtschaft.de/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Frankfurter Allgemeine Zeitung und Bundesverband deutscher Banken",
+    "typ": "projekt",
+    "url": "https://www.jugendundwirtschaft.de/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "DIGIGREEN",
+    "deadline_einreichung": "Projektphase jährlich; Finale im Frühjahr",
+    "domaenen": [
+      "umwelt",
+      "informatik",
+      "geistes_sozialwiss"
+    ],
+    "id": "digigreen-schuelerwettbewerb",
+    "name": "DIGIGREEN",
+    "quelle": [
+      "https://www.nrwbank.de/de/corporate/engagement/digigreen/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "NRW.BANK und Partner",
+    "typ": "projekt",
+    "url": "https://www.nrwbank.de/de/corporate/engagement/digigreen/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Bertini-Preis",
+    "deadline_einreichung": "Bewerbung bis 27. November 2026",
+    "domaenen": [
+      "geistes_sozialwiss",
+      "geschichte",
+      "kunst_musik"
+    ],
+    "id": "bertini-preis",
+    "name": "Bertini-Preis",
+    "quelle": [
+      "https://bertini-preis.hamburg/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "Bertini-Preis e. V.",
+    "typ": "projekt",
+    "url": "https://bertini-preis.hamburg/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Jugenddemokratiepreis",
+    "deadline_einreichung": "Bewerbung bis 22. Februar 2026",
+    "domaenen": [
+      "geistes_sozialwiss"
+    ],
+    "id": "jugenddemokratiepreis",
+    "name": "Jugenddemokratiepreis",
+    "quelle": [
+      "https://www.bpb.de/veranstaltungen/reihen/jugenddemokratiepreis/574622/jugenddemokratiepreis-2026/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Bundeszentrale für politische Bildung",
+    "typ": "projekt",
+    "url": "https://www.bpb.de/veranstaltungen/reihen/jugenddemokratiepreis/574622/jugenddemokratiepreis-2026/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler",
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Gelbe Hand",
+    "deadline_einreichung": "Einsendeschluss 4. Januar 2026",
+    "domaenen": [
+      "geistes_sozialwiss",
+      "kunst_musik"
+    ],
+    "id": "gelbe-hand-wettbewerb",
+    "name": "Gelbe Hand Wettbewerb",
+    "quelle": [
+      "https://www.gelbehand.de/wettbewerb/wettbewerb-aktuell"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "Mach meinen Kumpel nicht an! - für Gleichbehandlung, gegen Rassismus e. V.",
+    "typ": "projekt",
+    "url": "https://www.gelbehand.de/wettbewerb/wettbewerb-aktuell",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler",
+      "azubi",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Otto-Wels-Preis",
+    "deadline_einreichung": "Bewerbung jährlich im Winter",
+    "domaenen": [
+      "geistes_sozialwiss",
+      "geschichte",
+      "kunst_musik"
+    ],
+    "id": "otto-wels-preis",
+    "name": "Otto-Wels-Preis für Demokratie",
+    "quelle": [
+      "https://www.spdfraktion.de/ottowelspreis"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "SPD-Bundestagsfraktion",
+    "typ": "projekt",
+    "url": "https://www.spdfraktion.de/ottowelspreis",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Demokratie in 60 Sekunden",
+    "deadline_einreichung": "Einreichung bis 30. Juni 2026",
+    "domaenen": [
+      "geistes_sozialwiss",
+      "kunst_musik"
+    ],
+    "id": "demokratie-in-60-sekunden",
+    "name": "Demokratie in 60 Sekunden",
+    "quelle": [
+      "https://www.deutsche-gesellschaft-ev.de/veranstaltungen/wettbewerbe/2120-2026-demokratie-in-60-sek.html"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "Deutsche Gesellschaft e. V.",
+    "typ": "projekt",
+    "url": "https://www.deutsche-gesellschaft-ev.de/veranstaltungen/wettbewerbe/2120-2026-demokratie-in-60-sek.html",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler",
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Berliner Schülerwettbewerb",
+    "deadline_einreichung": "Einsendeschluss meist im Mai",
+    "domaenen": [
+      "geistes_sozialwiss",
+      "geschichte",
+      "kunst_musik"
+    ],
+    "id": "berliner-schuelerwettbewerb-politisch-historische-bildung",
+    "name": "Berliner Schülerwettbewerb zur politischen und historischen Bildung",
+    "quelle": [
+      "https://willy-brandt-haus.de/berliner-schuelerwettbewerb/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "Willy-Brandt-Haus / SPD Berlin",
+    "typ": "projekt",
+    "url": "https://willy-brandt-haus.de/berliner-schuelerwettbewerb/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Jugend-Engagement-Wettbewerb",
+    "deadline_einreichung": "Bewerbungsphase jährlich bis Herbst",
+    "domaenen": [
+      "geistes_sozialwiss",
+      "umwelt",
+      "kunst_musik"
+    ],
+    "id": "jugend-engagement-wettbewerb-rlp",
+    "name": "Jugend-Engagement-Wettbewerb Rheinland-Pfalz",
+    "quelle": [
+      "https://wir-tun-was.rlp.de/foerdermoeglichkeiten/jugend-engagement-wettbewerb"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "Staatskanzlei Rheinland-Pfalz",
+    "typ": "projekt",
+    "url": "https://wir-tun-was.rlp.de/foerdermoeglichkeiten/jugend-engagement-wettbewerb",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Berliner Klima Schulen",
+    "deadline_einreichung": "Bewerbungsphase 2026 in Vorbereitung",
+    "domaenen": [
+      "umwelt",
+      "geistes_sozialwiss"
+    ],
+    "id": "berliner-klima-schulen",
+    "name": "Berliner Klima Schulen",
+    "quelle": [
+      "https://www.gasag-gruppe.de/engagement/bildung-umwelt/berliner-klimaschulen/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Berliner Senatsverwaltung, GASAG und Partner",
+    "typ": "projekt",
+    "url": "https://www.gasag-gruppe.de/engagement/bildung-umwelt/berliner-klimaschulen/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Zwischen(t)räume",
+    "deadline_einreichung": "Abgabe 19. Januar 2026",
+    "domaenen": [
+      "kunst_musik",
+      "ingenieurwesen",
+      "geistes_sozialwiss"
+    ],
+    "id": "zwischentraeume-architekturwettbewerb",
+    "name": "Schülerwettbewerb Zwischen(t)räume",
+    "quelle": [
+      "https://www.ak-berlin.de/baukultur/architektur-und-schule/schuelerwettbewerb-zwischentraeume/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Architektenkammer Berlin und Partner",
+    "typ": "projekt",
+    "url": "https://www.ak-berlin.de/baukultur/architektur-und-schule/schuelerwettbewerb-zwischentraeume/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Das Demokratier",
+    "deadline_einreichung": "Einreichung bis 23. Januar 2026",
+    "domaenen": [
+      "geistes_sozialwiss",
+      "kunst_musik"
+    ],
+    "id": "das-demokratier",
+    "name": "Das Demokratier",
+    "quelle": [
+      "https://das-demokratier.org/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Stadt Frankfurt am Main und Partner",
+    "typ": "projekt",
+    "url": "https://das-demokratier.org/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Demokratie-Clip Aachen",
+    "deadline_einreichung": "Clip-Abgabe bis 1. Mai 2026",
+    "domaenen": [
+      "geistes_sozialwiss",
+      "kunst_musik"
+    ],
+    "id": "demokratie-clip-wettbewerb-aachen",
+    "name": "Wettbewerb zum Thema Demokratie",
+    "quelle": [
+      "https://buergerstiftung-aachen.de/wettbewerb-zum-thema-demokratie-fuer-schuelerinnen/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "Bürgerstiftung Lebensraum Aachen",
+    "typ": "projekt",
+    "url": "https://buergerstiftung-aachen.de/wettbewerb-zum-thema-demokratie-fuer-schuelerinnen/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Hans Riegel-Fachpreise",
+    "deadline_einreichung": "Einreichungsfristen je Partneruniversität",
+    "domaenen": [
+      "mathematik",
+      "informatik",
+      "physik",
+      "chemie",
+      "biologie",
+      "geowissenschaften"
+    ],
+    "id": "dr-hans-riegel-fachpreise",
+    "name": "Dr. Hans Riegel-Fachpreise",
+    "quelle": [
+      "https://www.hans-riegel-fachpreise.com/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Dr. Hans Riegel-Stiftung und Partneruniversitäten",
+    "typ": "projekt",
+    "url": "https://www.hans-riegel-fachpreise.com/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "FTC",
+    "deadline_einreichung": "Saison und Qualifikation jährlich",
+    "domaenen": [
+      "robotik",
+      "informatik",
+      "ingenieurwesen"
+    ],
+    "id": "first-tech-challenge",
+    "name": "FIRST Tech Challenge",
+    "quelle": [
+      "https://www.firstinspires.org/robotics/ftc"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "FIRST und regionale Partner",
+    "typ": "projekt",
+    "url": "https://www.firstinspires.org/robotics/ftc",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "FSG",
+    "deadline_einreichung": "Registrierung und Event jährlich",
+    "domaenen": [
+      "ingenieurwesen",
+      "informatik",
+      "wirtschaft"
+    ],
+    "id": "formula-student-germany",
+    "name": "Formula Student Germany",
+    "quelle": [
+      "https://www.formulastudent.de/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Formula Student Germany e. V.",
+    "typ": "projekt",
+    "url": "https://www.formulastudent.de/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Förderpreis Stahlbau",
+    "deadline_einreichung": "Einreichungsfrist je Auslobung",
+    "domaenen": [
+      "ingenieurwesen",
+      "kunst_musik"
+    ],
+    "id": "foerderpreis-deutscher-stahlbau",
+    "name": "Förderpreis des Deutschen Stahlbaus",
+    "quelle": [
+      "https://bauforumstahl.de/wettbewerbe/nachwuchs/"
+    ],
+    "rhythmus": "zweijaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "bauforumstahl e. V.",
+    "typ": "projekt",
+    "url": "https://bauforumstahl.de/wettbewerbe/nachwuchs/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "BDB Förderpreis",
+    "deadline_einreichung": "Einreichung bis 31. Juli 2026",
+    "domaenen": [
+      "ingenieurwesen",
+      "kunst_musik",
+      "geistes_sozialwiss"
+    ],
+    "id": "bdb-studentinnen-foerderpreis",
+    "name": "BDB Student:innen-Förderpreis",
+    "quelle": [
+      "https://www.baumeister-online.de/aktivitaeten/wettbewerbe/studentinnen-foerderpreis/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "Bund Deutscher Baumeister, Architekten und Ingenieure e. V.",
+    "typ": "projekt",
+    "url": "https://www.baumeister-online.de/aktivitaeten/wettbewerbe/studentinnen-foerderpreis/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Hessen SolarCup",
+    "deadline_einreichung": "Anmeldung und Rennen jährlich im Sommer",
+    "domaenen": [
+      "ingenieurwesen",
+      "umwelt"
+    ],
+    "id": "hessen-solarcup",
+    "name": "Hessen SolarCup",
+    "quelle": [
+      "https://www.uni-kassel.de/eecs/solarcup/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Universität Kassel und Partner",
+    "typ": "projekt",
+    "url": "https://www.uni-kassel.de/eecs/solarcup/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Swift Student Challenge",
+    "deadline_einreichung": "Einreichungsfenster jährlich",
+    "domaenen": [
+      "informatik"
+    ],
+    "id": "apple-swift-student-challenge",
+    "name": "Swift Student Challenge",
+    "quelle": [
+      "https://developer.apple.com/swift-student-challenge/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Apple",
+    "typ": "projekt",
+    "url": "https://developer.apple.com/swift-student-challenge/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler",
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "GCPC",
+    "deadline_einreichung": "Contest jährlich im Sommer",
+    "domaenen": [
+      "informatik",
+      "mathematik"
+    ],
+    "id": "gcpc",
+    "name": "German Collegiate Programming Contest",
+    "quelle": [
+      "https://gcpc.nwerc.eu/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "ICPC-Community / German Collegiate Programming Contest",
+    "typ": "aufgabe",
+    "url": "https://gcpc.nwerc.eu/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Codeavour",
+    "deadline_einreichung": "internationale Saison jährlich",
+    "domaenen": [
+      "informatik",
+      "ki",
+      "robotik"
+    ],
+    "id": "codeavour",
+    "name": "Codeavour",
+    "quelle": [
+      "https://codeavour.org/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "STEMpedia / Codeavour",
+    "typ": "projekt",
+    "url": "https://codeavour.org/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Mathematik-Wettbewerb Hessen",
+    "deadline_einreichung": "1. Runde jährlich im Dezember",
+    "domaenen": [
+      "mathematik"
+    ],
+    "id": "mathematik-wettbewerb-hessen",
+    "name": "Mathematik-Wettbewerb des Landes Hessen",
+    "quelle": [
+      "https://mathematik-wettbewerb.bildung.hessen.de/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Hessisches Ministerium für Kultus, Bildung und Chancen",
+    "typ": "aufgabe",
+    "url": "https://mathematik-wettbewerb.bildung.hessen.de/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Mathe Grundschule NRW",
+    "deadline_einreichung": "Schulrunde jährlich im Herbst",
+    "domaenen": [
+      "mathematik"
+    ],
+    "id": "mathematikwettbewerb-grundschulen-nrw",
+    "name": "Landesweiter Mathematikwettbewerb für Grundschulen in NRW",
+    "quelle": [
+      "https://www.schulministerium.nrw/mathematikwettbewerb-grundschulen"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Ministerium für Schule und Bildung des Landes Nordrhein-Westfalen",
+    "typ": "aufgabe",
+    "url": "https://www.schulministerium.nrw/mathematikwettbewerb-grundschulen",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "THEO",
+    "deadline_einreichung": "Einsendeschluss jährlich im Winter",
+    "domaenen": [
+      "sprachen",
+      "kunst_musik"
+    ],
+    "id": "theo-schreibwettbewerb",
+    "name": "THEO - Berlin-Brandenburgischer Preis für Junge Literatur",
+    "quelle": [
+      "https://www.theo-schreibwettbewerb.de/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "wortbau e. V. und Partner",
+    "typ": "projekt",
+    "url": "https://www.theo-schreibwettbewerb.de/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "lyrix",
+    "deadline_einreichung": "Monatliche Themen; Jahresauswahl",
+    "domaenen": [
+      "sprachen",
+      "kunst_musik"
+    ],
+    "id": "bundeswettbewerb-lyrix",
+    "name": "Bundeswettbewerb lyrix",
+    "quelle": [
+      "https://www.bundeswettbewerb-lyrix.de/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Deutschlandfunk und Deutscher Philologenverband",
+    "typ": "projekt",
+    "url": "https://www.bundeswettbewerb-lyrix.de/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "PDLA",
+    "deadline_einreichung": "Schuljahr und Bundesjury jährlich",
+    "domaenen": [
+      "sprachen"
+    ],
+    "id": "prix-des-lyceens-allemands",
+    "name": "Prix des lycéens allemands",
+    "quelle": [
+      "https://prixdeslyceens.institutfrancais.de/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Institut français Deutschland und Partner",
+    "typ": "hybrid",
+    "url": "https://prixdeslyceens.institutfrancais.de/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "LWD",
+    "deadline_einreichung": "Einsendeschluss jährlich im Winter",
+    "domaenen": [
+      "sprachen"
+    ],
+    "id": "landeswettbewerb-deutsche-sprache-literatur-bw",
+    "name": "Landeswettbewerb Deutsche Sprache und Literatur Baden-Württemberg",
+    "quelle": [
+      "https://www.landeswettbewerb-deutsche-sprache.de/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Ministerium für Kultus, Jugend und Sport Baden-Württemberg",
+    "typ": "projekt",
+    "url": "https://www.landeswettbewerb-deutsche-sprache.de/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Umbruchszeiten",
+    "deadline_einreichung": "Einreichungsfrist je Wettbewerbsrunde",
+    "domaenen": [
+      "geschichte",
+      "geistes_sozialwiss",
+      "kunst_musik"
+    ],
+    "id": "umbruchszeiten",
+    "name": "Umbruchszeiten. Deutschland im Wandel seit der Einheit",
+    "quelle": [
+      "https://umbruchszeiten.de/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Bundesstiftung zur Aufarbeitung der SED-Diktatur und Beauftragter der Bundesregierung für Ostdeutschland",
+    "typ": "projekt",
+    "url": "https://umbruchszeiten.de/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Schülerwettbewerb Landtag BW",
+    "deadline_einreichung": "Einsendeschluss jährlich im November",
+    "domaenen": [
+      "geistes_sozialwiss",
+      "geschichte",
+      "kunst_musik"
+    ],
+    "id": "schuelerwettbewerb-landtag-bw",
+    "name": "Schülerwettbewerb des Landtags von Baden-Württemberg",
+    "quelle": [
+      "https://www.schuelerwettbewerb-bw.de/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "Landtag von Baden-Württemberg",
+    "typ": "projekt",
+    "url": "https://www.schuelerwettbewerb-bw.de/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Margot Friedländer Preis",
+    "deadline_einreichung": "Bewerbungsphase jährlich",
+    "domaenen": [
+      "geistes_sozialwiss",
+      "geschichte",
+      "kunst_musik"
+    ],
+    "id": "margot-friedlaender-preis",
+    "name": "Margot Friedländer Preis",
+    "quelle": [
+      "https://www.margot-friedlaender-preis.de/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Schwarzkopf-Stiftung Junges Europa",
+    "typ": "projekt",
+    "url": "https://www.margot-friedlaender-preis.de/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "schueler",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "IEO",
+    "deadline_einreichung": "nationale Qualifikation und internationale Olympiade jährlich",
+    "domaenen": [
+      "wirtschaft",
+      "mathematik"
+    ],
+    "id": "international-economics-olympiad",
+    "name": "International Economics Olympiad",
+    "quelle": [
+      "https://ieo-official.org/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "International Economics Olympiad",
+    "typ": "aufgabe",
+    "url": "https://ieo-official.org/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "EUCYS",
+    "deadline_einreichung": "nationale Auswahl und EU-Finale jährlich",
+    "domaenen": [
+      "interdisziplinaer",
+      "physik",
+      "chemie",
+      "biologie",
+      "informatik",
+      "ingenieurwesen"
+    ],
+    "id": "eucys",
+    "name": "European Union Contest for Young Scientists",
+    "quelle": [
+      "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/eucys_en"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "Europäische Kommission",
+    "typ": "projekt",
+    "url": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/eucys_en",
+    "verifikation": "verifiziert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "schueler",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "WSC",
+    "deadline_einreichung": "Regionalrunden und globale Runden jährlich",
+    "domaenen": [
+      "geistes_sozialwiss",
+      "sprachen"
+    ],
+    "id": "world-scholars-cup",
+    "name": "World Scholar's Cup",
+    "quelle": [
+      "https://www.scholarscup.org/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "World Scholar's Cup",
+    "typ": "hybrid",
+    "url": "https://www.scholarscup.org/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "IMMC",
+    "deadline_einreichung": "nationale Runden und internationales Finale jährlich",
+    "domaenen": [
+      "mathematik",
+      "informatik"
+    ],
+    "id": "immc",
+    "name": "International Mathematical Modeling Challenge",
+    "quelle": [
+      "https://www.immchallenge.org/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "International Mathematical Modeling Challenge",
+    "typ": "projekt",
+    "url": "https://www.immchallenge.org/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "HiMCM",
+    "deadline_einreichung": "Contest jährlich im November",
+    "domaenen": [
+      "mathematik",
+      "informatik"
+    ],
+    "id": "himcm",
+    "name": "High School Mathematical Contest in Modeling",
+    "quelle": [
+      "https://www.comap.com/contests/himcm-midmcm"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "COMAP",
+    "typ": "projekt",
+    "url": "https://www.comap.com/contests/himcm-midmcm",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "MCM/ICM",
+    "deadline_einreichung": "Contest jährlich im Januar/Februar",
+    "domaenen": [
+      "mathematik",
+      "informatik",
+      "interdisziplinaer"
+    ],
+    "id": "mcm-icm",
+    "name": "Mathematical Contest in Modeling / Interdisciplinary Contest in Modeling",
+    "quelle": [
+      "https://www.comap.com/contests/mcm-icm"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "COMAP",
+    "typ": "projekt",
+    "url": "https://www.comap.com/contests/mcm-icm",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Imagine Cup",
+    "deadline_einreichung": "Saison und Einreichung jährlich",
+    "domaenen": [
+      "informatik",
+      "ki",
+      "wirtschaft"
+    ],
+    "id": "microsoft-imagine-cup",
+    "name": "Microsoft Imagine Cup",
+    "quelle": [
+      "https://imaginecup.microsoft.com/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Microsoft",
+    "typ": "projekt",
+    "url": "https://imaginecup.microsoft.com/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Shell Eco-marathon",
+    "deadline_einreichung": "Saison und regionale Events jährlich",
+    "domaenen": [
+      "ingenieurwesen",
+      "umwelt"
+    ],
+    "id": "shell-eco-marathon",
+    "name": "Shell Eco-marathon",
+    "quelle": [
+      "https://www.shellecomarathon.com/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Shell",
+    "typ": "projekt",
+    "url": "https://www.shellecomarathon.com/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler",
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "RoboRAVE",
+    "deadline_einreichung": "regionale und internationale Events jährlich",
+    "domaenen": [
+      "robotik",
+      "informatik",
+      "ingenieurwesen"
+    ],
+    "id": "roborave-international",
+    "name": "RoboRAVE International",
+    "quelle": [
+      "https://www.roborave.org/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "RoboRAVE International",
+    "typ": "projekt",
+    "url": "https://www.roborave.org/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler",
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Space Apps",
+    "deadline_einreichung": "Hackathon jährlich im Oktober",
+    "domaenen": [
+      "informatik",
+      "geowissenschaften",
+      "interdisziplinaer"
+    ],
+    "id": "nasa-space-apps-challenge",
+    "name": "NASA Space Apps Challenge",
+    "quelle": [
+      "https://www.spaceappschallenge.org/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "NASA",
+    "typ": "projekt",
+    "url": "https://www.spaceappschallenge.org/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler",
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Regeneron ISEF",
+    "deadline_einreichung": "Qualifikation über angeschlossene Wettbewerbe; Finale jährlich",
+    "domaenen": [
+      "interdisziplinaer",
+      "physik",
+      "chemie",
+      "biologie",
+      "informatik",
+      "ingenieurwesen"
+    ],
+    "id": "regeneron-isef",
+    "name": "Regeneron International Science and Engineering Fair",
+    "quelle": [
+      "https://www.societyforscience.org/isef/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "Society for Science",
+    "typ": "projekt",
+    "url": "https://www.societyforscience.org/isef/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "SJWP",
+    "deadline_einreichung": "nationale Wettbewerbe und internationales Finale jährlich",
+    "domaenen": [
+      "umwelt",
+      "biologie",
+      "geowissenschaften"
+    ],
+    "id": "stockholm-junior-water-prize",
+    "name": "Stockholm Junior Water Prize",
+    "quelle": [
+      "https://siwi.org/stockholm-junior-water-prize/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "Stockholm International Water Institute",
+    "typ": "projekt",
+    "url": "https://siwi.org/stockholm-junior-water-prize/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Young Inventors Prize",
+    "deadline_einreichung": "Nominierungsphase jährlich",
+    "domaenen": [
+      "ingenieurwesen",
+      "umwelt",
+      "informatik"
+    ],
+    "id": "young-inventors-prize",
+    "name": "Young Inventors Prize",
+    "quelle": [
+      "https://www.epo.org/en/news-events/european-inventor-award/young-inventors-prize"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "European Patent Office",
+    "typ": "projekt",
+    "url": "https://www.epo.org/en/news-events/european-inventor-award/young-inventors-prize",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "James Dyson Award",
+    "deadline_einreichung": "Einreichung jährlich im Sommer",
+    "domaenen": [
+      "ingenieurwesen",
+      "kunst_musik",
+      "umwelt"
+    ],
+    "id": "james-dyson-award",
+    "name": "James Dyson Award",
+    "quelle": [
+      "https://www.jamesdysonaward.org/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "James Dyson Foundation",
+    "typ": "projekt",
+    "url": "https://www.jamesdysonaward.org/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Hult Prize",
+    "deadline_einreichung": "Saison und Auswahl jährlich",
+    "domaenen": [
+      "wirtschaft",
+      "geistes_sozialwiss",
+      "umwelt"
+    ],
+    "id": "hult-prize",
+    "name": "Hult Prize",
+    "quelle": [
+      "https://www.hultprize.org/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Hult Prize Foundation",
+    "typ": "business",
+    "url": "https://www.hultprize.org/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Enactus National Cup",
+    "deadline_einreichung": "National Cup jährlich",
+    "domaenen": [
+      "wirtschaft",
+      "geistes_sozialwiss",
+      "umwelt"
+    ],
+    "id": "enactus-national-cup",
+    "name": "Enactus Germany National Cup",
+    "quelle": [
+      "https://www.enactus.de/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Enactus Germany",
+    "typ": "business",
+    "url": "https://www.enactus.de/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "The Earth Prize",
+    "deadline_einreichung": "Registration und Submission jährlich",
+    "domaenen": [
+      "umwelt",
+      "ingenieurwesen",
+      "geistes_sozialwiss"
+    ],
+    "id": "earth-prize",
+    "name": "The Earth Prize",
+    "quelle": [
+      "https://www.theearthprize.org/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "The Earth Foundation",
+    "typ": "projekt",
+    "url": "https://www.theearthprize.org/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Charlemagne Youth Prize",
+    "deadline_einreichung": "Bewerbungsphase jährlich",
+    "domaenen": [
+      "geistes_sozialwiss"
+    ],
+    "id": "european-charlemagne-youth-prize",
+    "name": "European Charlemagne Youth Prize",
+    "quelle": [
+      "https://youth.europarl.europa.eu/more-information/charlemagne-prize.html"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "European Parliament und Foundation of the International Charlemagne Prize of Aachen",
+    "typ": "projekt",
+    "url": "https://youth.europarl.europa.eu/more-information/charlemagne-prize.html",
+    "verifikation": "verifiziert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "junge_erwachsene",
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "DLR Design Challenge",
+    "deadline_einreichung": "Bewerbungsphase jährlich",
+    "domaenen": [
+      "ingenieurwesen",
+      "informatik"
+    ],
+    "id": "dlr-design-challenge",
+    "name": "DLR Design Challenge",
+    "quelle": [
+      "https://www.dlr.de/de/karriere/nachwuchsfoerderung/dlr-design-challenge"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Deutsches Zentrum für Luft- und Raumfahrt",
+    "typ": "projekt",
+    "url": "https://www.dlr.de/de/karriere/nachwuchsfoerderung/dlr-design-challenge",
+    "verifikation": "verifiziert",
+    "wohnsitz": "de",
+    "zielgruppe": [
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Climate Detectives",
+    "deadline_einreichung": "Ausschreibung jaehrlich ueber ESA/ESERO; aktuelle nationale Fristen pruefen",
+    "domaenen": [
+      "geowissenschaften",
+      "umwelt",
+      "physik"
+    ],
+    "id": "esa-climate-detectives",
+    "name": "ESA Climate Detectives",
+    "quelle": [
+      "https://climatedetectives.esa.int/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "European Space Agency (ESA) / ESERO",
+    "typ": "projekt",
+    "url": "https://climatedetectives.esa.int/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "ESA CanSat",
+    "deadline_einreichung": "Nationale CanSat-Fristen je ESERO; europaeische Auswahl nach nationalen Wettbewerben",
+    "domaenen": [
+      "ingenieurwesen",
+      "physik",
+      "informatik"
+    ],
+    "id": "esa-cansat-europe",
+    "name": "ESA CanSat Competition",
+    "quelle": [
+      "https://www.esa.int/Education/CanSat"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "European Space Agency (ESA) / ESERO",
+    "typ": "projekt",
+    "url": "https://www.esa.int/Education/CanSat",
+    "verifikation": "verifiziert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "ERC",
+    "deadline_einreichung": "Jaehrliche Registration/Qualification; aktuelle Frist auf Veranstalterseite pruefen",
+    "domaenen": [
+      "ingenieurwesen",
+      "robotik",
+      "informatik"
+    ],
+    "id": "european-rover-challenge",
+    "name": "European Rover Challenge",
+    "quelle": [
+      "https://roverchallenge.eu/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "European Space Foundation",
+    "typ": "projekt",
+    "url": "https://roverchallenge.eu/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "EBEC",
+    "deadline_einreichung": "Lokale BEST-Runden je Universitaet; aktuelle Fristen lokal pruefen",
+    "domaenen": [
+      "ingenieurwesen",
+      "informatik"
+    ],
+    "id": "european-best-engineering-competition",
+    "name": "European BEST Engineering Competition",
+    "quelle": [
+      "https://best.eu.org/courses/competitions/ebec/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Board of European Students of Technology (BEST)",
+    "typ": "projekt",
+    "url": "https://best.eu.org/courses/competitions/ebec/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "iGEM",
+    "deadline_einreichung": "Jaehrliche Teamregistrierung und Deliverable-Fristen; aktuelle Saison pruefen",
+    "domaenen": [
+      "biologie",
+      "informatik",
+      "ingenieurwesen"
+    ],
+    "id": "igem-competition",
+    "name": "iGEM Competition",
+    "quelle": [
+      "https://competition.igem.org/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "International Genetically Engineered Machine Foundation",
+    "typ": "projekt",
+    "url": "https://competition.igem.org/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "studierende",
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "BDC",
+    "deadline_einreichung": "Jaehrliche Hochschulteilnahme; aktuelle Termine auf Veranstalterseite pruefen",
+    "domaenen": [
+      "biologie",
+      "kunst_musik",
+      "ingenieurwesen"
+    ],
+    "id": "biodesign-challenge",
+    "name": "Biodesign Challenge",
+    "quelle": [
+      "https://www.biodesignchallenge.org/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Biodesign Challenge",
+    "typ": "projekt",
+    "url": "https://www.biodesignchallenge.org/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "SDE",
+    "deadline_einreichung": "Call je Ausgabe; aktuelle Ausschreibung pruefen",
+    "domaenen": [
+      "ingenieurwesen",
+      "umwelt"
+    ],
+    "id": "solar-decathlon-europe",
+    "name": "Solar Decathlon Europe",
+    "quelle": [
+      "https://solardecathlon.eu/"
+    ],
+    "rhythmus": "zweijaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Solar Decathlon Europe",
+    "typ": "projekt",
+    "url": "https://solardecathlon.eu/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "EIT Jumpstarter",
+    "deadline_einreichung": "Jaehrlicher Call; aktuelle Deadline auf EIT-RIS-Seite pruefen",
+    "domaenen": [
+      "wirtschaft",
+      "interdisziplinaer"
+    ],
+    "id": "eit-jumpstarter",
+    "name": "EIT Jumpstarter",
+    "quelle": [
+      "https://eit-ris.eu/eit-jumpstarter/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "European Institute of Innovation and Technology Communities",
+    "typ": "business",
+    "url": "https://eit-ris.eu/eit-jumpstarter/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "EIT Jumpstarter Youth",
+    "deadline_einreichung": "Programm-/Schultermine je Runde; aktuelle Registrierung pruefen",
+    "domaenen": [
+      "wirtschaft",
+      "interdisziplinaer"
+    ],
+    "id": "eit-jumpstarter-youth",
+    "name": "EIT Jumpstarter Youth",
+    "quelle": [
+      "https://eitjumpstarter.eu/youth/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "European Institute of Innovation and Technology Communities",
+    "typ": "business",
+    "url": "https://eitjumpstarter.eu/youth/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "i-Days",
+    "deadline_einreichung": "Lokale i-Day-Termine je Hochschule; Registrierung aktuell pruefen",
+    "domaenen": [
+      "wirtschaft",
+      "biologie",
+      "interdisziplinaer"
+    ],
+    "id": "eit-health-i-days",
+    "name": "EIT Health Innovation Days",
+    "quelle": [
+      "https://eithealth.eu/programmes/i-days/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "EIT Health",
+    "typ": "business",
+    "url": "https://eithealth.eu/programmes/i-days/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "JA CoYC",
+    "deadline_einreichung": "Qualifikation ueber nationale JA-Schuelerfirmenprogramme; europaeisches Finale jaehrlich",
+    "domaenen": [
+      "wirtschaft"
+    ],
+    "id": "ja-europe-company-of-the-year",
+    "name": "JA Europe Company of the Year Competition",
+    "quelle": [
+      "https://gen-e.eu/company-of-the-year-competition/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "JA Europe",
+    "typ": "business",
+    "url": "https://gen-e.eu/company-of-the-year-competition/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "JA Enterprise Challenge",
+    "deadline_einreichung": "Qualifikation ueber nationale JA-Programme; europaeisches Finale jaehrlich",
+    "domaenen": [
+      "wirtschaft"
+    ],
+    "id": "ja-europe-enterprise-challenge",
+    "name": "JA Europe Enterprise Challenge",
+    "quelle": [
+      "https://gen-e.eu/enterprise-challenge/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "JA Europe",
+    "typ": "business",
+    "url": "https://gen-e.eu/enterprise-challenge/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "ClimateLaunchpad",
+    "deadline_einreichung": "Nationale/regionale Bewerbungsfristen je Land; aktuelle Calls pruefen",
+    "domaenen": [
+      "wirtschaft",
+      "umwelt"
+    ],
+    "id": "climatelaunchpad",
+    "name": "ClimateLaunchpad",
+    "quelle": [
+      "https://climatelaunchpad.org/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "ClimateLaunchpad / EIT Climate-KIC community",
+    "typ": "business",
+    "url": "https://climatelaunchpad.org/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "EUSIC",
+    "deadline_einreichung": "Jaehrlicher Call; aktuelle Deadline auf EIC-Seite pruefen",
+    "domaenen": [
+      "wirtschaft",
+      "geistes_sozialwiss"
+    ],
+    "id": "european-social-innovation-competition",
+    "name": "European Social Innovation Competition",
+    "quelle": [
+      "https://eic.ec.europa.eu/eic-funding-opportunities/eic-prizes/european-social-innovation-competition_en"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "European Innovation Council / European Commission",
+    "typ": "business",
+    "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-prizes/european-social-innovation-competition_en",
+    "verifikation": "verifiziert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "junge_erwachsene",
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "EU Datathon",
+    "deadline_einreichung": "Jaehrlicher Call; aktuelle Challenge-Fristen auf data.europa.eu pruefen",
+    "domaenen": [
+      "informatik",
+      "geistes_sozialwiss"
+    ],
+    "id": "eu-datathon",
+    "name": "EU Datathon",
+    "quelle": [
+      "https://data.europa.eu/en/datathon"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "Publications Office of the European Union",
+    "typ": "projekt",
+    "url": "https://data.europa.eu/en/datathon",
+    "verifikation": "verifiziert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "ECSC",
+    "deadline_einreichung": "Qualifikation ueber nationale Cybersecurity-Teams; aktuelle nationale Fristen pruefen",
+    "domaenen": [
+      "informatik"
+    ],
+    "id": "european-cybersecurity-challenge",
+    "name": "European Cybersecurity Challenge",
+    "quelle": [
+      "https://ecsc.eu/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "ENISA and host country organisations",
+    "typ": "aufgabe",
+    "url": "https://ecsc.eu/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "schueler",
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Cyber 9/12",
+    "deadline_einreichung": "Regionale Challenge-Termine und Bewerbungsfristen je Standort pruefen",
+    "domaenen": [
+      "informatik",
+      "geistes_sozialwiss"
+    ],
+    "id": "cyber-912-strategy-challenge",
+    "name": "Cyber 9/12 Strategy Challenge",
+    "quelle": [
+      "https://www.atlanticcouncil.org/programs/scowcroft-center-for-strategy-and-security/cyber-statecraft-initiative/cyber-912/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Atlantic Council",
+    "typ": "hybrid",
+    "url": "https://www.atlanticcouncil.org/programs/scowcroft-center-for-strategy-and-security/cyber-statecraft-initiative/cyber-912/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "NWERC",
+    "deadline_einreichung": "Jaehrlicher regionaler ICPC-Kalender; Anmeldung ueber Universitaeten/Regionalcontest",
+    "domaenen": [
+      "informatik",
+      "mathematik"
+    ],
+    "id": "icpc-nwerc",
+    "name": "ICPC Northwestern Europe Regional Contest",
+    "quelle": [
+      "https://nwerc.eu/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "ICPC / NWERC organising universities",
+    "typ": "aufgabe",
+    "url": "https://nwerc.eu/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "SWERC",
+    "deadline_einreichung": "Jaehrlicher regionaler ICPC-Kalender; Anmeldung ueber Universitaeten/Regionalcontest",
+    "domaenen": [
+      "informatik",
+      "mathematik"
+    ],
+    "id": "icpc-swerc",
+    "name": "ICPC Southwestern Europe Regional Contest",
+    "quelle": [
+      "https://swerc.eu/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "ICPC / SWERC organising universities",
+    "typ": "aufgabe",
+    "url": "https://swerc.eu/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Reply Code Challenge",
+    "deadline_einreichung": "Challenge-Termine auf Reply Challenges pruefen",
+    "domaenen": [
+      "informatik"
+    ],
+    "id": "reply-code-challenge",
+    "name": "Reply Code Challenge",
+    "quelle": [
+      "https://challenges.reply.com/tamtamy/challenges/category/coding"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Reply",
+    "typ": "aufgabe",
+    "url": "https://challenges.reply.com/tamtamy/challenges/category/coding",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Reply Cyber Security Challenge",
+    "deadline_einreichung": "Challenge-Termine auf Reply Challenges pruefen",
+    "domaenen": [
+      "informatik"
+    ],
+    "id": "reply-cyber-security-challenge",
+    "name": "Reply Cyber Security Challenge",
+    "quelle": [
+      "https://challenges.reply.com/tamtamy/challenges/category/cybersecurity"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Reply",
+    "typ": "aufgabe",
+    "url": "https://challenges.reply.com/tamtamy/challenges/category/cybersecurity",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "IYPT",
+    "deadline_einreichung": "Qualifikation ueber nationale Teams; internationale Finaltermine jaehrlich",
+    "domaenen": [
+      "physik"
+    ],
+    "id": "iypt",
+    "name": "International Young Physicists’ Tournament",
+    "quelle": [
+      "https://www.iypt.org/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "International Young Physicists’ Tournament",
+    "typ": "aufgabe",
+    "url": "https://www.iypt.org/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "IBB",
+    "deadline_einreichung": "Qualifikation ueber nationale Brain-Bee-Wettbewerbe; Termine je Land pruefen",
+    "domaenen": [
+      "biologie"
+    ],
+    "id": "international-brain-bee",
+    "name": "International Brain Bee",
+    "quelle": [
+      "https://thebrainbee.org/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "International Brain Bee",
+    "typ": "aufgabe",
+    "url": "https://thebrainbee.org/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "CEOI",
+    "deadline_einreichung": "Nationalteam-Auswahl; internationale Termine je Gastgeberland",
+    "domaenen": [
+      "informatik"
+    ],
+    "id": "central-european-olympiad-in-informatics",
+    "name": "Central European Olympiad in Informatics",
+    "quelle": [
+      "https://ceoi.inf.elte.hu/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "CEOI host organisations",
+    "typ": "aufgabe",
+    "url": "https://ceoi.inf.elte.hu/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "BOI",
+    "deadline_einreichung": "Nationalteam-Auswahl; internationale Termine je Gastgeberland",
+    "domaenen": [
+      "informatik"
+    ],
+    "id": "baltic-olympiad-in-informatics",
+    "name": "Baltic Olympiad in Informatics",
+    "quelle": [
+      "https://boi2026.lv/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Baltic Olympiad in Informatics host organisations",
+    "typ": "aufgabe",
+    "url": "https://boi2026.lv/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "RMM",
+    "deadline_einreichung": "Teilnahme ueber eingeladene/laenderbasierte Teams; aktuelle Ausgabe pruefen",
+    "domaenen": [
+      "mathematik"
+    ],
+    "id": "romania-master-of-mathematics",
+    "name": "Romanian Master of Mathematics",
+    "quelle": [
+      "https://rmms.lbi.ro/rmm/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Romanian Master of Mathematics organisers",
+    "typ": "aufgabe",
+    "url": "https://rmms.lbi.ro/rmm/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "RMPh",
+    "deadline_einreichung": "Teilnahme ueber eingeladene/laenderbasierte Teams; aktuelle Ausgabe pruefen",
+    "domaenen": [
+      "physik"
+    ],
+    "id": "romania-master-of-physics",
+    "name": "Romanian Master of Physics",
+    "quelle": [
+      "https://rmph.lbi.ro/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Romanian Master of Physics organisers",
+    "typ": "aufgabe",
+    "url": "https://rmph.lbi.ro/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "u19-create your world",
+    "deadline_einreichung": "Jaehrlicher Prix-Call; aktuelle Deadline bei Ars Electronica pruefen",
+    "domaenen": [
+      "kunst_musik",
+      "informatik"
+    ],
+    "id": "prix-ars-electronica-u19",
+    "name": "Prix Ars Electronica u19-create your world",
+    "quelle": [
+      "https://ars.electronica.art/prix/en/categories/u19-create-your-world/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "Ars Electronica",
+    "typ": "projekt",
+    "url": "https://ars.electronica.art/prix/en/categories/u19-create-your-world/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "QCEC",
+    "deadline_einreichung": "Jaehrlicher Essay-Call; aktuelle Deadline pruefen",
+    "domaenen": [
+      "sprachen",
+      "geistes_sozialwiss"
+    ],
+    "id": "queens-commonwealth-essay-competition",
+    "name": "The Queen’s Commonwealth Essay Competition",
+    "quelle": [
+      "https://www.royalcwsociety.org/essay-competition"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "The Royal Commonwealth Society",
+    "typ": "aufgabe",
+    "url": "https://www.royalcwsociety.org/essay-competition",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Goi Peace Essay Contest",
+    "deadline_einreichung": "Jaehrlicher Essay-Call; aktuelle Deadline pruefen",
+    "domaenen": [
+      "sprachen",
+      "geistes_sozialwiss"
+    ],
+    "id": "goi-peace-foundation-essay-contest",
+    "name": "International Essay Contest for Young People",
+    "quelle": [
+      "https://www.goipeace.or.jp/en/work/essay-contest/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "The Goi Peace Foundation",
+    "typ": "aufgabe",
+    "url": "https://www.goipeace.or.jp/en/work/essay-contest/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "EYA",
+    "deadline_einreichung": "Jaehrlicher Call; aktuelle EYA-Fristen pruefen",
+    "domaenen": [
+      "informatik",
+      "geistes_sozialwiss",
+      "wirtschaft"
+    ],
+    "id": "european-youth-award",
+    "name": "European Youth Award",
+    "quelle": [
+      "https://eu-youthaward.org/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "International Center for New Media",
+    "typ": "projekt",
+    "url": "https://eu-youthaward.org/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "junge_erwachsene",
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "SIA",
+    "deadline_einreichung": "Nationale Bewerbungsfristen je SIA-Land; aktuelle Calls pruefen",
+    "domaenen": [
+      "wirtschaft",
+      "geistes_sozialwiss",
+      "umwelt"
+    ],
+    "id": "social-impact-award",
+    "name": "Social Impact Award",
+    "quelle": [
+      "https://socialimpactaward.net/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "Social Impact Award",
+    "typ": "business",
+    "url": "https://socialimpactaward.net/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Brandstorm",
+    "deadline_einreichung": "Jaehrlicher Challenge-Kalender; aktuelle Deadline auf Brandstorm pruefen",
+    "domaenen": [
+      "wirtschaft",
+      "kunst_musik",
+      "informatik"
+    ],
+    "id": "loreal-brandstorm",
+    "name": "L’Oréal Brandstorm",
+    "quelle": [
+      "https://brandstorm.loreal.com/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "L’Oréal Groupe",
+    "typ": "business",
+    "url": "https://brandstorm.loreal.com/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Go Green",
+    "deadline_einreichung": "Jaehrliche Challenge; aktuelle Deadline auf Schneider Electric pruefen",
+    "domaenen": [
+      "wirtschaft",
+      "ingenieurwesen",
+      "umwelt"
+    ],
+    "id": "schneider-go-green",
+    "name": "Schneider Go Green",
+    "quelle": [
+      "https://www.se.com/ww/en/about-us/sustainability/schneider-go-green/"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Schneider Electric",
+    "typ": "business",
+    "url": "https://www.se.com/ww/en/about-us/sustainability/schneider-go-green/",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Red Bull Basement",
+    "deadline_einreichung": "Jaehrlicher Call je Land; aktuelle Bewerbungsfrist pruefen",
+    "domaenen": [
+      "wirtschaft",
+      "informatik",
+      "interdisziplinaer"
+    ],
+    "id": "red-bull-basement",
+    "name": "Red Bull Basement",
+    "quelle": [
+      "https://www.redbull.com/int-en/projects/red-bull-basement"
+    ],
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Red Bull",
+    "typ": "business",
+    "url": "https://www.redbull.com/int-en/projects/red-bull-basement",
+    "verifikation": "verifiziert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "FIRST",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "robotik",
+      "ingenieurwesen",
+      "interdisziplinaer"
+    ],
+    "id": "first-global-challenge",
+    "name": "FIRST Global Challenge",
+    "quelle": "https://first.global/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "projekt",
+    "url": "https://first.global/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "VEX",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "robotik",
+      "ingenieurwesen",
+      "informatik"
+    ],
+    "id": "vex-iq-robotics-competition",
+    "name": "VEX IQ Robotics Competition",
+    "quelle": "https://www.robotevents.com/robot-competitions/vex-iq-competition",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "projekt",
+    "url": "https://www.robotevents.com/robot-competitions/vex-iq-competition",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "VEX",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "robotik",
+      "ingenieurwesen",
+      "informatik"
+    ],
+    "id": "vex-v5-robotics-competition",
+    "name": "VEX V5 Robotics Competition",
+    "quelle": "https://www.robotevents.com/robot-competitions/vex-robotics-competition",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "projekt",
+    "url": "https://www.robotevents.com/robot-competitions/vex-robotics-competition",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "VEX",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "robotik",
+      "ki",
+      "informatik",
+      "ingenieurwesen"
+    ],
+    "id": "vex-ai-robotics-competition",
+    "name": "VEX AI Robotics Competition",
+    "quelle": "https://www.robotevents.com/robot-competitions/vex-ai-competition",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "projekt",
+    "url": "https://www.robotevents.com/robot-competitions/vex-ai-competition",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler",
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "VEX",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "robotik",
+      "ingenieurwesen",
+      "informatik"
+    ],
+    "id": "vex-air-drone-competition",
+    "name": "VEX Robotics Competition Air Drone Competition",
+    "quelle": "https://www.robotevents.com/robot-competitions/adc",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "projekt",
+    "url": "https://www.robotevents.com/robot-competitions/adc",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Eurobot",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "robotik",
+      "ingenieurwesen",
+      "informatik"
+    ],
+    "id": "eurobot",
+    "name": "Eurobot",
+    "quelle": "https://www.eurobot.org/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "projekt",
+    "url": "https://www.eurobot.org/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Robotex",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "robotik",
+      "ingenieurwesen",
+      "informatik"
+    ],
+    "id": "robotex-international",
+    "name": "Robotex International",
+    "quelle": "https://robotex.international/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "projekt",
+    "url": "https://robotex.international/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler",
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "MATE",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "robotik",
+      "ingenieurwesen",
+      "geowissenschaften"
+    ],
+    "id": "mate-rov-competition",
+    "name": "MATE ROV Competition",
+    "quelle": "https://materovcompetition.org/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "projekt",
+    "url": "https://materovcompetition.org/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler",
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "RoboSub",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "robotik",
+      "ki",
+      "ingenieurwesen",
+      "informatik"
+    ],
+    "id": "robosub",
+    "name": "RoboSub",
+    "quelle": "https://robosub.org/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "projekt",
+    "url": "https://robosub.org/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "NASA",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "ingenieurwesen",
+      "robotik",
+      "interdisziplinaer"
+    ],
+    "id": "nasa-human-exploration-rover-challenge",
+    "name": "NASA Human Exploration Rover Challenge",
+    "quelle": "https://www.nasa.gov/learning-resources/nasa-human-exploration-rover-challenge/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "projekt",
+    "url": "https://www.nasa.gov/learning-resources/nasa-human-exploration-rover-challenge/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler",
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "International",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "ingenieurwesen",
+      "interdisziplinaer",
+      "wirtschaft"
+    ],
+    "id": "international-space-settlement-design-competition",
+    "name": "International Space Settlement Design Competition",
+    "quelle": "https://spaceset.org/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "hybrid",
+    "url": "https://spaceset.org/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "European",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "ingenieurwesen",
+      "interdisziplinaer",
+      "wirtschaft"
+    ],
+    "id": "european-space-design-competition",
+    "name": "European Space Design Competition",
+    "quelle": "https://uksdc.org/competitions/european-space-design-competition/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "hybrid",
+    "url": "https://uksdc.org/competitions/european-space-design-competition/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Formula",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "ingenieurwesen",
+      "wirtschaft",
+      "informatik"
+    ],
+    "id": "formula-student-east",
+    "name": "Formula Student East",
+    "quelle": "https://fseast.eu/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "projekt",
+    "url": "https://fseast.eu/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Formula",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "ingenieurwesen",
+      "wirtschaft",
+      "informatik"
+    ],
+    "id": "formula-student-netherlands",
+    "name": "Formula Student Netherlands",
+    "quelle": "https://www.formula-student.nl/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "projekt",
+    "url": "https://www.formula-student.nl/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Formula",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "ingenieurwesen",
+      "wirtschaft",
+      "informatik"
+    ],
+    "id": "formula-student-uk",
+    "name": "Formula Student UK",
+    "quelle": "https://www.imeche.org/events/formula-student",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "projekt",
+    "url": "https://www.imeche.org/events/formula-student",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "SAE",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "ingenieurwesen",
+      "physik",
+      "informatik"
+    ],
+    "id": "sae-aero-design",
+    "name": "SAE Aero Design",
+    "quelle": "https://www.saeaerodesign.com/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "projekt",
+    "url": "https://www.saeaerodesign.com/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "AIAA",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "ingenieurwesen",
+      "physik",
+      "informatik"
+    ],
+    "id": "aiaa-design-build-fly",
+    "name": "AIAA Design/Build/Fly",
+    "quelle": "https://www.aiaa.org/dbf",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "projekt",
+    "url": "https://www.aiaa.org/dbf",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "WorldSkills",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "ingenieurwesen",
+      "kunst_musik",
+      "informatik",
+      "wirtschaft"
+    ],
+    "id": "worldskills-competition",
+    "name": "WorldSkills Competition",
+    "quelle": "https://worldskills.org/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "aufgabe",
+    "url": "https://worldskills.org/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "azubi",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "EuroSkills",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "ingenieurwesen",
+      "informatik",
+      "kunst_musik",
+      "wirtschaft"
+    ],
+    "id": "euroskills",
+    "name": "EuroSkills",
+    "quelle": "https://euroskills.org/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "aufgabe",
+    "url": "https://euroskills.org/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "azubi",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "picoCTF",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "informatik"
+    ],
+    "id": "picoctf",
+    "name": "picoCTF",
+    "quelle": "https://picoctf.org/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "aufgabe",
+    "url": "https://picoctf.org/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler",
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Hack",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "informatik"
+    ],
+    "id": "hackthebox-university-ctf",
+    "name": "Hack The Box University CTF",
+    "quelle": "https://ctf.hackthebox.com/event/uni-ctf-2025",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "aufgabe",
+    "url": "https://ctf.hackthebox.com/event/uni-ctf-2025",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Google",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "informatik"
+    ],
+    "id": "google-capture-the-flag",
+    "name": "Google Capture The Flag",
+    "quelle": "https://capturetheflag.withgoogle.com/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "aufgabe",
+    "url": "https://capturetheflag.withgoogle.com/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "International",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "informatik",
+      "mathematik"
+    ],
+    "id": "international-olympiad-in-informatics",
+    "name": "International Olympiad in Informatics",
+    "quelle": "https://ioinformatics.org/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "aufgabe",
+    "url": "https://ioinformatics.org/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "International",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "ki",
+      "informatik",
+      "mathematik"
+    ],
+    "id": "international-olympiad-in-ai",
+    "name": "International Olympiad in Artificial Intelligence",
+    "quelle": "https://ioai-official.org/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "aufgabe",
+    "url": "https://ioai-official.org/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "European",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "informatik",
+      "mathematik"
+    ],
+    "id": "european-girls-olympiad-in-informatics",
+    "name": "European Girls’ Olympiad in Informatics",
+    "quelle": "https://egoi.org/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "aufgabe",
+    "url": "https://egoi.org/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "International",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "sprachen",
+      "mathematik",
+      "geistes_sozialwiss"
+    ],
+    "id": "international-linguistics-olympiad",
+    "name": "International Linguistics Olympiad",
+    "quelle": "https://ioling.org/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "aufgabe",
+    "url": "https://ioling.org/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "International",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "physik",
+      "interdisziplinaer"
+    ],
+    "id": "international-physics-tournament",
+    "name": "International Physicists’ Tournament",
+    "quelle": "https://iptnet.info/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "projekt",
+    "url": "https://iptnet.info/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "European",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "physik",
+      "mathematik"
+    ],
+    "id": "european-physics-olympiad",
+    "name": "European Physics Olympiad",
+    "quelle": "https://eupho.ee/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "aufgabe",
+    "url": "https://eupho.ee/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "International",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "chemie",
+      "interdisziplinaer"
+    ],
+    "id": "international-chemistry-tournament",
+    "name": "International Chemistry Tournament",
+    "quelle": "https://ichto.org/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "projekt",
+    "url": "https://ichto.org/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "International",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "biologie"
+    ],
+    "id": "international-biology-olympiad",
+    "name": "International Biology Olympiad",
+    "quelle": "https://www.ibo-info.org/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "aufgabe",
+    "url": "https://www.ibo-info.org/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "International",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "mathematik"
+    ],
+    "id": "international-mathematics-competition-students",
+    "name": "International Mathematics Competition for University Students",
+    "quelle": "https://www.imc-math.org.uk/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "aufgabe",
+    "url": "https://www.imc-math.org.uk/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "International",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "mathematik"
+    ],
+    "id": "international-youth-math-challenge",
+    "name": "International Youth Math Challenge",
+    "quelle": "https://iymc.info/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "aufgabe",
+    "url": "https://iymc.info/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler",
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "International",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "physik",
+      "geowissenschaften"
+    ],
+    "id": "international-astronomy-astrophysics-competition",
+    "name": "International Astronomy and Astrophysics Competition",
+    "quelle": "https://iaac.space/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "aufgabe",
+    "url": "https://iaac.space/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler",
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "International",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "physik",
+      "chemie",
+      "biologie"
+    ],
+    "id": "international-junior-science-olympiad",
+    "name": "International Junior Science Olympiad",
+    "quelle": "https://www.ijsoweb.org/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "aufgabe",
+    "url": "https://www.ijsoweb.org/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Middle",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "mathematik"
+    ],
+    "id": "middle-european-mathematical-olympiad",
+    "name": "Middle European Mathematical Olympiad",
+    "quelle": "https://memo-official.org/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "aufgabe",
+    "url": "https://memo-official.org/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "European",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "mathematik"
+    ],
+    "id": "european-mathematical-cup",
+    "name": "European Mathematical Cup",
+    "quelle": "https://emc.mnm.hr/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "aufgabe",
+    "url": "https://emc.mnm.hr/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "John",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "sprachen",
+      "geistes_sozialwiss",
+      "geschichte",
+      "wirtschaft"
+    ],
+    "id": "john-locke-essay-competition",
+    "name": "John Locke Institute Global Essay Prize",
+    "quelle": "https://www.johnlockeinstitute.com/essay-competition",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "projekt",
+    "url": "https://www.johnlockeinstitute.com/essay-competition",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Immerse",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "sprachen",
+      "geistes_sozialwiss",
+      "interdisziplinaer"
+    ],
+    "id": "immerse-education-essay-competition",
+    "name": "Immerse Education Essay Competition",
+    "quelle": "https://www.immerse.education/essay-competition/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "projekt",
+    "url": "https://www.immerse.education/essay-competition/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Harvard",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "sprachen",
+      "geistes_sozialwiss",
+      "geschichte"
+    ],
+    "id": "harvard-international-review-academic-writing-contest",
+    "name": "Harvard International Review Academic Writing Contest",
+    "quelle": "https://hir.harvard.edu/contest/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "projekt",
+    "url": "https://hir.harvard.edu/contest/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Foyle",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "sprachen",
+      "kunst_musik"
+    ],
+    "id": "foyle-young-poets-of-the-year-award",
+    "name": "Foyle Young Poets of the Year Award",
+    "quelle": "https://foyleyoungpoets.org/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "projekt",
+    "url": "https://foyleyoungpoets.org/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Ocean",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "umwelt",
+      "kunst_musik",
+      "geistes_sozialwiss"
+    ],
+    "id": "ocean-awareness-contest",
+    "name": "Ocean Awareness Contest",
+    "quelle": "https://bowseat.org/programs/ocean-awareness-contest/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "projekt",
+    "url": "https://bowseat.org/programs/ocean-awareness-contest/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Lions",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "kunst_musik",
+      "geistes_sozialwiss"
+    ],
+    "id": "lions-international-peace-poster-contest",
+    "name": "Lions International Peace Poster Contest",
+    "quelle": "https://www.lionsclubs.org/en/start-our-approach/youth/peace-poster",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "projekt",
+    "url": "https://www.lionsclubs.org/en/start-our-approach/youth/peace-poster",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Toyota",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "kunst_musik",
+      "ingenieurwesen"
+    ],
+    "id": "toyota-dream-car-art-contest",
+    "name": "Toyota Dream Car Art Contest",
+    "quelle": "https://www.toyota-dreamcarart.com/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "projekt",
+    "url": "https://www.toyota-dreamcarart.com/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Children’s",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "kunst_musik",
+      "geistes_sozialwiss"
+    ],
+    "id": "global-peace-photo-award-children",
+    "name": "Children’s Peace Image of the Year",
+    "quelle": "https://globalpeacephotoaward.org/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "projekt",
+    "url": "https://globalpeacephotoaward.org/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Sony",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "kunst_musik"
+    ],
+    "id": "sony-world-photography-awards-youth",
+    "name": "Sony World Photography Awards - Youth Competition",
+    "quelle": "https://www.sonyworldphotographyawards.com/youth",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "projekt",
+    "url": "https://www.sonyworldphotographyawards.com/youth",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Young",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "umwelt",
+      "sprachen",
+      "kunst_musik"
+    ],
+    "id": "young-reporters-for-the-environment",
+    "name": "Young Reporters for the Environment",
+    "quelle": "https://www.youngreporters.org/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "projekt",
+    "url": "https://www.youngreporters.org/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "ClimateScience",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "umwelt",
+      "interdisziplinaer",
+      "wirtschaft"
+    ],
+    "id": "climatescience-olympiad",
+    "name": "ClimateScience Olympiad",
+    "quelle": "https://climatescience.org/olympiad",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "hybrid",
+    "url": "https://climatescience.org/olympiad",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler",
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Global",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "geistes_sozialwiss",
+      "umwelt",
+      "wirtschaft"
+    ],
+    "id": "global-goals-competition",
+    "name": "Global Goals Competition",
+    "quelle": "https://www.global-social-leaders.com/global-goals-competition",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "projekt",
+    "url": "https://www.global-social-leaders.com/global-goals-competition",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Tycoon",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "wirtschaft"
+    ],
+    "id": "tycoon-enterprise-competition",
+    "name": "Tycoon Enterprise Competition",
+    "quelle": "https://www.tycoon.com/tycoon-enterprise-competition/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "business",
+    "url": "https://www.tycoon.com/tycoon-enterprise-competition/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Global",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "wirtschaft"
+    ],
+    "id": "global-student-entrepreneur-awards",
+    "name": "Global Student Entrepreneur Awards",
+    "quelle": "https://gsea.org/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "business",
+    "url": "https://gsea.org/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Thought",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "wirtschaft",
+      "umwelt",
+      "biologie"
+    ],
+    "id": "thought-for-food-challenge",
+    "name": "Thought For Food Challenge",
+    "quelle": "https://tffchallenge.com/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "business",
+    "url": "https://tffchallenge.com/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Enactus",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "wirtschaft",
+      "geistes_sozialwiss",
+      "umwelt"
+    ],
+    "id": "enactus-world-cup",
+    "name": "Enactus World Cup",
+    "quelle": "https://enactus.org/world-cup/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "business",
+    "url": "https://enactus.org/world-cup/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Rise",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "geistes_sozialwiss",
+      "interdisziplinaer",
+      "wirtschaft"
+    ],
+    "id": "rise-global-winners",
+    "name": "Rise Global Challenge",
+    "quelle": "https://www.risefortheworld.org/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "hybrid",
+    "url": "https://www.risefortheworld.org/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "HackZurich",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "informatik",
+      "ki",
+      "wirtschaft"
+    ],
+    "id": "hackzurich",
+    "name": "HackZurich",
+    "quelle": "https://hackzurich.com/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "projekt",
+    "url": "https://hackzurich.com/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Junction",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "informatik",
+      "ki",
+      "wirtschaft"
+    ],
+    "id": "junction-hackathon",
+    "name": "Junction Hackathon",
+    "quelle": "https://www.junction.fi/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "projekt",
+    "url": "https://www.junction.fi/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "eu",
+    "zielgruppe": [
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "Microsoft",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "ki",
+      "informatik",
+      "interdisziplinaer"
+    ],
+    "id": "imagine-cup-junior",
+    "name": "Microsoft Imagine Cup Junior",
+    "quelle": "https://imaginecup.microsoft.com/junior",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "projekt",
+    "url": "https://imaginecup.microsoft.com/junior",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "AWS",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "ki",
+      "informatik",
+      "robotik"
+    ],
+    "id": "aws-deepracer-student-league",
+    "name": "AWS DeepRacer Student League",
+    "quelle": "https://aws.amazon.com/deepracer/student/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "aufgabe",
+    "url": "https://aws.amazon.com/deepracer/student/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "studierende"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "World",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "sprachen",
+      "geistes_sozialwiss"
+    ],
+    "id": "world-schools-debating-championships",
+    "name": "World Schools Debating Championships",
+    "quelle": "https://www.worldschoolsdebating.org/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "team",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "aufgabe",
+    "url": "https://www.worldschoolsdebating.org/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "International",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "geschichte",
+      "geistes_sozialwiss"
+    ],
+    "id": "international-history-olympiad",
+    "name": "International History Olympiad",
+    "quelle": "https://www.internationalhistoryolympiad.com/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "aufgabe",
+    "url": "https://www.internationalhistoryolympiad.com/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "International",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "geistes_sozialwiss",
+      "sprachen"
+    ],
+    "id": "international-philosophy-olympiad",
+    "name": "International Philosophy Olympiad",
+    "quelle": "https://www.philosophy-olympiad.org/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "projekt",
+    "url": "https://www.philosophy-olympiad.org/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "International",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "geowissenschaften",
+      "geistes_sozialwiss",
+      "umwelt"
+    ],
+    "id": "international-geography-olympiad",
+    "name": "International Geography Olympiad",
+    "quelle": "https://www.geoolympiad.org/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "aufgabe",
+    "url": "https://www.geoolympiad.org/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "International",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "geowissenschaften",
+      "physik",
+      "umwelt"
+    ],
+    "id": "international-earth-science-olympiad",
+    "name": "International Earth Science Olympiad",
+    "quelle": "https://www.ieso-info.org/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "beides",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "aufgabe",
+    "url": "https://www.ieso-info.org/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "International",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "mathematik"
+    ],
+    "id": "international-mathematical-olympiad",
+    "name": "International Mathematical Olympiad",
+    "quelle": "https://www.imo-official.org/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "aufgabe",
+    "url": "https://www.imo-official.org/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "International",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "physik",
+      "mathematik"
+    ],
+    "id": "international-physics-olympiad",
+    "name": "International Physics Olympiad",
+    "quelle": "https://www.ipho-new.org/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "aufgabe",
+    "url": "https://www.ipho-new.org/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  },
+  {
+    "akronym": "International",
+    "deadline_einreichung": "Aktuelle Frist auf offizieller Seite pruefen",
+    "domaenen": [
+      "chemie"
+    ],
+    "id": "international-chemistry-olympiad",
+    "name": "International Chemistry Olympiad",
+    "quelle": "https://www.ichosc.org/",
+    "rhythmus": "jaehrlich",
+    "teilnahmeform": "einzel",
+    "traeger": "Offizieller Veranstalter laut Wettbewerbsseite",
+    "typ": "aufgabe",
+    "url": "https://www.ichosc.org/",
+    "verifikation": "offizielle Quelle, manuell fuer 300er-Erweiterung kuratiert",
+    "wohnsitz": "international",
+    "zielgruppe": [
+      "schueler"
+    ],
+    "zuletzt_geprueft": "2026-06-30"
+  }
+]

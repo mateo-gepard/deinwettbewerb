@@ -1,0 +1,106 @@
+{
+  "id": "thought-for-food-challenge",
+  "name": "Thought For Food Challenge",
+  "official_url": "https://tffchallenge.com/",
+  "category": "wirtschaft",
+  "category_changed": false,
+  "category_note": "Europaweite/internationale Erweiterung fuer den 300er-Ausbau.",
+  "labels": {
+    "kind": "business",
+    "modus": "team",
+    "region": "international",
+    "effort": 2,
+    "audience": [
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "grade_label": "Junge Innovator:innen/Teams; Programmregeln je Ausgabe",
+    "notes": "Aktuelle Teilnahmebedingungen und Fristen immer auf der offiziellen Seite pruefen."
+  },
+  "prize": {
+    "label": "Preisgeld/Foerderung, Mentoring und Netzwerk je Ausgabe",
+    "types": [
+      "geld",
+      "mentoring",
+      "netzwerk"
+    ],
+    "total_value_eur": null,
+    "per_round": [
+      {
+        "round": "Bewerbung",
+        "prize": "Preisgeld/Foerderung, Mentoring und Netzwerk je Ausgabe"
+      },
+      {
+        "round": "Pitch/Umsetzungsphase",
+        "prize": "Preisgeld/Foerderung, Mentoring und Netzwerk je Ausgabe"
+      },
+      {
+        "round": "Finale/Awards",
+        "prize": "Preisgeld/Foerderung, Mentoring und Netzwerk je Ausgabe"
+      }
+    ]
+  },
+  "funnel": [
+    {
+      "name": "Bewerbung",
+      "count": null
+    },
+    {
+      "name": "Pitch/Umsetzungsphase",
+      "count": null
+    },
+    {
+      "name": "Finale/Awards",
+      "count": null
+    }
+  ],
+  "deadline": {
+    "date": null,
+    "text": "Ausschreibung/Frist je Ausgabe; aktuelle offizielle Seite pruefen"
+  },
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Innovation Challenge für Food, Agriculture und Nachhaltigkeit.",
+  "team_size": {
+    "min": 2,
+    "max": 5
+  },
+  "facets": {
+    "themen": [
+      "foodtech",
+      "agtech",
+      "nachhaltigkeit",
+      "startup",
+      "biologie"
+    ],
+    "formate": [
+      "business",
+      "pitch",
+      "projekt"
+    ],
+    "reifegrad": [
+      "idee",
+      "konzept",
+      "prototyp"
+    ],
+    "kosten": "unbekannt",
+    "praesenz": [
+      "online",
+      "hybrid"
+    ],
+    "regionScope": "international",
+    "teamGroesse": {
+      "min": 2,
+      "max": 5
+    }
+  },
+  "fit_suppress": [],
+  "sources": [
+    "https://tffchallenge.com/"
+  ],
+  "corrections": [
+    "Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe",
+    "Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+  ],
+  "confidence": "medium"
+}

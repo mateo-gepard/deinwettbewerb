@@ -1,0 +1,103 @@
+{
+  "id": "harvard-international-review-academic-writing-contest",
+  "name": "Harvard International Review Academic Writing Contest",
+  "official_url": "https://hir.harvard.edu/contest/",
+  "category": "sprache",
+  "category_changed": false,
+  "category_note": "Europaweite/internationale Erweiterung fuer den 300er-Ausbau.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "einzel",
+    "region": "international",
+    "effort": 2,
+    "audience": [
+      "schueler"
+    ],
+    "grade_label": "High-School-Schüler:innen",
+    "notes": "Aktuelle Teilnahmebedingungen und Fristen immer auf der offiziellen Seite pruefen."
+  },
+  "prize": {
+    "label": "Awards, Anerkennung und Netzwerk je Ausgabe",
+    "types": [
+      "sachpreis",
+      "netzwerk"
+    ],
+    "total_value_eur": null,
+    "per_round": [
+      {
+        "round": "Registrierung",
+        "prize": "Awards, Anerkennung und Netzwerk je Ausgabe"
+      },
+      {
+        "round": "Projektarbeit/Einreichung",
+        "prize": "Awards, Anerkennung und Netzwerk je Ausgabe"
+      },
+      {
+        "round": "Jury/Awards",
+        "prize": "Awards, Anerkennung und Netzwerk je Ausgabe"
+      }
+    ]
+  },
+  "funnel": [
+    {
+      "name": "Registrierung",
+      "count": null
+    },
+    {
+      "name": "Projektarbeit/Einreichung",
+      "count": null
+    },
+    {
+      "name": "Jury/Awards",
+      "count": null
+    }
+  ],
+  "deadline": {
+    "date": null,
+    "text": "Ausschreibung/Frist je Ausgabe; aktuelle offizielle Seite pruefen"
+  },
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Akademischer Schreibwettbewerb für High-School-Schüler:innen zu internationalen Themen.",
+  "team_size": {
+    "min": 1,
+    "max": 1
+  },
+  "facets": {
+    "themen": [
+      "essay",
+      "international_relations",
+      "politik",
+      "recherche"
+    ],
+    "formate": [
+      "essay",
+      "recherche",
+      "online"
+    ],
+    "reifegrad": [
+      "idee",
+      "konzept",
+      "prototyp"
+    ],
+    "kosten": "unbekannt",
+    "praesenz": [
+      "online",
+      "hybrid"
+    ],
+    "regionScope": "international",
+    "teamGroesse": {
+      "min": 1,
+      "max": 1
+    }
+  },
+  "fit_suppress": [],
+  "sources": [
+    "https://hir.harvard.edu/contest/"
+  ],
+  "corrections": [
+    "Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe",
+    "Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+  ],
+  "confidence": "medium"
+}

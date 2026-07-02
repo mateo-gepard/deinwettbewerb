@@ -1,0 +1,39 @@
+{
+  "id": "berliner-schuelerwettbewerb-politisch-historische-bildung",
+  "name": "Berliner Schülerwettbewerb zur politischen und historischen Bildung",
+  "official_url": "https://willy-brandt-haus.de/berliner-schuelerwettbewerb/",
+  "category": "gesellschaft",
+  "category_changed": false,
+  "category_note": "Politische und historische Bildung mit kreativen Beitragsformen.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "beides",
+    "region": "de",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "Berliner Schüler:innen",
+    "notes": "Beiträge zu politisch-historischen Themen, oft als Text, Medien- oder Gruppenarbeit."
+  },
+  "facets": {"bundesland": "berlin"},
+  "prize": {
+    "label": "Preisgelder und Auszeichnung im Willy-Brandt-Haus",
+    "types": ["geld", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Einreichung", "prize": "Beitrag zum Jahresthema einreichen"},
+      {"round": "Auszeichnung", "prize": "Geldpreise und öffentliche Würdigung prämierter Arbeiten"}
+    ]
+  },
+  "funnel": [
+    {"name": "Thema / Beitrag", "count": null},
+    {"name": "Einreichung", "count": null},
+    {"name": "Preisverleihung", "count": null}
+  ],
+  "deadline": {"date": null, "text": "Einsendeschluss meist im Mai; aktuelle Frist auf der offiziellen Seite"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Der Berliner Schülerwettbewerb zur politischen und historischen Bildung ist ein regionales Projektformat für Berlin. Er eignet sich für Geschichte, Demokratie, Politik, Recherche und kreative Beitragsformen.",
+  "sources": ["https://willy-brandt-haus.de/berliner-schuelerwettbewerb/"],
+  "corrections": ["neu ergänzt", "Berlin-Facette und politisch-historisches Projektprofil ergänzt"],
+  "confidence": "medium"
+}

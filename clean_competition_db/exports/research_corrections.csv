@@ -1,0 +1,718 @@
+research_id,position,correction
+adam-ries-wettbewerb,0,als frühes Mathe-Einzelformat ergänzt
+adam-ries-wettbewerb,1,Klasse-5-Fokus ergänzt
+aiaa-design-build-fly,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+aiaa-design-build-fly,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+alympiade,0,keine wesentlichen Abweichungen vom Seed; Team-Modus ergänzt; internationale Dimension (Finale NL) präzisiert
+apple-swift-student-challenge,0,neu ergänzt
+apple-swift-student-challenge,1,Coding-/App-Fit und internationale Reichweite ergänzt
+astro-pi-challenge,0,Kategorie von Technik auf Informatik korrigiert
+astro-pi-challenge,1,Hardware-/Engineering-/Prototyp-Fehlsignale unterdrueckt
+astro-pi-challenge,2,Mission Zero und Mission Space Lab getrennt beschrieben
+astronomie-olympiade-deutschland,0,neu in lokalen Zusatzdatensatz aufgenommen
+aws-deepracer-student-league,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+aws-deepracer-student-league,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+b-tag,0,"Wettbewerb ist NRW-spezifisch, nicht bundesweit – in labels.notes vermerkt"
+b-tag,1,"Preise präzisiert: kein Geldpreis, Finale = Workshop in Soest"
+b-tag,2,"Termine 2025/26 ergänzt: Schulrunde 13./14. Nov. 2025, Finale Jun./Jul. 2026"
+baltic-olympiad-in-informatics,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+baltic-olympiad-in-informatics,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+bdb-studentinnen-foerderpreis,0,neu ergänzt
+bdb-studentinnen-foerderpreis,1,exakte Frist 2026 und Studierenden-Zielgruppe ergänzt
+be-smart-dont-start,0,"Preise präzisiert: 5.000 € Verlosung (kein fester Preis, sondern Losentscheid)"
+be-smart-dont-start,1,Zielgruppe: Klasse 6–8 ergänzt
+be-smart-dont-start,2,Wettbewerbszeitraum 2025/26 aktualisiert
+begegnung-mit-osteuropa,0,NRW-Bundesland-Facette ergänzt
+begegnung-mit-osteuropa,1,als Gesellschaftswettbewerb mit kreativen Nebenfacetten ergänzt
+berliner-klima-schulen,0,neu ergänzt
+berliner-klima-schulen,1,Berlin-Facette und Klimaschutzprojekt-Profil ergänzt
+berliner-schuelerwettbewerb-politisch-historische-bildung,0,neu ergänzt
+berliner-schuelerwettbewerb-politisch-historische-bildung,1,Berlin-Facette und politisch-historisches Projektprofil ergänzt
+bertini-preis,0,neu ergänzt
+bertini-preis,1,"Hamburg-Facette, Alter und Frist 2026 ergänzt"
+big-challenge-online,0,Preise präzisiert: Sachpreise (Nintendo Switch 2 etc.) für Sieger; alle Teilnehmer erhalten Basispräsente
+big-challenge-online,1,Termine 2026 ergänzt: Onlineversion 9.–20. März 2026
+big-challenge-online,2,Teilnehmerzahl ergänzt: ca. 200.000
+big-challenge-paper,0,"Preise konkretisiert: Sachpreise (kein Geld), Rubbellos/Golden Ticket für Nintendo Switch 2 und Sprachreisen"
+big-challenge-paper,1,Zielgruppe präzisiert: Klasse 3–9
+big-challenge-paper,2,Termin 2026 eingetragen
+bio-logisch-nrw,0,neu ergänzt
+bio-logisch-nrw,1,NRW-Facette und genaue Frist 2026 ergänzt
+biodesign-challenge,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+biodesign-challenge,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+blue-ocean-student-entrepreneur-competition,0,"Modus von Team zu beides geaendert, weil Einzel- und Teamteilnahme moeglich sind"
+blue-ocean-student-entrepreneur-competition,1,Alter 14-18 und Teamgroesse 1-5 ergaenzt
+blue-ocean-student-entrepreneur-competition,2,2027-Preise und Top-100/Top-30/Top-10-Funnel ergaenzt
+bolyai-teamwettbewerb-mathematik,0,neu in lokalen Zusatzdatensatz aufgenommen
+bundescup-russisch-schulrunde,0,Teamgroesse auf exakt zwei gesetzt und gemischte Teamregel ergaenzt
+bundescup-russisch-schulrunde,1,Schulinterne Runde als niedrigschwelliger Feeder statt eigener Vollwettbewerb mit erfundener Deadline modelliert
+bundescup-russisch-schulrunde,2,Olympiade-/Startup-/Technik-Fehlsignale unterdrueckt
+bundescup-spielend-russisch-lernen,0,Teamgroesse 2 und gemischtes Team aus Russischkoenner:in und Sprachneuling ergaenzt
+bundescup-spielend-russisch-lernen,1,Meldeschluss 31. Juli 2026 und Finale 6.-8. November 2026 in Naumburg ergaenzt
+bundescup-spielend-russisch-lernen,2,Finalfeld auf maximal 36 Teams ergaenzt
+bundesolympiade-russisch,0,Datenqualitaet auf regional/periodisch eingeordnet
+bundesolympiade-russisch,1,Aktive Landesolympiaden statt klarer jaehrlicher Bundesrunde beschrieben
+bundesolympiade-russisch,2,Preislabel auf Urkunden/Diplome/Sachpreise statt ungesicherter Geldpreise gesetzt
+bundespreis-ecodesign-nachwuchs,0,als Umwelt/Design-Projekt ergänzt
+bundespreis-ecodesign-nachwuchs,1,Nachwuchs-Zielgruppe und EU-Reichweite ergänzt
+bundesumweltwettbewerb,0,"Veranstalter präzisiert: IPN (Leibniz-Institut), gefördert durch BMBFSFJ; Preise konkretisiert (Hauptpreis BUW I 1.000 €, BUW II 1.500 €, Sonderpreise bis 500/750 €, Gesamtpool ~25.000 €); Deadline 15. März 2026 ergänzt; Jurytagung und Preisverleihungstermine ergänzt"
+bundesweiter-wettbewerb-physik,0,Preislabel von Geldpreisen auf Urkunden/Sachpreise ohne stabile Euro-Angabe korrigiert
+bundesweiter-wettbewerb-physik,1,Start der 33. Runde September 2026 ergaenzt
+bundeswettbewerb-fremdsprachen-solo-plus,0,Klassenbereich auf Klasse 10 bis Abitur praezisiert
+bundeswettbewerb-fremdsprachen-solo-plus,1,Anmeldeschluss 6. Oktober 2026 und zweisprachigen Charakter ergaenzt
+bundeswettbewerb-fremdsprachen-solo-plus,2,Startup-/Technik-Fehlsignale unterdrueckt
+bundeswettbewerb-fremdsprachen-solo,0,"Aufwand von niedrig auf mittel gesetzt, weil Vorbereitung und Wettbewerbstag zusammenkommen"
+bundeswettbewerb-fremdsprachen-solo,1,Anmeldeschluss 6. Oktober 2026 und Funnel ergaenzt
+bundeswettbewerb-fremdsprachen-solo,2,Startup-/Technik-Fehlsignale unterdrueckt
+bundeswettbewerb-fremdsprachen-team-beruf,0,Kategorie von Wirtschaft zu Sprache geaendert
+bundeswettbewerb-fremdsprachen-team-beruf,1,Audience auf Azubi fokussiert und Teamgroesse 2-8 ergaenzt
+bundeswettbewerb-fremdsprachen-team-beruf,2,"219 Gruppen, 12 Finalteams und Azubiturnier 2026 in Mannheim ergaenzt"
+bundeswettbewerb-fremdsprachen-team-beruf,3,Startup-/Businessplan-Fehlsignale unterdrueckt
+bundeswettbewerb-fremdsprachen-team-schule,0,Teamgroesse 3-10 und Beitragsupload bis 15. Februar ergaenzt
+bundeswettbewerb-fremdsprachen-team-schule,1,Funnel Anmeldung -> Beitrag -> Landesauswahl -> Sprachenfest ergaenzt
+bundeswettbewerb-fremdsprachen-team-schule,2,Startup-/Technik-Fehlsignale unterdrueckt
+bundeswettbewerb-gesang,0,Gesang als fortgeschrittenes Kunst-/Musikformat ergänzt
+bundeswettbewerb-gesang,1,exakte Anmeldefrist 2026 eingetragen
+bundeswettbewerb-informatik,0,URL korrigiert: Ist-Daten hatten https://bwinf.de/bundeswettbewerb/ (ohne www); offizielle URL ist https://www.bwinf.de/bundeswettbewerb/ (beide funktionieren)
+bundeswettbewerb-informatik,1,Preis präzisiert: 'Studienstiftung & Sachpreise' ergänzt um Ingo-Wegener-Preis (500 €) und Schülerakademie-Einladung in Runde 2
+bundeswettbewerb-informatik,2,Termine 2025/26 ergänzt
+bundeswettbewerb-informatik,3,Teilnehmerzahl 43. Wettbewerb: 1.790
+bundeswettbewerb-ki,0,Veranstalter präzisiert: Tübingen AI Center / Universität Tübingen / MPI (nicht 'Bundeswettbewerb KI')
+bundeswettbewerb-ki,1,Preise mit €-Beträgen ergänzt
+bundeswettbewerb-ki,2,Deadlines 2026 aktualisiert
+bundeswettbewerb-ki,3,Finalisten-Anzahl (10 Teams) ergänzt
+bundeswettbewerb-lyrix,0,neu ergänzt
+bundeswettbewerb-lyrix,1,monatlichen Rhythmus und Altersfenster ergänzt
+bundeswettbewerb-mathematik,0,official_url präzisiert auf direkte Seite (mit abschließendem Schrägstrich)
+bundeswettbewerb-mathematik,1,"Runden-Details ergänzt: Deadlines, Teilnehmerzahlen Runde 2 (341, Stand 2025), Kolloquium-Teilnehmer (ca. 66)"
+bundeswettbewerb-mathematik,2,Preise je Runde konkretisiert: Runde 2 Geldpreis bis ca. 200 €; Kolloquium = Studienstiftungs-Aufnahme
+bundeswettbewerb-mathematik,3,modus auf 'beides' gesetzt (Runde 1: Gruppen erlaubt; Runde 2: Einzel)
+business-at-school,0,Aufwand auf hoch gesetzt
+business-at-school,1,Kernprogramm von Videochallenge getrennt
+business-at-school,2,Drei Programmphasen und Deutschlandfinale ergaenzt
+central-european-olympiad-in-informatics,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+central-european-olympiad-in-informatics,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+chem-pions-nrw,0,neu ergänzt
+chem-pions-nrw,1,NRW-Facette und Chemie-Experimentprofil ergänzt
+chemie-die-stimmt,0,"Teilnehmerzahlen präzisiert: >5.100 Runde 1 (Rekord), 844 qualifiziert für Runde 2, 15 im Finale"
+chemie-die-stimmt,1,"Preisbeträge bestätigt: Gold 2.500 €, Silber 3× 500 €"
+chemie-die-stimmt,2,"Preise sind Schulpreise, nicht Individualpreise"
+chemkids,0,Aufwand von hoch auf mittel korrigiert
+chemkids,1,Preisangaben auf Urkunden/Sachpreise ohne erfundene Euro-Betraege praezisiert
+chemkids,2,Teilnahmegebiet und Klassen 4-8 ergaenzt
+climatelaunchpad,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+climatelaunchpad,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+climatescience-olympiad,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+climatescience-olympiad,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+codeavour,0,neu ergänzt
+codeavour,1,"Coding-, KI- und Robotiksignale ergänzt"
+conrad-challenge,0,"Kategorie von Wirtschaft zu Technik geaendert, damit Engineering-/Prototype-Projekte besser passen"
+conrad-challenge,1,"Aufwand von mittel auf hoch korrigiert, da der Wettbewerb ueber mehrere Monate und mehrere Runden laeuft"
+conrad-challenge,2,"Altersbereich, Teamgroesse, technische Themenfelder und Innovation-Summit-Funnel ergaenzt"
+crossmedia,0,Bayerischen Regionalbezug und sechs Sparten explizit ergaenzt
+crossmedia,1,"Deadline 1. Oktober 2026, Preisverleihung im Bayerischen Rundfunk und Partnerstruktur verifiziert"
+crossmedia,2,Team-/Schulprojektfokus beibehalten
+cyber-912-strategy-challenge,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+cyber-912-strategy-challenge,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+cyber-security-challenge-germany,0,Cybersecurity als Informatik statt generischem Tech/AI ergänzt
+cyber-security-challenge-germany,1,Altersspanne und Förderpreisarten ergänzt
+das-demokratier,0,neu ergänzt
+das-demokratier,1,"Grundschul-, Hessen- und Demokratie-Facette ergänzt"
+dechemax,0,"Teamgroesse 2-4, Klasse 7-13 und Preis 250 Euro pro Teammitglied ergaenzt"
+dechemax,1,Hardware-/Sensor-/Prototyp-Fehlsignale unterdrueckt
+dechemax,2,Teilnehmerzahlen 2025/26 aus DECHEMA-Kommunikation uebernommen
+dein-song-fuer-eine-welt,0,"10-25 Jahre, biennaler Rhythmus und naechster Start Anfang 2027 ergaenzt"
+dein-song-fuer-eine-welt,1,"Top-5-, Album-, User-Voting- und Sonderpreisstruktur konkretisiert"
+dein-song-fuer-eine-welt,2,832 Einreichungen der 2025er Runde ergaenzt
+demokratie-clip-wettbewerb-aachen,0,neu ergänzt
+demokratie-clip-wettbewerb-aachen,1,"Teamgröße, NRW-Facette, Reisepreise und Fristen ergänzt"
+demokratie-in-60-sekunden,0,neu ergänzt
+demokratie-in-60-sekunden,1,Kurzvideo- und Demokratie-Signale ergänzt
+demokratisch-handeln,0,"Aufwand von hoch auf mittel gesetzt, weil Projekte unterschiedlich gross sein koennen"
+demokratisch-handeln,1,"Bewerbungszeitraum, 50 Hauptpreise und Junify-Festival ergaenzt"
+demokratisch-handeln,2,Sonderpreise und StartAProject-Foerderung 3 x 300 Euro ergaenzt
+deutsche-linguistik-olympiade,0,Org-Name präzisiert: 'Förderverein deutsche Linguistik-Olympiade e.V.' (statt 'Förderverein Deutsche Linguistik-Olympiade')
+deutsche-linguistik-olympiade,1,"Deadlines 2026 ergänzt: Runde 1 12.01.–01.02., Runde 2 28.02.–08.03., Endrunde 16.–18.04.2026"
+deutsche-linguistik-olympiade,2,Teilnehmerzahlen 2026 ergänzt: 187 / 69 / 13
+deutsche-linguistik-olympiade,3,"IOL 2026 Austragungsort: Bukarest, 26. Jul.–2. Aug. 2026"
+deutsche-linguistik-olympiade,4,Reisefinanzierung zur IOL 2026 laut Website noch offen
+deutsche-neurowissenschaften-olympiade,0,neu in lokalen Zusatzdatensatz aufgenommen
+deutsche-olympiade-der-geowissenschaften,0,"Region auf international korrigiert, da nationaler Auswahlweg zur IESO"
+deutsche-olympiade-der-geowissenschaften,1,Aufwand auf hoch gesetzt
+deutsche-olympiade-der-geowissenschaften,2,IESO-Teamgroesse 4 ergaenzt
+deutscher-cansat-wettbewerb,0,Teamgroesse 4-6 ergaenzt
+deutscher-cansat-wettbewerb,1,Projektphasen und ESTEC-Preis praezisiert
+deutscher-cansat-wettbewerb,2,Kostenfacette auf gering gesetzt wegen Komponentenbeschaffung
+deutscher-gruenderpreis-fuer-schuelerinnen,0,Aufwand auf hoch gesetzt
+deutscher-gruenderpreis-fuer-schuelerinnen,1,Teamgroesse und 9-Aufgaben-Funnel ergaenzt
+deutscher-gruenderpreis-fuer-schuelerinnen,2,Health-Fehlsignal unterdrueckt
+deutscher-gruenderpreis-fuer-schuelerinnen,3,Spielrunde 2026 und Bundesfinale aktualisiert
+deutscher-jugendfilmpreis,0,Offizielle URL vom regionalen jugendfilmpreis.de auf den bundesweiten Deutschen Jugendfilmpreis korrigiert
+deutscher-jugendfilmpreis,1,"Falsche 2026-Festivaldeadline entfernt: 2026 ist Pause, naechster Einsendeschluss noch nicht veroeffentlicht"
+deutscher-jugendfilmpreis,2,"Preisgeld 12.000 Euro, Altersgrenze bis 25 Jahre und ueber 140.000 Teilnehmende in ueber 30 Jahren ergaenzt"
+deutscher-jugendfotopreis,0,"Alte pauschale Deadline durch ehrlichen Status ersetzt: 2025/26 abgeschlossen, naechster Einsendeschluss noch nicht veroeffentlicht"
+deutscher-jugendfotopreis,1,"Preiswert 2026 auf 14.000 Euro, Festivalwochenende und Ausstellung ECHT JETZT ergaenzt"
+deutscher-jugendfotopreis,2,Altersgrenze bis 25 Jahre und kostenlose Teilnahme verifiziert
+deutscher-multimediapreis-mb21,0,"Ausschreibung 2026, Jahresthema Glow, Einsendeschluss 20. Juli 2026 und Festivaldaten ergaenzt"
+deutscher-multimediapreis-mb21,1,Gesamtwert der Preise mit 11.000 Euro verifiziert
+deutscher-multimediapreis-mb21,2,Altersgrenze bis einschliesslich 25 Jahre und kostenlose Teilnahme ergaenzt
+diamond-challenge,0,"Aufwand auf hoch gesetzt, da Einreichung, Pitch-Runden und Summit ueber Monate laufen"
+diamond-challenge,1,"Teamgroesse 2-4, Alter 14-18 und Adult-Advisor-Hinweis ergaenzt"
+diamond-challenge,2,2026-Preisdetails und 70 Finalteams beim Limitless World Summit ergaenzt
+diercke-igeo,0,official_url korrigiert: https://dierckeigeo.home.blog/ statt https://diercke.de/diercke-igeo (Diercke.de verweist lediglich auf den Blog)
+diercke-igeo,1,Kategorie geändert von 'forschung' auf 'gesellschaft' (kein forschungsorientierter MINT-Wettbewerb; Geographie/Länderkunde dominiert) — Unsicherheit in category_note vermerkt
+diercke-igeo,2,Runden präzisiert: Schulwettbewerb → Landeswettbewerb → Bundesfinale → Nationalteam/iGeo
+diercke-igeo,3,Preise ergänzt: kein Geldpreis; Hauptpreis ist Nationalteamaufnahme + Reise zur iGeo Istanbul 2026
+diercke-igeo,4,"Nationalteam 2026 identifiziert: Tilman (Saarland), Artur (Sachsen), Merle (Schleswig-Holstein), Fiona (Hessen)"
+diercke-wissen,0,Kategorie von Forschung auf Gesellschaft korrigiert
+diercke-wissen,1,Forschungs-/Experiment-Fehlsignale unterdrueckt
+diercke-wissen,2,mehrstufigen Funnel mit Schul-/Landes-/Bundesrunde ergaenzt
+digigreen-schuelerwettbewerb,0,neu ergänzt
+digigreen-schuelerwettbewerb,1,NRW-Facette und Umwelt/Digital-Fit ergänzt
+dlr-design-challenge,0,neu ergänzt
+dlr-design-challenge,1,Aerospace-Design- und Studierendenprofil ergänzt
+dr-hans-riegel-fachpreise,0,neu ergänzt
+dr-hans-riegel-fachpreise,1,als MINT-Forschungsprojekt mit Uni-Netzwerk eingeordnet
+earth-prize,0,neu ergänzt
+earth-prize,1,Schülerteam- und Umwelt-Innovationsprofil ergänzt
+echt-kuh-l,0,Geldpreise konkretisiert (1.500/1.000/750/550/450 € je Altersgruppe); Veranstalter auf BMLEH via BÖL präzisiert; Deadline 2. April 2026 ergänzt; Altersgruppen (Klasse 3–4/5–6/7–8/9–10) ergänzt
+econo-me,0,Modus auf Team korrigiert
+econo-me,1,Teamgroesse 3-10 ergaenzt
+econo-me,2,Startup-/Pitch-Fehlsignale unterdrueckt
+econo-me,3,Preisstruktur und Gesamtwert >50.000 Euro ergaenzt
+egmo-deutschland,0,URL aktualisiert von /egmo-seminar-2026 auf Hauptseite; offizielle EGMO-Seite nicht direkt verlinkt auf mathe-wettbewerbe.de
+egmo-deutschland,1,"Preise präzisiert: Medaillen (Gold/Silber/Bronze) bei der EGMO, keine Geldpreise"
+egmo-deutschland,2,Teilnehmerzahl Finale: 4 (festes Teamkontingent)
+egoi-deutschland,0,"EGOI 2026 in Italien (Cesenatico), nicht Slowenien wie irrtümlich in manchen Quellen; Teamgröße auf 4 Personen gesetzt (Standardgröße EGOI-Teams); Teilnehmerzahl am deutschen Trainingsprogramm unbekannt"
+eit-health-i-days,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+eit-health-i-days,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+eit-jumpstarter-youth,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+eit-jumpstarter-youth,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+eit-jumpstarter,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+eit-jumpstarter,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+enactus-national-cup,0,neu ergänzt
+enactus-national-cup,1,Studierenden-Impact- und Social-Business-Profil ergänzt
+enactus-world-cup,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+enactus-world-cup,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+energiesparmeister,0,"Preisgeld konkretisiert: 2.500 € je Landessieger, 5.000 € Bundessieger-Gold, 1.000 € Sonderpreis"
+energiesparmeister,1,Teilnehmerzahl 2026: 55.000+ aus 440+ Schulen
+energiesparmeister,2,Termine 2026 eingetragen; Preisverleihung 26. Juni 2026 Berlin
+eoes,0,"Termin EOES 2026: 2.–9. Mai 2026 in Lund, Schweden"
+eoes,1,Auswahlseminar: 15.–18. April 2026
+eoes,2,Teilnehmerzahl: ca. 135 aus 23 Ländern (2024er Ausgabe als Referenz)
+esa-cansat-europe,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+esa-cansat-europe,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+esa-climate-detectives,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+esa-climate-detectives,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+eu-datathon,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+eu-datathon,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+eucys,0,neu ergänzt
+eucys,1,EU-Forschungsfinale und Preisarten ergänzt
+eurobot,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+eurobot,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+europaeischer-wettbewerb,0,Kategorie von Sprache zu Gesellschaft geaendert
+europaeischer-wettbewerb,1,Anmeldung 74. Wettbewerb ab 1. September 2026 ergaenzt
+europaeischer-wettbewerb,2,"Teamgroesse, kreative Formate und ca. 600 Bundespreise ergaenzt"
+european-best-engineering-competition,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+european-best-engineering-competition,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+european-charlemagne-youth-prize,0,neu ergänzt
+european-charlemagne-youth-prize,1,EU-Jugendpreis und Preisgeld ergänzt
+european-cybersecurity-challenge,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+european-cybersecurity-challenge,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+european-girls-olympiad-in-informatics,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+european-girls-olympiad-in-informatics,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+european-mathematical-cup,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+european-mathematical-cup,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+european-money-quiz-national-germany,0,URL auf Deutsche Hauptseite korrigiert (Seed hatte englische EBF-URL); Europafinale-Datum 19. Mai 2026 ergänzt; Preisbeträge aus Seed bestätigt
+european-money-quiz,0,Teamgroesse 2 und Alter 13-15 ergaenzt
+european-money-quiz,1,Startup-/Businessplan-Fehlsignale unterdrueckt
+european-money-quiz,2,Deutschland-Preisgeld und Europafinale 2026 ergaenzt
+european-physics-olympiad,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+european-physics-olympiad,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+european-rover-challenge,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+european-rover-challenge,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+european-social-innovation-competition,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+european-social-innovation-competition,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+european-space-design-competition,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+european-space-design-competition,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+european-statistical-competition,0,Kategorie von Wirtschaft auf Mathematik korrigiert
+european-statistical-competition,1,Business-/Startup-Fehlsignale unterdrueckt
+european-statistical-competition,2,400-Euro-Gift-Card Preisstruktur der europaeischen Stufe ergaenzt
+european-statistical-competition,3,Teamgroesse 1-3 ergaenzt
+european-youth-award,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+european-youth-award,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+euroskills,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+euroskills,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+exciting-physics,0,neu ergänzt
+exciting-physics,1,als Technik/Physik-Bauprojekt eingeordnet
+experimente-antworten,0,neu ergänzt
+experimente-antworten,1,Bayern-Facette und dreistufige Jahresstruktur ergänzt
+explore-science,0,Aufwand von hoch auf mittel korrigiert
+explore-science,1,Preislabel von reinem Bildungserlebnis auf Geld-/Sachpreise je Standort konkretisiert
+explore-science,2,Standortabhaengige Fristen ergaenzt
+fair-at-school,0,neu in lokalen Zusatzdatensatz aufgenommen
+filmtage-bayerischer-schulen,0,Einsendeschluss 12. August 2026 und Festival 15.-17. Oktober 2026 in Straubing verifiziert
+filmtage-bayerischer-schulen,1,Festival-/Workshop-/Preisverleihungsnutzen statt Geldpreis ergaenzt
+filmtage-bayerischer-schulen,2,Regionalbezug Bayern und Team-/Schulfilmformat praezisiert
+first-global-challenge,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+first-global-challenge,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+first-lego-league-challenge,0,Region auf international gesetzt
+first-lego-league-challenge,1,Aufwand auf hoch gesetzt
+first-lego-league-challenge,2,Teamgroesse 2-10 und Alter 9-16 ergaenzt
+first-lego-league-challenge,3,Kostenfacette auf kostenpflichtig gesetzt
+first-lego-league-explore,0,"Teilnahmealter präzisiert: 6–10 Jahre (Grundschulkinder), kein Klassenstufenformat"
+first-lego-league-explore,1,Kosten ergänzt: 199 € (Team) bzw. 635 € (Klassenformat) zzgl. Versand
+first-lego-league-explore,2,Keine nationalen Teilnehmerzahlen öffentlich verfügbar
+first-lego-league-explore,3,Kein Geldpreis; Preisformat ist Medaillen + Urkunden + 9 Anerkennungskategorien
+first-tech-challenge,0,neu ergänzt
+first-tech-challenge,1,Robotik- und Teamgröße als Matching-Signal ergänzt
+foerderpreis-deutscher-stahlbau,0,neu ergänzt
+foerderpreis-deutscher-stahlbau,1,Studierenden- und Bauingenieurprofil ergänzt
+formula-student-east,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+formula-student-east,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+formula-student-germany,0,neu ergänzt
+formula-student-germany,1,als Studierenden-/Engineeringformat markiert
+formula-student-netherlands,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+formula-student-netherlands,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+formula-student-uk,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+formula-student-uk,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+foyle-young-poets-of-the-year-award,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+foyle-young-poets-of-the-year-award,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+freestyle-physics,0,Kategorie Technik bestaetigt
+freestyle-physics,1,Preise als Sachpreise/Auszeichnungen ohne erfundene Euro-Betraege praezisiert
+freestyle-physics,2,Wettbewerbstage 2026 ergaenzt
+gamestalente,0,"Aufwand von hoch auf mittel gesetzt, weil Level-1-Beitrag frei und nicht zwingend mehrmonatiges Entwicklungsprojekt ist"
+gamestalente,1,2026-Frist als abgeschlossen markiert und nicht als offene Deadline fortgeschrieben
+gamestalente,2,"Top 50, kostenlose Akademie, Altersgrenze 13-16 und Kostenhinweise verifiziert"
+gcpc,0,neu ergänzt
+gcpc,1,Teamgröße 3 und Studierendenfokus ergänzt
+gelbe-hand-wettbewerb,0,neu ergänzt
+gelbe-hand-wettbewerb,1,Antirassismus- und Azubi-Zielgruppe ergänzt
+generation-euro,0,Kind als Aufgabe bestaetigt und Aufwand auf mittel gesetzt
+generation-euro,1,Teamgroesse 4-5 und Geldpreise 1.200/800/600 Euro ergaenzt
+generation-euro,2,Businessplan-/Startup-Fehlsignale unterdrueckt
+geschichtswettbewerb-des-bundespraesidenten,0,Altersgrenze bis 21 Jahre und Zweijahresrhythmus ergaenzt
+geschichtswettbewerb-des-bundespraesidenten,1,Start 1. September 2026 und Einsendeschluss 28. Februar 2027 ergaenzt
+geschichtswettbewerb-des-bundespraesidenten,2,"Preise, 2024/25-Teilnahmezahlen und Bundespreis-Funnel konkretisiert"
+global-goals-competition,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+global-goals-competition,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+global-peace-photo-award-children,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+global-peace-photo-award-children,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+global-student-entrepreneur-awards,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+global-student-entrepreneur-awards,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+goi-peace-foundation-essay-contest,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+goi-peace-foundation-essay-contest,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+google-capture-the-flag,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+google-capture-the-flag,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+gypt,0,"Preise präzisiert: CERN-Exkursion für Physics Champion, Buchpreise für Plätze 1–3"
+gypt,1,IYPT 2026 in Zürich vermerkt
+gypt,2,Bundeswettbewerb: über 80 Teilnehmende
+gypt,3,Veranstalter ergänzt: DPG + Uni Ulm + Wilhelm und Else Heraeus-Stiftung
+hackthebox-university-ctf,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+hackthebox-university-ctf,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+hackzurich,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+hackzurich,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+harvard-international-review-academic-writing-contest,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+harvard-international-review-academic-writing-contest,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+hessen-solarcup,0,neu ergänzt
+hessen-solarcup,1,Hessen-Facette und Solar-/Hardware-Signal ergänzt
+heureka-mensch-und-natur,0,neu in lokalen Zusatzdatensatz aufgenommen
+heureka-weltkunde,0,neu in lokalen Zusatzdatensatz aufgenommen
+himcm,0,neu ergänzt
+himcm,1,High-School-Modellierungsformat ergänzt
+hult-prize,0,neu ergänzt
+hult-prize,1,Social-Startup- und Pitchprofil ergänzt
+ibo,0,"IBO 2026 Ort: Vilnius, Litauen, 12.–19. Juli 2026"
+ibo,1,"Teilnehmerzahlen ergänzt: ca. 1.500 (Runde 1), 500–600 (Runde 2), 45 (Runde 3), 10–12 (Runde 4), 4 (IBO-Team)"
+ibo,2,Preise pro Runde detailliert ergänzt
+ibo,3,Studienstiftungsvorschlag für Nationalteam ergänzt
+icho,0,Region auf international gesetzt
+icho,1,Aufwand auf hoch gesetzt
+icho,2,IChO-Teamgroesse 4 und Rundenstruktur ergaenzt
+icho,3,Deadline der 1. Runde 2027 konkretisiert
+icpc-nwerc,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+icpc-nwerc,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+icpc-swerc,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+icpc-swerc,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+igem-competition,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+igem-competition,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+ijso,0,"Teilnehmerzahlen ergänzt (~5.000 Runde 1, 39 Finale)"
+ijso,1,"Internationale IJSO 2026: Sofia, Bulgarien"
+ijso,2,Anmeldezeitraum präzisiert: 1. Nov.–15. Jan.
+ijso,3,keine Geldpreise — nur Medaillen und Reise
+imagine-cup-junior,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+imagine-cup-junior,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+immc,0,neu ergänzt
+immc,1,Modellierungs- und Teamprofil ergänzt
+immerse-education-essay-competition,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+immerse-education-essay-competition,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+imo-auswahl,0,Name um offizielles Kürzel 'AIMO' ergänzt
+imo-auswahl,1,Qualifikationswege präzisiert (3 Wege: BWM Runde 2 / MO Bundesrunde / Jugend forscht Mathe)
+imo-auswahl,2,Runden-Details ergänzt: Top 16 → Seminare → Team 6
+imo-auswahl,3,region auf 'international' gesetzt (IMO ist internationaler Wettbewerb)
+informaticup,0,Studierenden-Zielgruppe und Projektcharakter ergänzt
+informaticup,1,keine nicht belegte Preisgeldsumme eingetragen
+informatik-biber,0,Preis 'Kleine Preise & Urkunden' bestätigt — keine €-Beträge öffentlich
+informatik-biber,1,Teilnehmerzahl ergänzt: über 580.000 (2025)
+informatik-biber,2,Wettbewerbszeitraum 2026 ergänzt: 9.–20. November
+informatik-olympiade-deutschland,0,"Name präzisiert: 'IOI-Auswahlwettbewerb Deutschland' (kein eigenständiger Wettbewerb, sondern Auswahlpfad)"
+informatik-olympiade-deutschland,1,"Termine 2026 (BOI Finnland, CEOI Slowenien, IOI Usbekistan) eingetragen"
+informatik-olympiade-deutschland,2,Runden-Preise differenziert
+international-astronomy-astrophysics-competition,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+international-astronomy-astrophysics-competition,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+international-biology-olympiad,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+international-biology-olympiad,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+international-brain-bee,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+international-brain-bee,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+international-chemistry-olympiad,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+international-chemistry-olympiad,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+international-chemistry-tournament,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+international-chemistry-tournament,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+international-earth-science-olympiad,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+international-earth-science-olympiad,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+international-economics-olympiad,0,neu ergänzt
+international-economics-olympiad,1,internationale Wirtschafts-Olympiade ergänzt
+international-geography-olympiad,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+international-geography-olympiad,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+international-history-olympiad,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+international-history-olympiad,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+international-junior-science-olympiad,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+international-junior-science-olympiad,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+international-linguistics-olympiad,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+international-linguistics-olympiad,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+international-mathematical-olympiad,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+international-mathematical-olympiad,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+international-mathematics-competition-students,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+international-mathematics-competition-students,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+international-olympiad-in-ai,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+international-olympiad-in-ai,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+international-olympiad-in-informatics,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+international-olympiad-in-informatics,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+international-philosophy-olympiad,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+international-philosophy-olympiad,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+international-physics-olympiad,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+international-physics-olympiad,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+international-physics-tournament,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+international-physics-tournament,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+international-space-settlement-design-competition,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+international-space-settlement-design-competition,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+international-youth-math-challenge,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+international-youth-math-challenge,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+internationaler-comic-wettbewerb-fuer-jugendliche,0,Kategorie von Sprache zu Kunst geaendert
+internationaler-comic-wettbewerb-fuer-jugendliche,1,Alter 12-20 und Gruppenbeitraege 2-10 ergaenzt
+internationaler-comic-wettbewerb-fuer-jugendliche,2,10. Ausgabe 2026/27 mit Thema Das Meer im Krieg ergaenzt
+invent-a-chip,0,Klassenstufe auf 8-13 korrigiert
+invent-a-chip,1,Modus auf beides gesetzt
+invent-a-chip,2,Aufwand auf hoch gesetzt
+invent-a-chip,3,Preisangaben ohne erfundene Euro-Betraege praezisiert
+ipho,0,Region auf international gesetzt
+ipho,1,Aufwand auf hoch gesetzt
+ipho,2,IPhO-Teamgroesse 5 und Rundenstruktur ergaenzt
+ipho,3,Deadline der 1. Runde 2027 konkretisiert
+iw-junior-schuelerfirmenwettbewerb,0,Region auf EU gesetzt wegen JA-Europe-Anschluss
+iw-junior-schuelerfirmenwettbewerb,1,Aufwand auf hoch gesetzt
+iw-junior-schuelerfirmenwettbewerb,2,Landes-/Bundes-/Europastufen und Bewertungsbereiche ergaenzt
+iynt,0,kind von 'aufgabe' (implizit durch Runden-Liste) auf 'projekt' korrigiert — Teams erarbeiten eigene Forschungsprojekte
+iynt,1,"Medaillenstruktur präzisiert: Gold 3 Teams, Silber 3 Teams, Bronze 9 Teams"
+iynt,2,Altersgruppe ergänzt: 12–16 Jahre
+iypt,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+iypt,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+ja-europe-company-of-the-year,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+ja-europe-company-of-the-year,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+ja-europe-enterprise-challenge,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+ja-europe-enterprise-challenge,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+james-dyson-award,0,neu ergänzt
+james-dyson-award,1,Design-Engineering-Fit ergänzt
+john-locke-essay-competition,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+john-locke-essay-competition,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+jugend-creativ,0,Finanz-/Business-Fehlsignale wegen Traeger Volksbanken/Raiffeisenbanken unterdrueckt
+jugend-creativ,1,57. Runde ab 1. Oktober 2026 und Thema Traumwelten ergaenzt
+jugend-creativ,2,Bundespreistraegerakademie und internationale Bildpreise ergaenzt
+jugend-debattiert,0,"Aufwand von niedrig auf mittel gesetzt, da mehrstufige Vorbereitung und Trainings relevant sind"
+jugend-debattiert,1,"Altersgruppen, Bundesfinale-Funnel und ideelle Preise ergaenzt"
+jugend-debattiert,2,Startup-/Technik-Fehlsignale unterdrueckt
+jugend-engagement-wettbewerb-rlp,0,neu ergänzt
+jugend-engagement-wettbewerb-rlp,1,"Rheinland-Pfalz-Facette, Förderpreis und Altersfenster ergänzt"
+jugend-forscht,0,"Preisgelder präzisiert: Regional (75/60/45 €), Landes-JuFo (250/200/150 €), Landes-JuFo-junior (150/100/75 €), Bundeswettbewerb (bis 3.000 €, Platz 1–5)."
+jugend-forscht,1,"Teilnehmerzahlen 2025 ergänzt: 10.350 Anmeldungen, 5.664 Projekte, 167 Bundesfinalteilnehmer."
+jugend-forscht,2,Anmeldeschluss 30.11.2025 und Bundeswettbewerb Herzogenaurach 28.–31.5.2026 ergänzt.
+jugend-forscht,3,"Sonderpreise (ISEF, EUCYS, Nobelpreisreise, Praktika) ergänzt."
+jugend-gruendet,0,"Preise präzisiert: keine Geldpreise für Top-3 Bundesfinale, stattdessen Reisen und Unternehmensbesuche"
+jugend-gruendet,1,Sonderpreise vollständig aufgelistet
+jugend-gruendet,2,Zielgruppe ergänzt: auch Azubis bis 23 Jahre
+jugend-gruendet,3,Ablauf auf 4 Phasen aufgeteilt
+jugend-jazzt,0,Band-/Ensembleformat ergänzt
+jugend-jazzt,1,zweijährlichen Bundesrhythmus in Rohdaten gesetzt
+jugend-komponiert,0,Musik-Projektwettbewerb ergänzt
+jugend-komponiert,1,Mentoring/Werkstatt als zentraler Preis ergänzt
+jugend-musiziert,0,"Modus auf beides und Aufwand auf hoch korrigiert, weil Regional-/Landes-/Bundesrunden intensive Vorbereitung erfordern"
+jugend-musiziert,1,Anmeldefenster fuer 2027 und Bundeswettbewerb 2026 ergaenzt
+jugend-musiziert,2,"Alters-/Zulassungsrahmen, Solo-/Ensemblecharakter und Preisarten ergaenzt"
+jugend-praesentiert,0,Kind von Aufgabe auf Hybrid korrigiert
+jugend-praesentiert,1,Modus auf beides korrigiert
+jugend-praesentiert,2,Coding-/Software-Fehlsignale unterdrueckt
+jugend-praesentiert,3,Alters-/Klassenangabe ab Klasse 7 bis 21 Jahre ergaenzt
+jugend-tanzt,0,Tanz als eigenes kreatives Teamformat ergänzt
+jugend-tanzt,1,zweijährlichen Bundesrhythmus in Rohdaten gesetzt
+jugend-testet,0,Kategorie von Wirtschaft auf Forschung korrigiert
+jugend-testet,1,Business-/Startup-Fehlsignale unterdrueckt
+jugend-testet,2,Preisgeld je Kategorie konkretisiert
+jugend-testet,3,Alter 12-19 Jahre ergaenzt
+jugend-und-wirtschaft,0,neu ergänzt
+jugend-und-wirtschaft,1,Wirtschaft plus Schreiben/Journalismus im Matching ergänzt
+jugenddemokratiepreis,0,neu ergänzt
+jugenddemokratiepreis,1,"Preisgeld, Alter und Frist ergänzt"
+jugendwettbewerb-informatik,0,Rundenstruktur aktualisiert: ab 2026 Levels Bronze/Silber/Gold statt Altersgruppen
+jugendwettbewerb-informatik,1,Runde 3 ergänzt (Ist-Daten nannten nur 'Trainingsaufgaben' und 'Wettbewerb')
+jugendwettbewerb-informatik,2,Teilnehmerzahlen ergänzt: Runde 1 (2026): 73.272; Runde 2: 30.502
+jugendwettbewerb-informatik,3,Preise präzisiert: Sachpreise ab Gold in Runde 2; girls@BWINF Schulpreis bis 200 €
+junction-hackathon,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+junction-hackathon,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+junior-ing,0,neu in lokalen Zusatzdatensatz aufgenommen
+juvenes-translatores,0,"Preise präzisiert: 3-Tage-Reise Brüssel auf EU-Kosten, kein Geldpreis"
+juvenes-translatores,1,"Teilnehmerzahlen ergänzt: 3004 Schüler, 716 Schulen (2025/26)"
+juvenes-translatores,2,"Deadlines 2026/27 ergänzt: Schulanmeldung 1. Sep. – 12. Okt. 2026, Wettbewerbstag 26. Nov. 2026"
+kaenguru-der-mathematik,0,prize-Beschreibung präzisiert: Urkunde + Knobelspiel für alle (kein Ranking-Preis)
+kaenguru-der-mathematik,1,participants_total auf 920.000 (2026) aktualisiert
+kaenguru-der-mathematik,2,Nächster Termin: 8. April 2027 vermerkt
+krypto-im-advent,0,neu in lokalen Zusatzdatensatz aufgenommen
+landeswettbewerb-deutsche-sprache-literatur-bw,0,neu ergänzt
+landeswettbewerb-deutsche-sprache-literatur-bw,1,Baden-Württemberg-Facette und Oberstufenprofil ergänzt
+landeswettbewerb-mathematik-baden-wuerttemberg,0,Bundesland-Facette Baden-Württemberg ergänzt
+landeswettbewerb-mathematik-baden-wuerttemberg,1,Preistext konservativ aus offiziellen Angaben abgeleitet
+landeswettbewerb-mathematik-bayern,0,Bundesland-Facette Bayern ergänzt
+landeswettbewerb-mathematik-bayern,1,Förder-/Seminarpreis statt erfundener Geldsumme eingetragen
+lange-nacht-der-mathematik,0,neu in lokalen Zusatzdatensatz aufgenommen
+leo-leo-como-lees,0,Regionalen Charakter und Niveaus A1-B2 ergaenzt
+leo-leo-como-lees,1,Preisarten auf Urkunden/Sachpreise/Gutscheine konkretisiert
+leo-leo-como-lees,2,Fristen als landesabhaengig markiert und Bayern-Stichtag 31. Dezember aufgenommen
+leo-leo-sh,0,URL war aktuell und korrekt
+leo-leo-sh,1,Teilnehmerzahl 2026: ca. 1.800 aus 27 Schulen
+leo-leo-sh,2,"Preise: keine Geldpreise belegt, nur Urkunden/Kleinpreise"
+lions-international-peace-poster-contest,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+lions-international-peace-poster-contest,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+loreal-brandstorm,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+loreal-brandstorm,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+manga-wettbewerb-der-djg-berlin,0,Einsendeschluss 31. August 2026 ergaenzt
+manga-wettbewerb-der-djg-berlin,1,Drei Alterskategorien und Gruppenmoeglichkeit ergaenzt
+manga-wettbewerb-der-djg-berlin,2,Preisarten auf Sach-/Sonderpreise und Ausstellung konkretisiert
+margot-friedlaender-preis,0,neu ergänzt
+margot-friedlaender-preis,1,Erinnerungskultur-/Engagementprofil ergänzt
+mate-rov-competition,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+mate-rov-competition,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+math-plus-adventskalender,0,Name präzisiert: 'MATH+ Adventskalender' (statt 'MATH+ Advent Calendar')
+math-plus-adventskalender,1,"Teilnehmerzahl ergänzt: ca. 5.862 (aus 54 Ländern, Stand 2022)"
+math-plus-adventskalender,2,"Preisverleihung 2026: 23. Januar 2026, Audimax FU Berlin, ca. 650 Gewinner"
+mathe-im-advent,0,"Veranstalter präzisiert: Deutsche Mathematiker-Vereinigung (DMV), nicht 'Mathe im Leben gGmbH'"
+mathe-im-advent,1,"Preise: keine €-Beträge, nur Sachpreise"
+mathe-im-advent,2,"Teilnehmerzahl aus kumuliertem Wert seit 2008 (1,9 Mio.)"
+mathematik-ohne-grenzen,0,als Mathe-Teamformat ergänzt
+mathematik-ohne-grenzen,1,keine festen Geldpreise eingetragen
+mathematik-olympiade,0,"official_url korrigiert auf https://www.mathematik-olympiaden.de/ (Trägerseite); Ist-Daten enthielten mathe-wettbewerbe.de-Link (der auch gültig ist, aber weiterleitet)"
+mathematik-olympiade,1,grade_label von 'unbekannt' auf 'Klasse 3–13' präzisiert
+mathematik-olympiade,2,Preise je Runde ergänzt; genaue €-Beträge für Bundesrunde nicht öffentlich ausgewiesen → null + Hinweis
+mathematik-wettbewerb-hessen,0,neu ergänzt
+mathematik-wettbewerb-hessen,1,Hessen-Facette und dreistufige Struktur ergänzt
+mathematikwettbewerb-grundschulen-nrw,0,neu ergänzt
+mathematikwettbewerb-grundschulen-nrw,1,Grundschule und NRW-Facette ergänzt
+mcm-icm,0,neu ergänzt
+mcm-icm,1,Studierenden-Modellierungsformat ergänzt
+microsoft-imagine-cup,0,neu ergänzt
+microsoft-imagine-cup,1,Tech-/AI-Studierendenformat ergänzt
+middle-european-mathematical-olympiad,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+middle-european-mathematical-olympiad,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+moon-camp-challenge,0,Kategorie von Umwelt auf Technik korrigiert
+moon-camp-challenge,1,Nachhaltigkeits-Fehlsignal unterdrueckt
+moon-camp-challenge,2,Reward-Struktur Zertifikat/Galerie/Livestream konkretisiert
+mydigitalworld,0,neu in lokalen Zusatzdatensatz aufgenommen
+naboj-mathematik,0,als internationales Mathe-Teamformat ergänzt
+naboj-mathematik,1,Teamgröße 5 ergänzt
+nasa-human-exploration-rover-challenge,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+nasa-human-exploration-rover-challenge,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+nasa-space-apps-challenge,0,neu ergänzt
+nasa-space-apps-challenge,1,Hackathon-/Datenprofil ergänzt
+natex-hamburg,0,neu ergänzt
+natex-hamburg,1,Hamburg-Facette und Experimentalformat ergänzt
+natur-im-fokus,0,"Aufwand von hoch auf mittel gesetzt, weil Fotoeinreichung statt mehrmonatigem Pflichtprojekt"
+natur-im-fokus,1,"Altersklassen, Bayern-Motivpflicht, Kategorien 2026 und Einsendeschluss 30. September 2026 ergaenzt"
+natur-im-fokus,2,"Preisstruktur mit Erlebniswochenende, Jahresabos, Buechern und Sonderpreisen verifiziert"
+ocean-awareness-contest,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+ocean-awareness-contest,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+otto-wels-preis,0,neu ergänzt
+otto-wels-preis,1,Altersfenster und Demokratie-Matching ergänzt
+pangea-mathematikwettbewerb,0,Teilnehmerzahl auf ~67.000 (2025) konkretisiert; Runden-Bezeichnung 'Zwischenrunde' statt 'Zweite Runde' laut offiziellem Wortlaut; €-Beträge nicht öffentlich verfügbar
+philosophiearena-ki-runde,0,Kategorie von 'kunst' auf 'gesellschaft' geändert (Philosophie/Ethik-Wettbewerb)
+philosophiearena-ki-runde,1,Preise präzisiert: 15–16 Preisträger × 100 € (belegt für 2024 und 2025)
+philosophiearena-ki-runde,2,Deadline ergänzt: 12. Okt. 2025 für Zyklus 2025/26
+philosophiearena-ki-runde,3,Name präzisiert: 'Thematische Runde' (nicht 'KI-Runde' – das war nur das Thema 2024)
+philosophiearena,0,Kategorie von Kunst zu Gesellschaft geaendert
+philosophiearena,1,Preisgeld 15 x 100 Euro und Klassen 5-13 ergaenzt
+philosophiearena,2,Offene Beitragsformen und Gruppenmoeglichkeit ergaenzt
+philosophieolympiade-suedtirol,0,"Deadlines 2026 ergänzt: Schulrunde bis 15.02., Mini-Akademie 26.02., Landesfinale 27.02., IPO 14.–17. Mai 2026 Warschau"
+philosophieolympiade-suedtirol,1,Keine Geldpreise nachgewiesen; Reise zur IPO als Hauptpreis bestätigt
+philosophieolympiade-suedtirol,2,Teilnehmerzahlen nicht öffentlich verfügbar
+philosophischer-essay,0,Aufwand von niedrig auf mittel gesetzt
+philosophischer-essay,1,Geldpreis-Signal entfernt; Preise sind ideell/Sach/Studienstiftung/IPO-Reise
+philosophischer-essay,2,"Winterakademie 26, Top 5 und IPO-Team 2 als Funnel ergaenzt"
+physik-im-advent,0,neu in lokalen Zusatzdatensatz aufgenommen
+picoctf,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+picoctf,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+planspiel-boerse,0,Kind von Business auf Hybrid/Planspiel korrigiert
+planspiel-boerse,1,Startup-/Pitch-Fehlsignale unterdrueckt
+planspiel-boerse,2,Termine der Spielrunde 2026 konkretisiert
+prix-ars-electronica-u19,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+prix-ars-electronica-u19,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+prix-des-lyceens-allemands,0,neu ergänzt
+prix-des-lyceens-allemands,1,französische Literaturjury als eigenes Format ergänzt
+queens-commonwealth-essay-competition,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+queens-commonwealth-essay-competition,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+red-bull-basement,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+red-bull-basement,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+regeneron-isef,0,neu ergänzt
+regeneron-isef,1,internationales Science-Fair-Finale ergänzt
+reply-code-challenge,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+reply-code-challenge,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+reply-cyber-security-challenge,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+reply-cyber-security-challenge,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+rise-global-winners,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+rise-global-winners,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+robocupjunior-germany,0,Region international bestaetigt wegen Anschluss an RoboCupJunior
+robocupjunior-germany,1,Funnel mit regionaler Qualifikation und German Open ergaenzt
+robocupjunior-germany,2,Preislabel auf Qualifikation/Trophaeen statt Geldpreise praezisiert
+roborave-international,0,neu ergänzt
+roborave-international,1,Robotik-Challengeprofil ergänzt
+robosub,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+robosub,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+robotex-international,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+robotex-international,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+romania-master-of-mathematics,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+romania-master-of-mathematics,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+romania-master-of-physics,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+romania-master-of-physics,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+russisch-wettbewerbe-nrw,0,Zwei Formate präzisiert (Bundescup + Olympiade); Preisdetails ergänzt; Deadlines unbekannt
+sae-aero-design,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+sae-aero-design,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+samsung-solve-for-tomorrow,0,"Kategorie von Informatik zu Technik geaendert, weil das Format technologie- und impactorientiert ist"
+samsung-solve-for-tomorrow,1,"Kind auf business gesetzt, da Pitch, Foerderbudget und Impact-Phase zentrale Bestandteile sind"
+samsung-solve-for-tomorrow,2,"22.500-Euro-Foerderbudget, Idea-Camp-Funnel und 12/6/3-Auswahl ergaenzt"
+schneider-go-green,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+schneider-go-green,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+schueler-experimentieren,0,"Name korrigiert: offizielle Bezeichnung ist 'Jugend forscht junior' (nicht 'Schüler experimentieren', das ist der frühere Name); Preise konkretisiert: 75 € Regional, 150 € Land; kein Bundeswettbewerb in dieser Sparte (Ausnahme einige Länder); Anmeldeschluss 30. Nov. 2025 ergänzt"
+schuelerwettbewerb-landtag-bw,0,neu ergänzt
+schuelerwettbewerb-landtag-bw,1,Baden-Württemberg-Facette und Preisarten ergänzt
+schuelerwettbewerb-zur-politischen-bildung,0,Zielgruppe auf Klassen/Kurse/AGs Klasse 4-12 praezisiert
+schuelerwettbewerb-zur-politischen-bildung,1,Einsendeschluss 3. Dezember 2026 und Online-Portal-Start ergaenzt
+schuelerwettbewerb-zur-politischen-bildung,2,"350 Preise, 11 Klassenfahrten und Geldpreise 2.000 bis 100 Euro ergaenzt"
+schuelerzeitungswettbewerb-der-laender,0,Bundesrunde ueber Landeswettbewerbe und Sonderpreise praezisiert
+schuelerzeitungswettbewerb-der-laender,1,31. Januar 2026 als Ende der Runde 2025/26 und 33 Siegerzeitungen ergaenzt
+schuelerzeitungswettbewerb-der-laender,2,Preisverleihung im Bundesrat und Sonderpreise bis 1.000 Euro ergaenzt
+schulbanker-live-finale,0,Geldpreise konkretisiert: Schule 4.000/3.000/2.000 €; Team 500/400/300 €; Planspielphase-Zeitraum ergänzt (Nov. 2025–Feb. 2026); Live-Finale-Datum 25.–27. April 2026 Berlin ergänzt; Teilnehmerzahl 3.189/769 Teams ergänzt
+schulbanker,0,Kind von Business auf Hybrid/Planspiel korrigiert
+schulbanker,1,Startup-/Businessplan-Fehlsignale unterdrueckt
+schulbanker,2,Top-20-Finale und Geldpreise konkretisiert
+schultheater-der-laender,0,"Bewerbungsschluss 30. April 2026, Festivalort Frankfurt und Festivaldaten ergaenzt"
+schultheater-der-laender,1,Kostenfacette mit 80 Euro Eigenanteil und uebernommenen Reisekosten ergaenzt
+schultheater-der-laender,2,Teamgroesse und Festivalfunnel ergaenzt
+schulwettbewerb-zur-entwicklungspolitik,0,Naechste Runde 2027/28 und beendetem Status der Runde 2025/26 ergaenzt
+schulwettbewerb-zur-entwicklungspolitik,1,"Preisstruktur mit ueber 50.000 Euro, Hauptpreisen, Anerkennungspreisen und Schulpreisen ergaenzt"
+schulwettbewerb-zur-entwicklungspolitik,2,Nachhaltigkeits-/Entwicklungspolitik-Facetten und Startup-Suppression ergaenzt
+shell-eco-marathon,0,neu ergänzt
+shell-eco-marathon,1,Energie-/Fahrzeugtechnikprofil ergänzt
+social-impact-award,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+social-impact-award,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+solar-decathlon-europe,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+solar-decathlon-europe,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+solarmobil-deutschland,0,DM-Termin 25./26. September 2026 in Dortmund bestaetigt
+solarmobil-deutschland,1,Teilnehmerzahl 2025/DM-Feld 130 ergaenzt
+solarmobil-deutschland,2,Kostenfacette auf gering gesetzt wegen Materialbedarf
+solo-sprachenturnier,0,"Aufwand von niedrig auf hoch gesetzt, weil es ein mehrtaegiges Bundesfinale fuer Qualifizierte ist"
+solo-sprachenturnier,1,"Konkrete Preisstruktur 2025 mit ISLI-Stipendium, 300 Euro, 250 Euro und Sonderpreisen ergaenzt"
+solo-sprachenturnier,2,Nicht als niedrigschwelliger Einstieg markiert; low_barrier unterdrueckt
+sony-world-photography-awards-youth,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+sony-world-photography-awards-youth,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+startup-teens-challenge,0,Modus auf beides korrigiert
+startup-teens-challenge,1,Team-/Finalgroesse und 7 x 10.000 Euro Preisgeld konkretisiert
+startup-teens-challenge,2,Funnel Top 5 je Kategorie -> 21 Finalteams -> 7 Siegerteams ergaenzt
+stem-racing-germany,0,neu ergänzt
+stem-racing-germany,1,"Engineering-, Prototyping- und Pitch-Signale ergänzt"
+stockholm-junior-water-prize,0,neu ergänzt
+stockholm-junior-water-prize,1,Wasser-/Umweltfokus und Altersfenster ergänzt
+tag-der-mathematik,0,URL der Ist-Daten (https://zfm.education/tdm/) bestätigt — korrekt
+tag-der-mathematik,1,"Zielgruppe präzisiert: ausschließlich Jahrgangsstufe 12 (Q1/2), nicht allgemeine Schüler"
+tag-der-mathematik,2,Teamgröße: 3–5 Schüler (Ist-Daten nicht spezifiziert)
+tag-der-mathematik,3,"Standorte 2026: 9 Orte (Bensheim, Darmstadt, Erlangen, Frankfurt, Fulda, Ingolstadt, Kassel, Münster, Wetzlar)"
+tag-der-mathematik,4,Preis 'Bücher & Förderplätze' teilweise bestätigt (Buchpreise ja; MODWO-Stipendium als Förderung); keine €-Beträge öffentlich verfügbar
+team-beruf-azubiturnier,0,Kategorie von 'wirtschaft' zu 'sprache' geändert (Fremdsprachenwettbewerb)
+team-beruf-azubiturnier,1,Preisbeträge nicht öffentlich — null
+team-beruf-azubiturnier,2,"Teilnehmerzahlen 2025 ergänzt (219 Gruppen, 12 Finalteams)"
+team-beruf-azubiturnier,3,Azubiturnier-Ort 2026: Mannheim (nicht Köln wie 2025)
+team-schule-sprachenfest,0,URL aktualisiert auf spezifische Team-Schule-Seite
+team-schule-sprachenfest,1,Sprachenfest 2026: 18.–20. Juni in Dachau (Bayern) ergänzt
+team-schule-sprachenfest,2,Anmeldedeadline ergänzt: 6. Oktober; Einreichungsdeadline: 15. Februar
+team-schule-sprachenfest,3,Genaue Geldpreisbeträge bundesweit nicht veröffentlicht
+technovation-girls,0,Alter von 10-18 auf 8-18 korrigiert
+technovation-girls,1,Teamgroesse 1-5 ergaenzt
+technovation-girls,2,Aufwand auf hoch gesetzt
+technovation-girls,3,Scholarships/Awards und World-Summit-Funnel ergaenzt
+the-big-challenge,0,Klassen 3–9 ergänzt (Seed hatte keine Klassen); Teilnehmerzahl ~250.000 ergänzt; Preisdetails konkretisiert
+theatertreffen-der-jugend,0,Bewerbungen 2026 und sieben ausgewaehlte Produktionen ergaenzt
+theatertreffen-der-jugend,1,Preis als Festival-Einladung mit uebernommenen Reise-/Unterkunfts-/Verpflegungskosten konkretisiert
+theatertreffen-der-jugend,2,Bewerbungen fuer 2027 ab Oktober 2026 ergaenzt
+theo-schreibwettbewerb,0,neu ergänzt
+theo-schreibwettbewerb,1,Literatur-/Schreibprofil ergänzt
+thought-for-food-challenge,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+thought-for-food-challenge,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+toyota-dream-car-art-contest,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+toyota-dream-car-art-contest,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+treffen-junge-musikszene,0,"Bewerbungsschluss 31. Juli 2026, Festivaldaten und Alter 11-21 ergaenzt"
+treffen-junge-musikszene,1,Science-/Research-/Experiment-Fehlsignale wegen Klangexperimente unterdrueckt
+treffen-junge-musikszene,2,Preis als Festival-/Workshop-Einladung konkretisiert
+treffen-junger-autorinnen,0,"Bewerbungsschluss 15. Juli 2026, Festivaldaten und Alter 11-21 ergaenzt"
+treffen-junger-autorinnen,1,"Longlist-Feedback, Buchscheck und Literaturzeitschriften-Abo ergaenzt"
+treffen-junger-autorinnen,2,"Aufwand von hoch auf mittel gesetzt, weil einzelne Textarbeit statt mehrmonatiger Projektpflicht"
+tycoon-enterprise-competition,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+tycoon-enterprise-competition,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+umbruchszeiten,0,neu ergänzt
+umbruchszeiten,1,historisch-politisches Teamformat ergänzt
+up-and-coming,0,"Deadline nicht auf Fruehjahr/Sommer geschaetzt, sondern als abgelaufener Drehbuchpreis 2026 plus unbekannter naechster Filmfestival-Termin markiert"
+up-and-coming,1,"Alter bis 27 Jahre, Zweijahres-Filmfestivalrhythmus und Drehbuchpreis 2026 ergaenzt"
+up-and-coming,2,Startup-/Business-/Hardware-Fehlsignale unterdrueckt
+vex-ai-robotics-competition,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+vex-ai-robotics-competition,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+vex-air-drone-competition,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+vex-air-drone-competition,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+vex-iq-robotics-competition,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+vex-iq-robotics-competition,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+vex-v5-robotics-competition,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+vex-v5-robotics-competition,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+vorlesewettbewerb,0,"Funnel mit 550.000 Kindern, ca. 7.200 Schulen, 7.000 Schulsieger:innen und 16 Finalist:innen ergaenzt"
+vorlesewettbewerb,1,Meldeschluss 15. Dezember und konkrete Phasen ergaenzt
+vorlesewettbewerb,2,"Preise als Urkunden, Buecher, Buecherschecks und Finalauszeichnung konkretisiert"
+wirtschaftswissen-im-wettbewerb,0,neu ergänzt
+wirtschaftswissen-im-wettbewerb,1,als niedrigschwelliger Wirtschafts-Aufgabenwettbewerb markiert
+world-robot-olympiad,0,Teamgroesse 2-3 und Alter 8-22 ergaenzt
+world-robot-olympiad,1,Kostenfacette auf kostenpflichtig gesetzt
+world-robot-olympiad,2,Teilnehmer-/Finalzahlen aus WRO-Research konsolidiert
+world-scholars-cup,0,neu ergänzt
+world-scholars-cup,1,Teamgröße und internationale Runden ergänzt
+world-schools-debating-championships,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+world-schools-debating-championships,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+worldrobotolympiad-future-innovators,0,"Weltfinale 2026 in Puerto Rico (8.–10. Dez.) ergänzt; Deutschlandfinale-Datum und -Ort (Trier, 19.–20. Juni) konkretisiert; Teilnehmerzahl >1.000 Teams DE ergänzt"
+worldrobotolympiad-robomission,0,"Preise präzisiert: keine Geldpreise, Trophäen + Weltfinale-Ticket"
+worldrobotolympiad-robomission,1,Zeitplan 2026 ergänzt
+worldrobotolympiad-robomission,2,"Teilnehmerzahlen ergänzt (>1.000 angemeldet, ~140 im Finale)"
+worldrobotolympiad-robomission,3,Altersklassen konkretisiert
+worldskills-competition,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+worldskills-competition,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+yes-young-economic-solutions,0,Kategorie von Wirtschaft auf Gesellschaft korrigiert
+yes-young-economic-solutions,1,Startup-/Pitch-Fehlsignale unterdrueckt
+yes-young-economic-solutions,2,Projektfoerderung bis 1.000 Euro und Kostenuebernahme ergaenzt
+young-economic-solutions-case-format,0,Veranstalter aktualisiert: Joachim Herz Stiftung + Deutsche KlimaStiftung
+young-economic-solutions-case-format,1,Preis konkretisiert: Projektförderung bis 1.000 € für Regionalsieger; Bundesfinale-Preise nicht beziffert
+young-economic-solutions-case-format,2,Termine 2026-Regionalfinale eingetragen (Nord/West/Ost)
+young-inventors-prize,0,neu ergänzt
+young-inventors-prize,1,Erfinder:innen- und SDG-Profil ergänzt
+young-reporters-for-the-environment,0,Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe
+young-reporters-for-the-environment,1,"Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+zwischentraeume-architekturwettbewerb,0,neu ergänzt
+zwischentraeume-architekturwettbewerb,1,"Berlin-Facette, Architektur-/Designsignal und Abgabedatum ergänzt"

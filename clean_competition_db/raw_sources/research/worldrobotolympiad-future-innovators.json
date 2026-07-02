@@ -1,0 +1,43 @@
+{
+  "id": "worldrobotolympiad-future-innovators",
+  "name": "WRO Future Innovators",
+  "official_url": "https://www.worldrobotolympiad.de/",
+  "category": "technik",
+  "category_changed": false,
+  "category_note": "",
+  "labels": {
+    "kind": "projekt",
+    "modus": "team",
+    "region": "international",
+    "effort": 3,
+    "audience": ["schueler"],
+    "grade_label": "8–22 Jahre (Teams 2–3 Personen + Coach)",
+    "notes": "Variante von world-robot-olympiad; Thema 2026: Robots Meet Culture; Deutschlandfinale 19.–20. Juni 2026 in Trier; Weltfinale 8.–10. Dez. 2026 in Puerto Rico"
+  },
+  "prize": {
+    "label": "Trophäen, Zertifikate, Qualifikation für WRO-Weltfinale und Open Championships",
+    "types": ["reise", "sachpreis"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Regionale Wettbewerbe (April–Juni 2026)", "prize": "Qualifikation fürs Deutschlandfinale; Urkunden/Trophäen"},
+      {"round": "Deutschlandfinale Trier (19.–20. Juni 2026)", "prize": "Trophäen; Qualifikation für Weltfinale Puerto Rico und Open Championships (Europa: Kroatien, Asien: Indien, Amerika: USA)"},
+      {"round": "WRO Weltfinale Puerto Rico (8.–10. Dez. 2026)", "prize": "Internationaler Sieger-Titel; Trophäen; Sonderpreise (z. B. Aramco Innovation Award); keine öffentlich ausgewiesenen €-Beträge"}
+    ]
+  },
+  "funnel": [
+    {"name": "Regionale Wettbewerbe (>1.000 Teams DE)", "count": 1115},
+    {"name": "Deutschlandfinale", "count": 140},
+    {"name": "WRO Weltfinale", "count": null}
+  ],
+  "deadline": {"date": "2026-06-20", "text": "Deutschlandfinale 19.–20. Juni 2026 in Trier (Regionale Wettbewerbe April–Juni 2026)"},
+  "participants_total": 1115,
+  "participants_final": 140,
+  "blurb": "Die WRO Future Innovators entwickeln eine eigene intelligente Robotiklösung zum Jahresthema (2026: Robots Meet Culture) und präsentieren sie einer Jury. Der Wettbewerb führt über regionale Runden und das Deutschlandfinale in Trier bis zum Weltfinale in Puerto Rico.",
+  "sources": [
+    "https://www.worldrobotolympiad.de/",
+    "https://www.worldrobotolympiad.de/saison-2026/deutschlandfinale",
+    "https://wro-association.org/wro-2025-concludes-host-2026-revealed/"
+  ],
+  "corrections": ["Weltfinale 2026 in Puerto Rico (8.–10. Dez.) ergänzt; Deutschlandfinale-Datum und -Ort (Trier, 19.–20. Juni) konkretisiert; Teilnehmerzahl >1.000 Teams DE ergänzt"],
+  "confidence": "high"
+}

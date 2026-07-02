@@ -1,0 +1,41 @@
+{
+  "id": "jugend-engagement-wettbewerb-rlp",
+  "name": "Jugend-Engagement-Wettbewerb Rheinland-Pfalz",
+  "official_url": "https://wir-tun-was.rlp.de/foerdermoeglichkeiten/jugend-engagement-wettbewerb",
+  "category": "gesellschaft",
+  "category_changed": false,
+  "category_note": "Engagement- und Wirkungsprojekte, thematisch offen.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "beides",
+    "region": "de",
+    "effort": 2,
+    "audience": ["schueler", "junge_erwachsene"],
+    "grade_label": "12-27 Jahre",
+    "notes": "Förderwettbewerb für junge Engagementprojekte in Rheinland-Pfalz."
+  },
+  "age_min": 12,
+  "age_max": 27,
+  "facets": {"bundesland": "rheinland-pfalz"},
+  "prize": {
+    "label": "500 Euro Projektförderung für ausgewählte Ideen",
+    "types": ["geld", "mentoring", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Ideeneinreichung", "prize": "Projektidee für Engagement einreichen"},
+      {"round": "Auswahl", "prize": "500 Euro Unterstützung für ausgewählte Jugendprojekte"}
+    ]
+  },
+  "funnel": [
+    {"name": "Idee", "count": null},
+    {"name": "Bewerbung", "count": null},
+    {"name": "Förderung / Umsetzung", "count": null}
+  ],
+  "deadline": {"date": null, "text": "Bewerbungsphase jährlich bis Herbst; aktuelle Frist auf der offiziellen Seite"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Der Jugend-Engagement-Wettbewerb Rheinland-Pfalz fördert junge Projektideen mit gesellschaftlicher Wirkung. Er passt zu lokalen Initiativen, Umwelt-, Kultur-, Sozial- und Demokratieprojekten, die umgesetzt werden sollen.",
+  "sources": ["https://wir-tun-was.rlp.de/foerdermoeglichkeiten/jugend-engagement-wettbewerb"],
+  "corrections": ["neu ergänzt", "Rheinland-Pfalz-Facette, Förderpreis und Altersfenster ergänzt"],
+  "confidence": "medium"
+}

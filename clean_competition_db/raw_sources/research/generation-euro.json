@@ -1,0 +1,50 @@
+{
+  "id": "generation-euro",
+  "name": "Generation Euro Students' Award",
+  "official_url": "https://generationeuro.eu/",
+  "category": "wirtschaft",
+  "category_changed": false,
+  "category_note": "Geldpolitik-/Finanzbildungswettbewerb, kein Startup- oder Businessplanwettbewerb",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "team",
+    "region": "eu",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "Sekundarstufe II; typischerweise 16-19 Jahre",
+    "notes": "Teams aus 4-5 Schueler:innen plus Lehrkraft; Online-Quiz, Projektarbeit/geldpolitische Entscheidung und nationales Finale."
+  },
+  "prize": {
+    "label": "Nationale Geldpreise 1.200/800/600 Euro, Urkunden und EZB-/Bundesbank-Begegnung",
+    "types": ["geld", "reise", "sachpreis", "netzwerk"],
+    "total_value_eur": 2600,
+    "per_round": [
+      {"round": "Online-Quiz", "prize": "Qualifikation fuer die zweite Runde"},
+      {"round": "Projektarbeit", "prize": "Ausarbeitung einer geldpolitischen Entscheidung und Qualifikation der besten Teams fuer das Finale"},
+      {"round": "Nationales Finale", "prize": "1. Platz 1.200 Euro, 2. Platz 800 Euro, 3. Platz 600 Euro; Urkunde mit Unterschrift des Bundesbankpraesidenten"},
+      {"round": "Eurosystem-Event", "prize": "Siegerteams aus teilnehmenden Laendern werden zur EZB/Bundesbank-Begegnung eingeladen"}
+    ]
+  },
+  "funnel": [
+    {"name": "Online-Quiz", "count": null},
+    {"name": "Projektarbeit", "count": null},
+    {"name": "Nationales Finale", "count": 3},
+    {"name": "Eurosystem-Event", "count": null}
+  ],
+  "deadline": {"date": null, "text": "Start typischerweise im Oktober; nationale Finalrunde im Fruehjahr"},
+  "participants_total": null,
+  "participants_final": 3,
+  "blurb": "Generation Euro ist ein Geldpolitik-Wettbewerb von EZB, Bundesbank und weiteren Zentralbanken. Schuelerteams analysieren Preisstabilitaet und geldpolitische Entscheidungen und pitchen ihre Entscheidung vor einer nationalen Jury.",
+  "age_min": 16,
+  "age_max": 19,
+  "team_size": {"min": 4, "max": 5},
+  "fit_suppress": ["startup", "business_model", "entrepreneurship", "pitch", "project", "presentation"],
+  "facets": {"themen": ["wirtschaft", "finanzen", "politik"], "formate": ["aufgaben", "quiz", "recherche"], "kosten": "kostenlos", "praesenz": ["hybrid"]},
+  "sources": [
+    "https://generationeuro.eu/",
+    "https://generationeuro.eu/fr-lu/node/169891?language_content_entity=de-de",
+    "https://www.bundesbank.de/de/presse/pressenotizen/bundesbank-startet-jaehrlichen-schuelerwettbewerb-898224"
+  ],
+  "corrections": ["Kind als Aufgabe bestaetigt und Aufwand auf mittel gesetzt", "Teamgroesse 4-5 und Geldpreise 1.200/800/600 Euro ergaenzt", "Businessplan-/Startup-Fehlsignale unterdrueckt"],
+  "confidence": "medium"
+}

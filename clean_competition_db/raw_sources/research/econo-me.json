@@ -1,0 +1,48 @@
+{
+  "id": "econo-me",
+  "name": "econo=me Wettbewerb Wirtschaft und Finanzen",
+  "official_url": "https://econo-me.de/",
+  "category": "wirtschaft",
+  "category_changed": false,
+  "category_note": "Wirtschaftsbildungs- und Kreativ-/Recherchewettbewerb, kein Startup- oder Pitch-Wettbewerb",
+  "labels": {
+    "kind": "projekt",
+    "modus": "team",
+    "region": "de",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "Klasse 7-13; Gruppen 3-10 Schueler:innen",
+    "notes": "Sekundarstufe I und II werden getrennt bewertet; Beitraege koennen z. B. Video, Podcast, Zeitung, Comic oder digitales Format sein."
+  },
+  "prize": {
+    "label": "Preise im Gesamtwert von ueber 50.000 Euro; u. a. iPad, Klassenfahrt nach Frankfurt/Bundesbank, AirPods, Beamer und Gutscheine",
+    "types": ["sachpreis", "reise", "netzwerk"],
+    "total_value_eur": 50000,
+    "per_round": [
+      {"round": "Einreichung", "prize": "Gruppenbeitrag bis zum Einsendeschluss"},
+      {"round": "Jurywertung", "prize": "Je Sekundarstufe werden die besten fuenf Beitraege praemiert"},
+      {"round": "1. Preis", "prize": "Apple iPad 128 GB und Tagesausflug nach Frankfurt/Main mit Besuch der Deutschen Bundesbank und des Geldmuseums fuer die ganze Klasse"},
+      {"round": "Weitere Preise", "prize": "AirPods, Mini-Beamer, City-Escape-/Teamtag und Eventim-Gutscheine je Platzierung"}
+    ]
+  },
+  "funnel": [
+    {"name": "Beitrag erstellen", "count": null},
+    {"name": "Jurywertung", "count": null},
+    {"name": "Top 5 Sek I und Top 5 Sek II", "count": 10},
+    {"name": "Preisverleihung Koeln", "count": 10}
+  ],
+  "deadline": {"date": "2026-02-27", "text": "Einsendeschluss 2025/26: 27. Februar 2026; neue Runde im Schuljahr"},
+  "participants_total": null,
+  "participants_final": 10,
+  "blurb": "econo=me ist ein bundesweiter Wettbewerb zu Wirtschafts- und Finanzthemen. Gruppen ab Klasse 7 erstellen kreative oder journalistische Beitraege zu einer Jahresfrage; die besten Beitraege aus Sekundarstufe I und II werden getrennt ausgezeichnet.",
+  "team_size": {"min": 3, "max": 10},
+  "fit_suppress": ["startup", "business_model", "entrepreneurship", "pitch", "presentation"],
+  "facets": {"themen": ["wirtschaft", "finanzen", "gesellschaft"], "formate": ["projekt", "recherche", "kreativ"], "kosten": "kostenlos", "praesenz": ["online"]},
+  "sources": [
+    "https://econo-me.de/",
+    "https://www.flossbachvonstorch-stiftung.de/projekte/econo-me-wettbewerb",
+    "https://www.schulministerium.nrw/econome-wettbewerb-202526"
+  ],
+  "corrections": ["Modus auf Team korrigiert", "Teamgroesse 3-10 ergaenzt", "Startup-/Pitch-Fehlsignale unterdrueckt", "Preisstruktur und Gesamtwert >50.000 Euro ergaenzt"],
+  "confidence": "high"
+}

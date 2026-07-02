@@ -1,0 +1,48 @@
+{
+  "id": "juvenes-translatores",
+  "name": "Juvenes Translatores",
+  "official_url": "https://translation.ec.europa.eu/get-involved-european-language-activities-and-initiatives/juvenes-translatores_en",
+  "category": "sprache",
+  "category_changed": false,
+  "category_note": "",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "einzel",
+    "region": "eu",
+    "effort": 1,
+    "audience": ["schueler"],
+    "grade_label": "Sekundarstufe (Jahrgang 2009 für 2026/27)",
+    "notes": "Pro Schule 2–5 Schüler. Schule wird per Losverfahren aus Bewerbungen ausgewählt (720 von ca. 3000+ Schulen). Ein Landessieger pro EU-Mitgliedstaat."
+  },
+  "prize": {
+    "label": "1 Gewinner pro EU-Land: 3-Tage-Reise zur Preisverleihung nach Brüssel",
+    "types": ["reise"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Schulanmeldung (Sep.–Okt.)", "prize": "Losverfahren: 720 Schulen zugelassen"},
+      {"round": "Übersetzungstag (Nov., 2 Std. online)", "prize": "Teilnahme; Einzel-Übersetzung einer einseitigen Passage"},
+      {"round": "Finale / Preisverleihung Brüssel (Apr.)", "prize": "1 Gewinner pro Land: 3-tägige Reise nach Brüssel auf Kosten der EU-Kommission + Begegnung mit Berufsübersetzern"}
+    ]
+  },
+  "funnel": [
+    {"name": "Schulanmeldungen gesamt", "count": null},
+    {"name": "Zugelassene Schulen (Losverfahren)", "count": 720},
+    {"name": "Teilnehmende Schüler", "count": 3004},
+    {"name": "Landessieger (EU-weit)", "count": 27}
+  ],
+  "deadline": {"date": "2026-10-12", "text": "Schulanmeldung: 1. Sep. – 12. Okt. 2026; Schüleranmeldung: 15. Okt. – 10. Nov. 2026; Wettbewerbstag: 26. Nov. 2026"},
+  "participants_total": 3004,
+  "participants_final": 27,
+  "blurb": "Juvenes Translatores ist ein jährlicher Übersetzungswettbewerb der EU-Kommission für Sekundarschüler (Jahrgang 2009 im Zyklus 2026/27). Ca. 3.000 Schüler aus rund 720 per Los ausgewählten Schulen übersetzen an einem einzigen Tag (November) zwei Stunden lang einen Text in eine beliebige der 24 EU-Amtssprachen. Je ein Sieger pro EU-Mitgliedstaat wird mit einer dreitägigen Reise zur Preisverleihung nach Brüssel ausgezeichnet. Für 2025/26 gewann für Deutschland Erik Oldenburg (Freiherr-vom-Stein-Schule Fulda) mit einer EN-DE-Übersetzung.",
+  "sources": [
+    "https://translation.ec.europa.eu/get-involved-european-language-activities-and-initiatives/juvenes-translatores_en",
+    "https://translation.ec.europa.eu/get-involved-european-language-activities-and-initiatives/juvenes-translatores/juvenes-translatores-2026-2027-contest_en",
+    "https://translation.ec.europa.eu/news-and-events/news/juvenes-translatores-contest-2025-2026-winners-announced-2026-02-12_en"
+  ],
+  "corrections": [
+    "Preise präzisiert: 3-Tage-Reise Brüssel auf EU-Kosten, kein Geldpreis",
+    "Teilnehmerzahlen ergänzt: 3004 Schüler, 716 Schulen (2025/26)",
+    "Deadlines 2026/27 ergänzt: Schulanmeldung 1. Sep. – 12. Okt. 2026, Wettbewerbstag 26. Nov. 2026"
+  ],
+  "confidence": "high"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "margot-friedlaender-preis",
+  "name": "Margot Friedländer Preis",
+  "official_url": "https://www.margot-friedlaender-preis.de/",
+  "category": "gesellschaft",
+  "category_changed": false,
+  "category_note": "Erinnerungskultur, Demokratie und Engagement.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "team",
+    "region": "de",
+    "effort": 2,
+    "audience": ["schueler", "junge_erwachsene"],
+    "grade_label": "Jugendliche und junge Erwachsene",
+    "notes": "Projektideen und Beiträge zu Erinnerung, Verantwortung und Demokratie."
+  },
+  "prize": {
+    "label": "Projektförderung, Beratung und öffentliche Auszeichnung",
+    "types": ["mentoring", "netzwerk", "sachpreis"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Bewerbung", "prize": "Projektidee oder Projekt zu Erinnerungskultur und Engagement einreichen"},
+      {"round": "Förderung / Auszeichnung", "prize": "Unterstützung, Sichtbarkeit und Auszeichnung für ausgewählte Projekte"}
+    ]
+  },
+  "funnel": [
+    {"name": "Projektidee", "count": null},
+    {"name": "Bewerbung", "count": null},
+    {"name": "Förderung / Auszeichnung", "count": null}
+  ],
+  "deadline": {"date": null, "text": "Bewerbungsphase jährlich; aktuelle Frist auf der offiziellen Seite"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Der Margot Friedländer Preis unterstützt junge Projekte zu Erinnerungskultur, Verantwortung und Demokratie. Er passt zu gesellschaftlichen, historischen und kreativen Engagementprojekten.",
+  "sources": ["https://www.margot-friedlaender-preis.de/"],
+  "corrections": ["neu ergänzt", "Erinnerungskultur-/Engagementprofil ergänzt"],
+  "confidence": "medium"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "robocupjunior-germany",
+  "name": "RoboCupJunior Germany",
+  "official_url": "https://robocup.de/junior",
+  "category": "technik",
+  "category_changed": false,
+  "category_note": "Robotik-Teamwettbewerb mit Rescue, Soccer und OnStage/Show-Ligen",
+  "labels": {
+    "kind": "projekt",
+    "modus": "team",
+    "region": "international",
+    "effort": 3,
+    "audience": ["schueler"],
+    "grade_label": "bis 19 Jahre",
+    "notes": "Teams bauen und programmieren Roboter; regionale Qualifikation, German Open und internationale Anschlussmoeglichkeit."
+  },
+  "prize": {
+    "label": "Trophäen, Urkunden und Qualifikation fuer German Open bzw. internationale RoboCup-Stufen",
+    "types": ["sachpreis", "reise", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Regionale Qualifikation", "prize": "Qualifikation fuer die German Open; Urkunden/Platzierungen"},
+      {"round": "German Open", "prize": "Trophäen/Urkunden und Auswahl fuer internationale RoboCupJunior-Stufen"},
+      {"round": "International", "prize": "Internationale Titel, Trophäen und Netzwerk; keine nationalen Euro-Preisgelder ausgewiesen"}
+    ]
+  },
+  "funnel": [
+    {"name": "Regionale Qualifikation", "count": null},
+    {"name": "German Open", "count": null},
+    {"name": "Internationale RoboCupJunior-Stufe", "count": null}
+  ],
+  "deadline": {"date": null, "text": "Anmeldung im Herbst; Qualifikationen Januar-Maerz jaehrlich"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "RoboCupJunior Germany ist ein anspruchsvoller Robotik-Teamwettbewerb. Teams konstruieren und programmieren autonome Roboter fuer Ligen wie Rescue, Soccer oder OnStage und qualifizieren sich ueber regionale Wettbewerbe fuer die German Open.",
+  "team_size": {"min": 2, "max": null},
+  "facets": {"kosten": "kostenpflichtig", "kostenDetail": "Startgebuehr pro Team und eigenes Robotik-Material; genaue Betraege je Saison/Liga pruefen", "praesenz": ["praesenz"]},
+  "sources": [
+    "https://robocup.de/junior",
+    "https://robocup.de/junior/qualifikation"
+  ],
+  "corrections": ["Region international bestaetigt wegen Anschluss an RoboCupJunior", "Funnel mit regionaler Qualifikation und German Open ergaenzt", "Preislabel auf Qualifikation/Trophaeen statt Geldpreise praezisiert"],
+  "confidence": "medium"
+}

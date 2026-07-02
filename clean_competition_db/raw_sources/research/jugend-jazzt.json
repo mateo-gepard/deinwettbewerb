@@ -1,0 +1,38 @@
+{
+  "id": "jugend-jazzt",
+  "name": "Jugend jazzt",
+  "official_url": "https://www.jugendjazzt.eu/",
+  "category": "kunst",
+  "category_changed": false,
+  "category_note": "Musik/Jazz als Kunst-Kategorie.",
+  "labels": {
+    "kind": "hybrid",
+    "modus": "team",
+    "region": "de",
+    "effort": 3,
+    "audience": ["schueler", "studierende", "junge_erwachsene"],
+    "grade_label": "junge Jazzmusiker:innen; Altersgruppen je Ausschreibung",
+    "notes": "Landeswettbewerbe führen zur Bundesbegegnung; Ensemble-/Bandformat."
+  },
+  "prize": {
+    "label": "Förderpreise, Konzerte, Workshops und Netzwerk",
+    "types": ["sachpreis", "mentoring", "netzwerk", "reise"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Landeswettbewerb", "prize": "Qualifikation und Auszeichnungen auf Landesebene"},
+      {"round": "Bundesbegegnung", "prize": "Förderpreise, Workshops, Auftritts- und Netzwerkchancen"}
+    ]
+  },
+  "funnel": [
+    {"name": "Landeswettbewerb", "count": null},
+    {"name": "Bundesbegegnung", "count": null},
+    {"name": "Förderpreise / Workshops", "count": null}
+  ],
+  "deadline": {"date": null, "text": "Landesqualifikation; Bundesbegegnung im Mai, Termine je Ausschreibung"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Jugend jazzt ist ein Förderwettbewerb für junge Jazz-Ensembles und Bands. Wer Musik praktisch auf die Bühne bringen will, bekommt hier Feedback, Qualifikation und Netzwerk statt nur eine Online-Abgabe.",
+  "sources": ["https://www.jugendjazzt.eu/"],
+  "corrections": ["Band-/Ensembleformat ergänzt", "zweijährlichen Bundesrhythmus in Rohdaten gesetzt"],
+  "confidence": "medium"
+}

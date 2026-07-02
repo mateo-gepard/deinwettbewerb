@@ -1,0 +1,61 @@
+{
+  "id": "geschichtswettbewerb-des-bundespraesidenten",
+  "name": "Geschichtswettbewerb des Bundespraesidenten",
+  "official_url": "https://koerber-stiftung.de/projekte/geschichtswettbewerb/",
+  "category": "gesellschaft",
+  "category_changed": false,
+  "category_note": "Historisch-politisches Forschungsprojekt mit starker Recherchekomponente.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "beides",
+    "region": "de",
+    "effort": 3,
+    "audience": ["schueler", "junge_erwachsene"],
+    "grade_label": "Kinder und Jugendliche bis 21 Jahre; alle Schulformen",
+    "notes": "Alle zwei Jahre; Start am 1. September gerader Jahre, Einsendeschluss am 28. Februar des Folgejahres."
+  },
+  "prize": {
+    "label": "550 Geldpreise; 250 Landessiege, 250 Foerderpreise, Gruppen-/Schulpreise und 50 Bundespreise bis 2.500 Euro",
+    "types": ["geld", "sachpreis", "reise", "netzwerk"],
+    "total_value_eur": 57500,
+    "per_round": [
+      {"round": "Teilnahme", "prize": "Alle Teilnehmenden erhalten eine persoenliche Urkunde"},
+      {"round": "Landesebene", "prize": "250 Landessiege und 250 Foerderpreise; beste Gruppenbeitraege je Bundesland koennen 1.000 Euro gewinnen"},
+      {"round": "Bundesjury", "prize": "50 Bundespreise: 5 x 2.500 Euro, 15 x 1.500 Euro, 30 x 750 Euro"},
+      {"round": "Bundespraesident", "prize": "Erstpreistraeger:innen werden vom Bundespraesidenten im Schloss Bellevue empfangen; weitere History-Camp- und Netzwerkchancen"}
+    ]
+  },
+  "funnel": [
+    {"name": "Teilnehmende 2024/25", "count": 6720},
+    {"name": "Eingereichte Beitraege 2024/25", "count": 2289},
+    {"name": "Landessiege", "count": 250},
+    {"name": "Bundespreise", "count": 50},
+    {"name": "Erste Bundespreise", "count": 5}
+  ],
+  "deadline": {"date": "2027-02-28", "text": "Naechste Runde startet am 1. September 2026; Einsendeschluss ist der 28. Februar 2027"},
+  "participants_total": 6720,
+  "participants_final": 50,
+  "blurb": "Der Geschichtswettbewerb des Bundespraesidenten ist Deutschlands groesster historischer Forschungswettbewerb fuer junge Menschen. Teilnehmende recherchieren eigenstaendig in ihrer Umgebung, in Archiven oder mit Zeitzeug:innen und dokumentieren die Ergebnisse in Text-, Medien-, Ausstellungs- oder Projektform.",
+  "age_max": 21,
+  "team_size": {"min": 1, "max": null},
+  "fit_suppress": ["startup", "business_model", "entrepreneurship", "pitch", "hardware", "sensor", "engineering"],
+  "facets": {
+    "themen": ["geschichte", "gesellschaft", "politik", "recherche"],
+    "formate": ["projekt", "recherche", "kreativ"],
+    "reifegrad": ["idee", "konzept", "prototyp"],
+    "kosten": "kostenlos",
+    "praesenz": ["hybrid"]
+  },
+  "sources": [
+    "https://koerber-stiftung.de/projekte/geschichtswettbewerb/",
+    "https://koerber-stiftung.de/projekte/geschichtswettbewerb/mitmachen/",
+    "https://koerber-stiftung.de/projekte/geschichtswettbewerb/mitmachen/preise/",
+    "https://koerber-stiftung.de/projekte/geschichtswettbewerb/rueckblicke/"
+  ],
+  "corrections": [
+    "Altersgrenze bis 21 Jahre und Zweijahresrhythmus ergaenzt",
+    "Start 1. September 2026 und Einsendeschluss 28. Februar 2027 ergaenzt",
+    "Preise, 2024/25-Teilnahmezahlen und Bundespreis-Funnel konkretisiert"
+  ],
+  "confidence": "high"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "mathe-im-advent",
+  "name": "Mathe im Advent",
+  "official_url": "https://www.mathe-im-advent.de/",
+  "category": "mathematik",
+  "category_changed": false,
+  "category_note": "",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "beides",
+    "region": "de",
+    "effort": 1,
+    "audience": ["schueler"],
+    "grade_label": "Klasse 2–10 (Schwerpunkt 4–9)",
+    "notes": "Klassenmodus (kostenpflichtig) und kostenloses Einzelspiel; 24 Tagesaufgaben im Dezember"
+  },
+  "prize": {
+    "label": "Sachpreise (Elektronik, Bücher, Workshops) für Einzel- und Klassenwertung; keine Geldpreise",
+    "types": ["sachpreis"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Adventskalender (Einzelspiel)", "prize": "Elektronik (iPad, Smartwatch, Lautsprecher), Bücher, Workshopgutscheine"},
+      {"round": "Adventskalender (Klassenspiel)", "prize": "Software-Lizenzen, Experimentierkästen, Kunstmaterialien, Museumsbesuche"}
+    ]
+  },
+  "funnel": [
+    {"name": "Adventskalender (Dezember)", "count": null}
+  ],
+  "deadline": {"date": "2026-12-24", "text": "Advent 2026: 24 tägliche Aufgaben vom 1.–24. Dezember (genaue Ausgabe 2026 noch nicht angekündigt)"},
+  "participants_total": 1900000,
+  "participants_final": null,
+  "blurb": "Mathe im Advent ist ein Online-Adventskalender mit 24 mathematischen Rätseln im Dezember, der von der Deutschen Mathematiker-Vereinigung (DMV) veranstaltet wird. Seit 2008 haben über 1,9 Millionen Schülerinnen, Lehrer und Erwachsene teilgenommen; 2023 waren es rund 191.000 Teilnehmer. Klassen können im Wettbewerbsmodus antreten, Einzelpersonen spielen kostenlos.",
+  "sources": [
+    "https://www.mathe-im-advent.de/de/",
+    "https://www.mathe-im-advent.de/de/preise/",
+    "https://www.wissenschaftsjahr.de/2025/foerderprojekte/mathe-im-advent"
+  ],
+  "corrections": ["Veranstalter präzisiert: Deutsche Mathematiker-Vereinigung (DMV), nicht 'Mathe im Leben gGmbH'", "Preise: keine €-Beträge, nur Sachpreise", "Teilnehmerzahl aus kumuliertem Wert seit 2008 (1,9 Mio.)"],
+  "confidence": "high"
+}

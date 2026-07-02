@@ -1,6 +1,6 @@
 # DeinWettbewerb / Wettbewerbsfinder
 
-Stand: 2026-06-30, nach Final-Audit
+Stand: 2026-07-02, nach Routing-/Matching-Upgrade
 
 ## Kurzfassung
 
@@ -15,9 +15,22 @@ Aktueller Stand:
 - 9 Hauptkategorien
 - 0 fehlende Research-Dateien
 - 0 bekannte Pflichtfeldprobleme im generierten Datensatz
-- 75 Wettbewerbe mit konkretem zukünftigem Deadline-Datum
+- 128 Wettbewerbe mit konkretem ISO-Deadline-Datum
 - `index.html` und `competitions.js` sind generiert
 - Der Shader-/Gradient-Hintergrund ist entfernt
+
+Seit 2026-07-02 zusätzlich:
+
+- Hash-Routing mit Deep-Links: `#/browse`, `#/browse/<kategorie>`, `#/plan`, `#/quiz`, `#/results`, `#/c/<id>`; Browser-Back/Forward funktioniert, Reload behält den Screen
+- Profil-Persistenz: abgeschlossene Wizard-Antworten überleben den Reload (`localStorage`-Key `podium_profile`)
+- „Ergebnisse teilen": kopiert `#/results?p=<base64url-Profil>` — der Empfänger sieht dieselben personalisierten Treffer
+- Kalender-Export (.ics, mit 7-Tage-Alarm): pro Wettbewerb im Detail und gesammelt in „Mein Plan" (nur Wettbewerbe mit konkretem ISO-Datum)
+- Tolerante Suche: Umlaut-/Digraph-Faltung (gründer = gruender = grunder), Mehrwort-UND, Blurbs im Index
+- Matching-Fixes: Interessen matchen über `INTEREST_TOKENS` echte fit-Tokens statt nur Kategorie; Ziel/Format werten Breite (0.75·max + 0.25·mean); „Auch international" bestraft deutsche Wettbewerbe nicht mehr; leeres Profil fällt sauber in den Fallback statt fit=1.0 über die Reifegrad-Achse
+- Dringlichkeit als Tie-Break: bei quasi-gleichem Fit gewinnt die konkrete, nähere Frist (nie als Fit-Punkte)
+- Tier-Schwellen kalibriert (top ≥ 0.90, stark ≥ 0.70, solide ≥ 0.52, moeglich ≥ 0.34); Headline „X starke Treffer" zählt nur noch top+stark
+- Regressionstests: `node match_test.js` prüft die 5 Profile aus MATCHING_REDESIGN §8 + Invarianten (22 Checks)
+- Tastatur: `/` fokussiert die Suche in Results/Browse, `Esc` verlässt die Detailansicht
 
 ## Schnellstart für die nächste Session
 
@@ -28,7 +41,8 @@ Wenn du nahtlos weiterarbeiten willst:
 3. Generierte Dateien nicht direkt bearbeiten: `index.html` und `competitions.js` entstehen über die Pipeline.
 4. Nach UI-Änderungen `python3 build.py` ausführen.
 5. Nach Datenänderungen `python3 merge_research.py && python3 mapdata.py && python3 build.py` ausführen.
-6. Danach mindestens Python-/JS-Parse, Datensatz-Audit und Browser-Sanity prüfen.
+6. Nach Matching-Änderungen zusätzlich `node match_test.js` (muss 22/22 bestehen).
+7. Danach mindestens Python-/JS-Parse, Datensatz-Audit und Browser-Sanity prüfen.
 
 Aktuelle lokale URL:
 
@@ -83,7 +97,10 @@ UI-Stil:
   Wiederverwendbare Wettbewerbskarte. Score-Elemente werden nur gezeigt, wenn `comp.showScore` aktiv ist.
 
 - `MATCHING_REDESIGN.md`
-  Zielbild und Migrationsplan für das nächste Matching-System. Schritt 1 ist teilweise umgesetzt: Klasse/Alter und Rolle laufen als hartes Gate mit separatem Bereich für nicht passende Zielgruppen. Normalisiertes 0..1-Scoring, Config-Extraktion und score-gekoppelte Gründe sind noch offen.
+  Zielbild und Migrationsplan für das Matching-System. Stand 2026-07-02 sind die Schritte 1, 3 und 4 umgesetzt (harte Gates, normalisiertes 0..1-Scoring mit absoluten Tiers, score-gekoppelte Gründe) und über `match_test.js` gegen die §8-Profile abgesichert. Offen bleibt Schritt 2 (deklarative `MATCH_CONFIG`-Extraktion gegen Python/JS-Doppelpflege) und Schritt 5 (fit_suppress-Rückbau).
+
+- `match_test.js`
+  Regressionstests für das Matching: extrahiert die Component-Klasse aus `Podium.dc.html` (gleicher Mechanismus wie `build.py`), lädt `competitions.js` und prüft die 5 Referenzprofile aus MATCHING_REDESIGN §8 plus Invarianten (Determinismus, Gates, Begründungen, Tier-Kalibrierung). Aufruf: `node match_test.js`.
 
 - `mapdata.py`
   Erzeugt `competitions.js`. Enthält Kategorien, Signalgenerierung, Deadlines, Facetten, Varianten, URLs, Trust-Objekte und Ausgabeformat.
@@ -381,7 +398,7 @@ Ergebnis:
 - `mapdata.py` liest noch den ursprünglichen Import aus `/Users/mateomamaladze/Downloads/deep-research-report.md`. Für Weitergabe, Deployment oder anderes Gerät sollte dieser Import ins Repo wandern oder als konfigurierbarer Pfad gelöst werden.
 - `index.html` ist ein generierter statischer Build. Jede direkte Änderung daran geht beim nächsten `python3 build.py` verloren.
 - Das Matching ist bewusst deterministisch. Wenn später KI ergänzt wird, sollte sie nur als optionale Assistenz oder Datenpflege-Hilfe dienen, nicht als Kern-Ranking mit laufenden Kosten.
-- `MATCHING_REDESIGN.md` beschreibt das Zielsystem. Aktuell ist nur Schritt 1 teilweise umgesetzt; `axisFit()` und `scoreMap()` nutzen weiterhin das alte relative Magic-Number-Scoring.
+- `MATCHING_REDESIGN.md` Schritt 2 (deklarative `MATCH_CONFIG`) ist noch offen: Konstanten leben weiterhin in `axisDims()` in `Podium.dc.html`, und `competition_fit()` in `mapdata.py` ist eine getrennte Heuristik. `match_test.js` fängt Drift ab, ersetzt die Config-Extraktion aber nicht.
 - Deadlines bleiben ein Wartungsthema. Sobald offizielle neue Ausschreibungen erscheinen, müssen die jeweiligen `research/<id>.json` aktualisiert und neu gemergt werden.
 - Einige Wettbewerbe haben bewusst `deadline.date: null`, obwohl ältere oder abgeschlossene Termine im Beschreibungstext vorkommen. Das ist korrekt, solange keine aktuelle offizielle Frist bekannt ist.
 

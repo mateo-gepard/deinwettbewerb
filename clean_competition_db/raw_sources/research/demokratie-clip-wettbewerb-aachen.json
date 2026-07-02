@@ -1,0 +1,41 @@
+{
+  "id": "demokratie-clip-wettbewerb-aachen",
+  "name": "Wettbewerb zum Thema Demokratie",
+  "official_url": "https://buergerstiftung-aachen.de/wettbewerb-zum-thema-demokratie-fuer-schuelerinnen/",
+  "category": "gesellschaft",
+  "category_changed": false,
+  "category_note": "Demokratie- und Medienprojekt.",
+  "labels": {
+    "kind": "projekt",
+    "modus": "beides",
+    "region": "de",
+    "effort": 1,
+    "audience": ["schueler"],
+    "grade_label": "Klasse 8-12 und Berufskollegs",
+    "notes": "Einzelteilnahme und Gruppen bis fünf Schüler:innen; Werbeclip für Demokratie."
+  },
+  "team_size": {"min": 1, "max": 5},
+  "facets": {"bundesland": "nordrhein-westfalen"},
+  "prize": {
+    "label": "Reisen nach Berlin, Düsseldorf oder Bonn sowie Sachpreise",
+    "types": ["reise", "sachpreis", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Anmeldung", "prize": "Anmeldung bis 2. April 2026"},
+      {"round": "Clip-Abgabe", "prize": "Werbeclip für Demokratie bis 1. Mai 2026 einreichen"},
+      {"round": "Auszeichnung", "prize": "1. Preis: 4-tägige Berlinfahrt; 2. Preis: Tagesfahrt in den Landtag NRW; 3. Preis: Tagesfahrt ins Haus der Geschichte; weitere Sachpreise"}
+    ]
+  },
+  "funnel": [
+    {"name": "Anmeldung", "count": null},
+    {"name": "Clip-Produktion", "count": null},
+    {"name": "Auszeichnung", "count": null}
+  ],
+  "deadline": {"date": "2026-05-01", "text": "Clip-Abgabe bis 1. Mai 2026; Anmeldung bis 2. April 2026"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Der Demokratie-Clip-Wettbewerb der Bürgerstiftung Aachen fordert Schüler:innen auf, einen kurzen Werbeclip für Demokratie zu produzieren. Er passt zu politischer Bildung, Medienproduktion und überschaubaren Teamprojekten.",
+  "sources": ["https://buergerstiftung-aachen.de/wettbewerb-zum-thema-demokratie-fuer-schuelerinnen/"],
+  "corrections": ["neu ergänzt", "Teamgröße, NRW-Facette, Reisepreise und Fristen ergänzt"],
+  "confidence": "high"
+}

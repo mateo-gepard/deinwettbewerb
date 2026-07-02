@@ -1,0 +1,45 @@
+{
+  "id": "jugend-praesentiert",
+  "name": "Jugend praesentiert",
+  "official_url": "https://jugend-praesentiert.de/",
+  "category": "forschung",
+  "category_changed": false,
+  "category_note": "Praesentationswettbewerb fuer naturwissenschaftlich-mathematische Themen, kein Coding-Wettbewerb",
+  "labels": {
+    "kind": "hybrid",
+    "modus": "beides",
+    "region": "de",
+    "effort": 2,
+    "audience": ["schueler"],
+    "grade_label": "Klasse 7-13; bis 21 Jahre",
+    "notes": "Teilnahme einzeln oder im Zweierteam; Thema aus Mathematik/Naturwissenschaften; Online-Bewerbung, Akademien und Bundesfinale."
+  },
+  "prize": {
+    "label": "Praesentationsakademie, Bundesfinale, Video-/Buehnenformat und Reise-/Netzwerkpreise fuer Top-Platzierte",
+    "types": ["reise", "mentoring", "netzwerk", "sachpreis"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Bewerbung/Laenderfinale", "prize": "Qualifikation zu Praesentationsakademien und weiteren Wettbewerbsstufen"},
+      {"round": "Bundesfinale", "prize": "Finalteilnahme, Feedback, Buehne und Auszeichnungen"},
+      {"round": "Top-Platzierte", "prize": "Laut Wettbewerbsformat u. a. besondere Exkursionen/Netzwerkformate; keine stabilen Euro-Preisgelder oeffentlich ausgewiesen"}
+    ]
+  },
+  "funnel": [
+    {"name": "Online-Bewerbung / Landesrunde", "count": null},
+    {"name": "Praesentationsakademie", "count": null},
+    {"name": "Bundesfinale", "count": null}
+  ],
+  "deadline": {"date": "2026-09-25", "text": "Bundesfinale 25.-27. September 2026; neue Bewerbungsrunde laut offizieller Seite"},
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Jugend praesentiert bewertet, wie gut Schueler:innen ein naturwissenschaftlich-mathematisches Thema erklaeren und praesentieren. Der Wettbewerb ist ein Science-Communication-Format mit Praesentation, Feedback und Finalrunden, nicht ein Software- oder KI-Projektwettbewerb.",
+  "age_max": 21,
+  "fit_suppress": ["software", "coding", "data", "health"],
+  "facets": {"formate": ["praesentation", "camp"], "kosten": "kostenlos", "praesenz": ["hybrid"]},
+  "sources": [
+    "https://jugend-praesentiert.de/",
+    "https://jugend-praesentiert.de/bundeswettbewerb/"
+  ],
+  "corrections": ["Kind von Aufgabe auf Hybrid korrigiert", "Modus auf beides korrigiert", "Coding-/Software-Fehlsignale unterdrueckt", "Alters-/Klassenangabe ab Klasse 7 bis 21 Jahre ergaenzt"],
+  "confidence": "medium"
+}

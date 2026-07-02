@@ -1,0 +1,47 @@
+{
+  "id": "egmo-deutschland",
+  "name": "Deutsche Auswahl zur European Girls' Mathematical Olympiad (EGMO)",
+  "official_url": "https://www.mathe-wettbewerbe.de/egmo-seminar-2026",
+  "category": "mathematik",
+  "category_changed": false,
+  "category_note": "",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "einzel",
+    "region": "international",
+    "effort": 3,
+    "audience": ["schueler"],
+    "grade_label": "Klasse 8–13 (Schülerinnen)",
+    "notes": "Nur für Mädchen/junge Frauen. Qualifikation über Vorauswahl zur IMO. Deutschland entsendet 4 Teilnehmerinnen."
+  },
+  "prize": {
+    "label": "Gold-, Silber-, Bronze-Medaillen bei der EGMO; IMO-Vorbereitung inklusive",
+    "types": ["reise", "netzwerk"],
+    "total_value_eur": null,
+    "per_round": [
+      {"round": "Qualifikation (Vorauswahlklausuren)", "prize": "Aufnahme in Vorbereitungsseminare"},
+      {"round": "Auswahlphase (Vorbereitungsseminare)", "prize": "Nominierung ins 4er-EGMO-Team"},
+      {"round": "EGMO (international)", "prize": "Gold-, Silber- oder Bronze-Medaille; Reise zum Austragungsort (2026: Bordeaux, Frankreich)"}
+    ]
+  },
+  "funnel": [
+    {"name": "Qualifikation (aus anderen Mathe-Wettbewerben)", "count": null},
+    {"name": "Auswahlphase / Seminare", "count": null},
+    {"name": "EGMO-Team Deutschland", "count": 4}
+  ],
+  "deadline": {"date": null, "text": "Qualifikationsklausuren erfahrungsgemäß November/Dezember; genaue Termine für 2026/27 noch nicht veröffentlicht"},
+  "participants_total": null,
+  "participants_final": 4,
+  "blurb": "Die Bundesweiten Mathematik-Wettbewerbe wählen jährlich ein vierköpfiges Team von Schülerinnen für die European Girls' Mathematical Olympiad (EGMO) aus. Die Qualifikation erfolgt über herausragende Leistungen bei der Vorauswahl zur Internationalen Mathematik-Olympiade; das Team absolviert gemeinsame Trainingsseminare vor dem internationalen Wettkampf. Bei EGMO 2025 in Pristina gewann Deutschland alle vier Medaillen (1× Gold, 2× Silber, 1× Bronze) und belegte Platz 6 unter 54 Nationen.",
+  "sources": [
+    "https://www.mathe-wettbewerbe.de/egmo-seminar-2026",
+    "https://www.mathe-wettbewerbe.de/egmo-2025",
+    "https://www.mathe-wettbewerbe.de/internationale-mathematik-olympiade"
+  ],
+  "corrections": [
+    "URL aktualisiert von /egmo-seminar-2026 auf Hauptseite; offizielle EGMO-Seite nicht direkt verlinkt auf mathe-wettbewerbe.de",
+    "Preise präzisiert: Medaillen (Gold/Silber/Bronze) bei der EGMO, keine Geldpreise",
+    "Teilnehmerzahl Finale: 4 (festes Teamkontingent)"
+  ],
+  "confidence": "medium"
+}

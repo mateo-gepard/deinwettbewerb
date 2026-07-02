@@ -1,0 +1,101 @@
+{
+  "id": "icpc-nwerc",
+  "name": "ICPC Northwestern Europe Regional Contest",
+  "official_url": "https://nwerc.eu/",
+  "category": "informatik",
+  "category_changed": false,
+  "category_note": "Europaweite/internationale Erweiterung fuer den 300er-Ausbau.",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "team",
+    "region": "eu",
+    "effort": 3,
+    "audience": [
+      "studierende"
+    ],
+    "grade_label": "Hochschulteams im ICPC-Regelwerk",
+    "notes": "Batch-1-Erweiterung; aktuelle Ausschreibungsdetails immer auf offizieller Seite pruefen."
+  },
+  "prize": {
+    "label": "ICPC-Regionalranking, Medaillen/Awards und Qualifikation Richtung ICPC World Finals",
+    "types": [
+      "sachpreis",
+      "netzwerk",
+      "reise"
+    ],
+    "total_value_eur": null,
+    "per_round": [
+      {
+        "round": "ICPC regional ranking",
+        "prize": "ICPC-Regionalranking, Medaillen/Awards und Qualifikation Richtung ICPC World Finals"
+      },
+      {
+        "round": "World Finals qualification path",
+        "prize": "ICPC-Regionalranking, Medaillen/Awards und Qualifikation Richtung ICPC World Finals"
+      }
+    ]
+  },
+  "funnel": [
+    {
+      "name": "University selection",
+      "count": null
+    },
+    {
+      "name": "NWERC regional contest",
+      "count": null
+    },
+    {
+      "name": "ICPC regional ranking",
+      "count": null
+    },
+    {
+      "name": "World Finals qualification path",
+      "count": null
+    }
+  ],
+  "deadline": {
+    "date": null,
+    "text": "Jaehrlicher regionaler ICPC-Kalender; Anmeldung ueber Universitaeten/Regionalcontest"
+  },
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "NWERC ist der ICPC-Regionalwettbewerb fuer Nordwesteuropa. Dreier-Teams loesen algorithmische Programmieraufgaben unter Zeitdruck.",
+  "team_size": {
+    "min": 3,
+    "max": 3
+  },
+  "facets": {
+    "themen": [
+      "informatik",
+      "programmieren",
+      "mathe",
+      "logik"
+    ],
+    "formate": [
+      "aufgaben",
+      "olympiade"
+    ],
+    "reifegrad": [
+      "keine_idee",
+      "idee"
+    ],
+    "kosten": "gering",
+    "praesenz": [
+      "praesenz"
+    ],
+    "regionScope": "eu",
+    "teamGroesse": {
+      "min": 3,
+      "max": 3
+    }
+  },
+  "fit_suppress": [],
+  "sources": [
+    "https://nwerc.eu/"
+  ],
+  "corrections": [
+    "Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe",
+    "Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+  ],
+  "confidence": "medium"
+}

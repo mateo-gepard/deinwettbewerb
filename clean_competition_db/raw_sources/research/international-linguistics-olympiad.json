@@ -1,0 +1,103 @@
+{
+  "id": "international-linguistics-olympiad",
+  "name": "International Linguistics Olympiad",
+  "official_url": "https://ioling.org/",
+  "category": "sprache",
+  "category_changed": false,
+  "category_note": "Europaweite/internationale Erweiterung fuer den 300er-Ausbau.",
+  "labels": {
+    "kind": "aufgabe",
+    "modus": "beides",
+    "region": "international",
+    "effort": 3,
+    "audience": [
+      "schueler"
+    ],
+    "grade_label": "Schüler:innen; nationale Auswahlwege je Land",
+    "notes": "Aktuelle Teilnahmebedingungen und Fristen immer auf der offiziellen Seite pruefen."
+  },
+  "prize": {
+    "label": "Medaillen/Awards, Qualifikation oder Ranking je Ausgabe",
+    "types": [
+      "sachpreis",
+      "netzwerk",
+      "reise"
+    ],
+    "total_value_eur": null,
+    "per_round": [
+      {
+        "round": "Registrierung/Auswahl",
+        "prize": "Medaillen/Awards, Qualifikation oder Ranking je Ausgabe"
+      },
+      {
+        "round": "Wettbewerbsrunde",
+        "prize": "Medaillen/Awards, Qualifikation oder Ranking je Ausgabe"
+      },
+      {
+        "round": "Ranking/Awards",
+        "prize": "Medaillen/Awards, Qualifikation oder Ranking je Ausgabe"
+      }
+    ]
+  },
+  "funnel": [
+    {
+      "name": "Registrierung/Auswahl",
+      "count": null
+    },
+    {
+      "name": "Wettbewerbsrunde",
+      "count": null
+    },
+    {
+      "name": "Ranking/Awards",
+      "count": null
+    }
+  ],
+  "deadline": {
+    "date": null,
+    "text": "Ausschreibung/Frist je Ausgabe; aktuelle offizielle Seite pruefen"
+  },
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "Sprach- und Logikolympiade mit unbekannten Sprachen und analytischen Aufgaben.",
+  "team_size": {
+    "min": 1,
+    "max": 4
+  },
+  "facets": {
+    "themen": [
+      "linguistik",
+      "sprachen",
+      "logik",
+      "olympiade"
+    ],
+    "formate": [
+      "aufgabe",
+      "klausur",
+      "team_challenge"
+    ],
+    "reifegrad": [
+      "training",
+      "wettbewerb"
+    ],
+    "kosten": "unbekannt",
+    "praesenz": [
+      "online",
+      "praesenz"
+    ],
+    "regionScope": "international",
+    "teamGroesse": {
+      "min": 1,
+      "max": 4
+    }
+  },
+  "fit_suppress": [],
+  "sources": [
+    "https://ioling.org/"
+  ],
+  "corrections": [
+    "Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe",
+    "Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+  ],
+  "confidence": "medium"
+}

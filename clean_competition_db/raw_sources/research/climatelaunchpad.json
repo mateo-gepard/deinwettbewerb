@@ -1,0 +1,105 @@
+{
+  "id": "climatelaunchpad",
+  "name": "ClimateLaunchpad",
+  "official_url": "https://climatelaunchpad.org/",
+  "category": "wirtschaft",
+  "category_changed": false,
+  "category_note": "Europaweite/internationale Erweiterung fuer den 300er-Ausbau.",
+  "labels": {
+    "kind": "business",
+    "modus": "beides",
+    "region": "international",
+    "effort": 2,
+    "audience": [
+      "studierende",
+      "junge_erwachsene"
+    ],
+    "grade_label": "Gruendungsideen und fruehe Teams; Studierende und junge Erwachsene geeignet",
+    "notes": "Batch-1-Erweiterung; aktuelle Ausschreibungsdetails immer auf offizieller Seite pruefen."
+  },
+  "prize": {
+    "label": "Bootcamps, Coaching, nationale Finals, globales Finale und Preisgelder/Netzwerk je Ausgabe",
+    "types": [
+      "geld",
+      "mentoring",
+      "netzwerk",
+      "reise"
+    ],
+    "total_value_eur": null,
+    "per_round": [
+      {
+        "round": "National/Regional Final",
+        "prize": "Bootcamps, Coaching, nationale Finals, globales Finale und Preisgelder/Netzwerk je Ausgabe"
+      },
+      {
+        "round": "Global Grand Final",
+        "prize": "Bootcamps, Coaching, nationale Finals, globales Finale und Preisgelder/Netzwerk je Ausgabe"
+      }
+    ]
+  },
+  "funnel": [
+    {
+      "name": "Application",
+      "count": null
+    },
+    {
+      "name": "Bootcamp",
+      "count": null
+    },
+    {
+      "name": "National/Regional Final",
+      "count": null
+    },
+    {
+      "name": "Global Grand Final",
+      "count": null
+    }
+  ],
+  "deadline": {
+    "date": null,
+    "text": "Nationale/regionale Bewerbungsfristen je Land; aktuelle Calls pruefen"
+  },
+  "participants_total": null,
+  "participants_final": null,
+  "blurb": "ClimateLaunchpad ist ein internationaler Wettbewerb fuer fruehe Gruendungsideen im Klimaschutz. Teams entwickeln ihr Geschaeftsmodell in Trainings und pitchen ueber nationale und globale Stufen.",
+  "team_size": {
+    "min": 1,
+    "max": null
+  },
+  "facets": {
+    "themen": [
+      "startup",
+      "nachhaltigkeit",
+      "energie",
+      "wirtschaft"
+    ],
+    "formate": [
+      "pitch",
+      "projekt",
+      "camp"
+    ],
+    "reifegrad": [
+      "idee",
+      "konzept",
+      "prototyp"
+    ],
+    "kosten": "kostenlos",
+    "praesenz": [
+      "hybrid"
+    ],
+    "regionScope": "international",
+    "teamGroesse": {
+      "min": 1,
+      "max": null
+    }
+  },
+  "fit_suppress": [],
+  "sources": [
+    "https://climatelaunchpad.org/"
+  ],
+  "corrections": [
+    "Neu aufgenommen fuer Erweiterung auf 300 Wettbewerbe",
+    "Deadline nur als Text/aktuelle Pruefung markiert, kein erfundenes Datum"
+  ],
+  "confidence": "medium"
+}
