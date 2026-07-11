@@ -1,17 +1,19 @@
 "use client";
 
-import type { CSSProperties } from "react";
-import { useMemo, useSyncExternalStore } from "react";
+import type { CSSProperties, RefObject } from "react";
+import { useMemo, useRef, useState, useSyncExternalStore } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { SaveButton } from "@/components/save-button";
-import { daysUntil, shortDeadline, truncate } from "@/lib/format";
+import { daysUntil } from "@/lib/format";
 import { getSavedIds, subscribeToSaved } from "@/lib/saved";
 import type { Competition } from "@/lib/types";
 import styles from "./archive.module.css";
 
 const EMPTY_SNAPSHOT = "[]";
+const DAY_IN_MS = 86_400_000;
 
-const DATE_FORMAT = new Intl.DateTimeFormat("de-DE", {
+const FULL_DATE_FORMAT = new Intl.DateTimeFormat("de-DE", {
   weekday: "long",
   day: "2-digit",
   month: "long",
@@ -19,18 +21,17 @@ const DATE_FORMAT = new Intl.DateTimeFormat("de-DE", {
   timeZone: "UTC",
 });
 
-const DAY_FORMAT = new Intl.DateTimeFormat("de-DE", {
+const COMPACT_DATE_FORMAT = new Intl.DateTimeFormat("de-DE", {
   day: "2-digit",
-  timeZone: "UTC",
-});
-
-const MONTH_FORMAT = new Intl.DateTimeFormat("de-DE", {
   month: "short",
+  year: "numeric",
   timeZone: "UTC",
 });
 
-const YEAR_FORMAT = new Intl.DateTimeFormat("de-DE", {
-  year: "numeric",
+const AXIS_DATE_FORMAT = new Intl.DateTimeFormat("de-DE", {
+  day: "2-digit",
+  month: "short",
+  year: "2-digit",
   timeZone: "UTC",
 });
 
@@ -46,6 +47,30 @@ type ScheduledEntry = {
   days: number;
   iso: string;
   timestamp: number;
+};
+
+type DashboardEntry = {
+  competition: Competition;
+  scheduled: ScheduledEntry | null;
+};
+
+type AxisTick = {
+  iso: string;
+  label: string;
+  position: number;
+};
+
+type AxisModel = {
+  end: number;
+  start: number;
+  ticks: AxisTick[];
+};
+
+type OverlapCluster = {
+  entries: ScheduledEntry[];
+  key: string;
+  left: number;
+  width: number;
 };
 
 function savedSnapshot() {
@@ -67,146 +92,478 @@ function parseSavedIds(snapshot: string) {
   }
 }
 
-function fileStyle(competition: Competition) {
+function fileStyle(
+  competition: Competition,
+  extra: Record<string, string> = {},
+) {
   return {
     "--file-color": competition.category.color,
     "--file-tint": competition.category.tint,
+    ...extra,
   } as CSSProperties;
 }
 
-function dateParts(iso: string) {
-  const date = new Date(`${iso}T12:00:00Z`);
-  return {
-    day: DAY_FORMAT.format(date),
-    month: MONTH_FORMAT.format(date).replace(".", ""),
-    year: YEAR_FORMAT.format(date),
-    full: DATE_FORMAT.format(date),
+function timestampFromIso(iso: string) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(iso)) return null;
+  const timestamp = new Date(`${iso}T12:00:00Z`).getTime();
+  return Number.isFinite(timestamp) ? timestamp : null;
+}
+
+function isoFromTimestamp(timestamp: number) {
+  return new Date(timestamp).toISOString().slice(0, 10);
+}
+
+function positionOnAxis(timestamp: number, axis: AxisModel) {
+  const span = axis.end - axis.start;
+  if (span <= 0) return 50;
+  return Math.min(100, Math.max(0, ((timestamp - axis.start) / span) * 100));
+}
+
+function createAxis(entries: ScheduledEntry[]): AxisModel | null {
+  if (entries.length === 0) return null;
+
+  const first = entries[0].timestamp;
+  const last = entries.at(-1)?.timestamp ?? first;
+  const dataSpan = last - first;
+  const padding =
+    dataSpan === 0 ? 14 * DAY_IN_MS : Math.max(7 * DAY_IN_MS, dataSpan * 0.07);
+  const axis: AxisModel = {
+    start: first - padding,
+    end: last + padding,
+    ticks: [],
   };
+  const tickTimestamps =
+    dataSpan === 0
+      ? [first]
+      : dataSpan < 31 * DAY_IN_MS
+        ? [first, last]
+        : [first, first + dataSpan / 2, last];
+  const uniqueTicks = [...new Set(tickTimestamps.map(isoFromTimestamp))]
+    .map(timestampFromIso)
+    .filter((timestamp): timestamp is number => timestamp !== null);
+
+  axis.ticks = uniqueTicks.map((timestamp) => ({
+    iso: isoFromTimestamp(timestamp),
+    label: AXIS_DATE_FORMAT.format(new Date(timestamp)),
+    position: positionOnAxis(timestamp, axis),
+  }));
+
+  return axis;
+}
+
+function calendarWeekKey(iso: string) {
+  const timestamp = timestampFromIso(iso);
+  if (timestamp === null) return "";
+
+  const date = new Date(timestamp);
+  const daysSinceMonday = (date.getUTCDay() + 6) % 7;
+  date.setUTCDate(date.getUTCDate() - daysSinceMonday);
+  return isoFromTimestamp(date.getTime());
+}
+
+function createOverlapClusters(
+  entries: ScheduledEntry[],
+  axis: AxisModel | null,
+) {
+  if (!axis) return [];
+
+  const byWeek = new Map<string, ScheduledEntry[]>();
+  for (const entry of entries) {
+    const key = calendarWeekKey(entry.iso);
+    if (!key) continue;
+    const weekEntries = byWeek.get(key) ?? [];
+    weekEntries.push(entry);
+    byWeek.set(key, weekEntries);
+  }
+
+  return [...byWeek.entries()]
+    .filter(([, weekEntries]) => weekEntries.length > 1)
+    .map(([key, weekEntries]) => {
+      const positions = weekEntries.map((entry) =>
+        positionOnAxis(entry.timestamp, axis),
+      );
+      const rawLeft = Math.max(0, Math.min(...positions) - 1.1);
+      const rawRight = Math.min(100, Math.max(...positions) + 1.1);
+      const width = Math.max(2.2, rawRight - rawLeft);
+
+      return {
+        entries: weekEntries,
+        key,
+        left: Math.min(rawLeft, 100 - width),
+        width,
+      } satisfies OverlapCluster;
+    })
+    .sort((a, b) => a.key.localeCompare(b.key));
+}
+
+function deadlineDistance(days: number) {
+  if (days === 0) return "heute";
+  if (days === 1) return "morgen";
+  return `in ${days} Tagen`;
 }
 
 function openStatus(competition: Competition) {
   const runtimeDays = daysUntil(competition.nextDeadline?.iso);
 
-  if (runtimeDays !== null && runtimeDays < 0) return "Termin wird aktualisiert";
-  if (competition.nextDeadline?.status === "laufend") return "Laufende Teilnahme";
-  if (competition.nextDeadline?.status === "bald") return "Frist bald – Datum prüfen";
-  if (competition.nextDeadline?.status === "offen") return "Aktueller Zyklus offen";
-  return "Nächster Termin noch offen";
+  if (runtimeDays !== null && runtimeDays < 0)
+    return "Termin wird aktualisiert";
+  if (competition.nextDeadline?.status === "laufend")
+    return "Laufende Teilnahme";
+  if (competition.nextDeadline?.status === "bald")
+    return "Frist angekündigt, Datum prüfen";
+  if (competition.nextDeadline?.status === "offen")
+    return "Aktueller Zyklus offen";
+  return "Nächster Termin noch nicht veröffentlicht";
 }
 
-function ScheduledFile({ entry, index }: { entry: ScheduledEntry; index: number }) {
-  const { competition, days, iso } = entry;
-  const stamp = dateParts(iso);
-  const urgencyClass = days <= 14 ? styles.isUrgent : days <= 60 ? styles.isSoon : "";
+function urgency(days: number) {
+  if (days <= 14) return "urgent";
+  if (days <= 60) return "soon";
+  return "normal";
+}
+
+function TimelineBands({ clusters }: { clusters: OverlapCluster[] }) {
+  return clusters.map((cluster) => (
+    <span
+      className={styles.overlapBand}
+      key={cluster.key}
+      style={
+        {
+          "--overlap-left": `${cluster.left}%`,
+          "--overlap-width": `${cluster.width}%`,
+        } as CSSProperties
+      }
+    />
+  ));
+}
+
+function MasterAxis({
+  axis,
+  clusters,
+  markerOffsets,
+  onSelect,
+  scheduled,
+  selectedId,
+}: {
+  axis: AxisModel | null;
+  clusters: OverlapCluster[];
+  markerOffsets: Map<string, number>;
+  onSelect: (competitionId: string) => void;
+  scheduled: ScheduledEntry[];
+  selectedId: string | null;
+}) {
+  return (
+    <section className={styles.axisPanel} aria-labelledby="axis-heading">
+      <header className={styles.axisPanelHeader}>
+        <div>
+          <p>Gemeinsame Fristachse</p>
+          <h2 id="axis-heading">
+            {scheduled.length > 0
+              ? `${scheduled.length} Termine auf einer Skala`
+              : "Noch kein Termin auf der Skala"}
+          </h2>
+        </div>
+        <p className={styles.overlapNote}>
+          {clusters.length > 0
+            ? `${clusters.length} ${clusters.length === 1 ? "markierte Kalenderwoche" : "markierte Kalenderwochen"} mit mehreren Fristen`
+            : "Keine zwei Fristen liegen in derselben Kalenderwoche"}
+        </p>
+      </header>
+
+      {axis ? (
+        <div className={styles.masterAxis}>
+          <TimelineBands clusters={clusters} />
+          <span className={styles.trackLine} aria-hidden="true" />
+          {axis.ticks.map((tick) => (
+            <time
+              dateTime={tick.iso}
+              key={tick.iso}
+              style={
+                { "--tick-position": `${tick.position}%` } as CSSProperties
+              }
+            >
+              <i aria-hidden="true" />
+              {tick.label}
+            </time>
+          ))}
+          {scheduled.map((entry) => {
+            const position = positionOnAxis(entry.timestamp, axis);
+            const overlapCount =
+              clusters.find(
+                (cluster) => cluster.key === calendarWeekKey(entry.iso),
+              )?.entries.length ?? 1;
+
+            return (
+              <button
+                aria-label={`${entry.competition.name} auswählen, Frist ${FULL_DATE_FORMAT.format(new Date(entry.timestamp))}`}
+                aria-pressed={selectedId === entry.competition.id}
+                className={styles.masterMarker}
+                data-overlap={overlapCount > 1 ? "true" : undefined}
+                data-selected={
+                  selectedId === entry.competition.id ? "true" : undefined
+                }
+                data-urgency={urgency(entry.days)}
+                key={entry.competition.id}
+                onClick={() => onSelect(entry.competition.id)}
+                style={fileStyle(entry.competition, {
+                  "--deadline-position": `${position}%`,
+                  "--marker-offset": `${markerOffsets.get(entry.competition.id) ?? 0}px`,
+                })}
+                title={`${entry.competition.name}: ${COMPACT_DATE_FORMAT.format(new Date(entry.timestamp))}`}
+                type="button"
+              >
+                {overlapCount > 1 ? (
+                  <small aria-hidden="true">{overlapCount}</small>
+                ) : null}
+              </button>
+            );
+          })}
+        </div>
+      ) : (
+        <p className={styles.axisEmpty}>
+          Gespeicherte Wettbewerbe ohne belastbares Datum bleiben in der Liste
+          sichtbar.
+        </p>
+      )}
+    </section>
+  );
+}
+
+function CompactRow({
+  axis,
+  clusters,
+  entry,
+  index,
+  onSelect,
+  selected,
+}: {
+  axis: AxisModel | null;
+  clusters: OverlapCluster[];
+  entry: DashboardEntry;
+  index: number;
+  onSelect: (competitionId: string) => void;
+  selected: boolean;
+}) {
+  const { competition, scheduled } = entry;
+  const overlapCount = scheduled
+    ? (clusters.find(
+        (cluster) => cluster.key === calendarWeekKey(scheduled.iso),
+      )?.entries.length ?? 1)
+    : 0;
 
   return (
-    <li className={styles.trailItem} style={fileStyle(competition)}>
-      <div className={`${styles.dateStation} ${urgencyClass}`}>
-        <time dateTime={iso} aria-label={`Frist: ${stamp.full}`}>
-          <span>{stamp.day}</span>
-          <strong>{stamp.month}</strong>
-          <small>{stamp.year}</small>
-        </time>
-      </div>
-      <span className={styles.trailPoint} aria-hidden="true" />
-      <article className={styles.fileSheet}>
-        <div className={styles.fileTab}>
-          <span className={styles.categoryMark} aria-hidden="true" />
-          {competition.category.short}
-        </div>
-        <div className={styles.fileIndex} aria-hidden="true">
-          {String(index + 1).padStart(2, "0")}
-        </div>
-        <div className={styles.fileBody}>
-          <p className={styles.organizer}>{competition.org}</p>
-          <h3>
-            <Link href={`/wettbewerb/${competition.id}`}>{competition.name}</Link>
-          </h3>
-          <p className={styles.blurb}>{truncate(competition.blurb, 190)}</p>
-          <dl className={styles.factLine}>
-            <div>
-              <dt>Frist</dt>
-              <dd>{shortDeadline(iso)}</dd>
-            </div>
-            <div>
-              <dt>Aufwand</dt>
-              <dd>{competition.effortLabel}</dd>
-            </div>
-            <div>
-              <dt>Arbeitsweise</dt>
-              <dd>{competition.modusLabel}</dd>
-            </div>
-          </dl>
-        </div>
-        <div className={styles.fileActions}>
-          <SaveButton
-            className={styles.saveControl}
-            competitionId={competition.id}
-            competitionName={competition.name}
-          />
-          <Link className={styles.openFile} href={`/wettbewerb/${competition.id}`}>
-            Wettbewerb öffnen <span aria-hidden="true">→</span>
-          </Link>
-        </div>
-      </article>
+    <li className={styles.savedRow}>
+      <button
+        aria-pressed={selected}
+        className={styles.rowButton}
+        data-selected={selected ? "true" : undefined}
+        onClick={() => onSelect(competition.id)}
+        style={fileStyle(competition)}
+        type="button"
+      >
+        <span className={styles.rowName}>
+          <small>
+            {String(index + 1).padStart(2, "0")} · {competition.category.short}
+          </small>
+          <strong>{competition.name}</strong>
+        </span>
+
+        {scheduled && axis ? (
+          <span className={styles.rowAxis} aria-hidden="true">
+            <TimelineBands clusters={clusters} />
+            <i className={styles.trackLine} />
+            <i
+              className={styles.rowMarker}
+              data-overlap={overlapCount > 1 ? "true" : undefined}
+              style={
+                {
+                  "--deadline-position": `${positionOnAxis(scheduled.timestamp, axis)}%`,
+                } as CSSProperties
+              }
+            />
+          </span>
+        ) : (
+          <span
+            className={styles.rowAxis}
+            data-undated="true"
+            aria-hidden="true"
+          >
+            <i className={styles.trackLine} />
+          </span>
+        )}
+
+        <span className={styles.rowDate}>
+          {scheduled ? (
+            <>
+              <time dateTime={scheduled.iso}>
+                {COMPACT_DATE_FORMAT.format(new Date(scheduled.timestamp))}
+              </time>
+              <small>
+                {overlapCount > 1
+                  ? `${overlapCount} in dieser Woche`
+                  : deadlineDistance(scheduled.days)}
+              </small>
+            </>
+          ) : (
+            <>
+              <strong>Termin offen</strong>
+              <small>nicht auf der Achse</small>
+            </>
+          )}
+        </span>
+      </button>
     </li>
   );
 }
 
-function OpenFile({ competition, index }: { competition: Competition; index: number }) {
+function PhaseSequence({ competition }: { competition: Competition }) {
+  const phases = competition.funnel.filter(
+    (phase) => phase.name.trim().length > 0,
+  );
+
   return (
-    <li className={styles.openItem} style={fileStyle(competition)}>
-      <div className={styles.blankDate} aria-hidden="true">
-        <span />
-        <span />
-        <span />
-      </div>
-      <article className={styles.openSheet}>
-        <div className={styles.openIndex} aria-hidden="true">
-          {String(index + 1).padStart(2, "0")}
+    <section
+      className={styles.phaseBlock}
+      aria-describedby={`phases-note-${competition.id}`}
+      aria-labelledby={`phases-title-${competition.id}`}
+    >
+      <header>
+        <p id={`phases-title-${competition.id}`}>Phasenfolge</p>
+        <small id={`phases-note-${competition.id}`}>
+          ohne veröffentlichte Phasentermine
+        </small>
+      </header>
+      {phases.length > 0 ? (
+        <ol aria-label={`Undatierte Phasenfolge von ${competition.name}`}>
+          {phases.map((phase, index) => (
+            <li key={`${phase.name}-${index}`}>
+              <span aria-hidden="true">
+                {String(index + 1).padStart(2, "0")}
+              </span>
+              <strong>{phase.name}</strong>
+            </li>
+          ))}
+        </ol>
+      ) : (
+        <p className={styles.phaseMissing}>
+          Keine Phasenfolge im Datensatz ausgewiesen.
+        </p>
+      )}
+    </section>
+  );
+}
+
+function FocusPanel({
+  competition,
+  entry,
+  overlapCount,
+  panelRef,
+}: {
+  competition: Competition;
+  entry: ScheduledEntry | null;
+  overlapCount: number;
+  panelRef: RefObject<HTMLElement | null>;
+}) {
+  return (
+    <aside
+      aria-label={`Fokussierte Akte: ${competition.name}`}
+      className={styles.focusPanel}
+      ref={panelRef}
+      style={fileStyle(competition)}
+    >
+      <header className={styles.focusHeader}>
+        <p>
+          <i aria-hidden="true" />
+          {competition.category.short} · {competition.org}
+        </p>
+        <h2>
+          <Link href={`/wettbewerb/${competition.id}`}>{competition.name}</Link>
+        </h2>
+        <p>{competition.blurb}</p>
+      </header>
+
+      <section className={styles.focusDeadline}>
+        <div>
+          <p>{entry ? "Nächste Frist" : "Terminstatus"}</p>
+          {entry ? (
+            <time dateTime={entry.iso}>
+              {FULL_DATE_FORMAT.format(new Date(entry.timestamp))}
+            </time>
+          ) : (
+            <strong>{openStatus(competition)}</strong>
+          )}
+          {entry ? <small>{deadlineDistance(entry.days)}</small> : null}
         </div>
-        <div className={styles.openMain}>
-          <p className={styles.openStatus}>{openStatus(competition)}</p>
-          <h3>
-            <Link href={`/wettbewerb/${competition.id}`}>{competition.name}</Link>
-          </h3>
-          <p className={styles.deadlineDetail}>{competition.deadlineLabel}</p>
-          <div className={styles.openFacts}>
-            <span>{competition.category.short}</span>
-            <span>{competition.gradeLabel}</span>
-            <span>{competition.regionLabel}</span>
-          </div>
+        {overlapCount > 1 ? (
+          <p className={styles.focusOverlap}>
+            {overlapCount} gespeicherte Fristen in dieser Kalenderwoche
+          </p>
+        ) : null}
+        <p title={competition.nextDeadline.label || competition.deadlineLabel}>
+          {competition.nextDeadline.label || competition.deadlineLabel}
+        </p>
+      </section>
+
+      <dl className={styles.focusFacts}>
+        <div>
+          <dt>Aufwand</dt>
+          <dd>{competition.effortLabel}</dd>
         </div>
-        <div className={styles.fileActions}>
-          <SaveButton
-            className={styles.saveControl}
-            competitionId={competition.id}
-            competitionName={competition.name}
-          />
-          <Link className={styles.openFile} href={`/wettbewerb/${competition.id}`}>
-            Wettbewerb öffnen <span aria-hidden="true">→</span>
-          </Link>
+        <div>
+          <dt>Arbeitsweise</dt>
+          <dd>{competition.modusLabel}</dd>
         </div>
-      </article>
-    </li>
+        <div>
+          <dt>Region</dt>
+          <dd>{competition.regionLabel}</dd>
+        </div>
+        <div>
+          <dt>Preis</dt>
+          <dd title={competition.prize.label}>{competition.prize.label}</dd>
+        </div>
+      </dl>
+
+      <PhaseSequence competition={competition} />
+
+      <footer className={styles.focusActions}>
+        <SaveButton
+          className={styles.saveControl}
+          competitionId={competition.id}
+          competitionName={competition.name}
+        />
+        <Link
+          className={styles.openFile}
+          href={`/wettbewerb/${competition.id}`}
+        >
+          Vollständige Akte öffnen <span aria-hidden="true">→</span>
+        </Link>
+      </footer>
+    </aside>
   );
 }
 
 function EmptyArchive() {
   return (
-    <section className={styles.emptyState} aria-labelledby="empty-archive-heading">
-      <div className={styles.emptyDrawer} aria-hidden="true">
-        <span />
-        <span />
-        <span />
-        <i />
+    <section
+      className={styles.emptyState}
+      aria-labelledby="empty-archive-heading"
+    >
+      <div className={styles.emptyVisual}>
+        <Image
+          alt="Eine offene dunkelblaue Aktenbox mit farbigen Wettbewerbsakten aus Papier"
+          height={1254}
+          priority
+          sizes="(max-width: 780px) 82vw, 42vw"
+          src="/images/archive-empty-v2-clean.png"
+          width={1254}
+        />
       </div>
-      <div className={styles.emptyCopy}>
-        <p className={styles.sectionIndex}>Ablage / 00</p>
-        <h2 id="empty-archive-heading">Du hast noch keine Wettbewerbe gespeichert.</h2>
+      <div>
+        <p>Ablage / 00</p>
+        <h2 id="empty-archive-heading">Noch nichts zu vergleichen.</h2>
         <p>
-          Speichere interessante Wettbewerbe im Register. Einträge mit aktueller Frist werden nach Datum sortiert;
-          alle anderen bleiben unter „Termin offen“ sichtbar.
+          Lege Wettbewerbe aus dem Register ab. Veröffentlichte Fristen
+          erscheinen anschließend gemeinsam auf der Achse.
         </p>
         <Link className={styles.registerLink} href="/register">
           Wettbewerbe ansehen <span aria-hidden="true">→</span>
@@ -216,7 +573,11 @@ function EmptyArchive() {
   );
 }
 
-export function ArchiveClient({ competitions }: { competitions: Competition[] }) {
+export function ArchiveClient({
+  competitions,
+}: {
+  competitions: Competition[];
+}) {
   const snapshot = useSyncExternalStore(
     subscribeToSaved,
     savedSnapshot,
@@ -228,28 +589,40 @@ export function ArchiveClient({ competitions }: { competitions: Competition[] })
     () => false,
   );
   const savedIds = useMemo(() => parseSavedIds(snapshot), [snapshot]);
+  const [requestedSelection, setRequestedSelection] = useState<string | null>(
+    null,
+  );
+  const focusPanelRef = useRef<HTMLElement>(null);
 
   const { open, scheduled } = useMemo(() => {
-    const byId = new Map(competitions.map((competition) => [competition.id, competition]));
+    const byId = new Map(
+      competitions.map((competition) => [competition.id, competition]),
+    );
     const saved = savedIds
       .map((id) => byId.get(id))
-      .filter((competition): competition is Competition => Boolean(competition));
+      .filter((competition): competition is Competition =>
+        Boolean(competition),
+      );
     const dated: ScheduledEntry[] = [];
     const withoutCurrentDate: Competition[] = [];
 
     for (const competition of saved) {
       const iso = competition.nextDeadline?.iso;
       const days = daysUntil(iso);
-      const timestamp = iso ? new Date(`${iso}T12:00:00Z`).getTime() : Number.NaN;
+      const timestamp = iso ? timestampFromIso(iso) : null;
 
-      if (iso && days !== null && days >= 0 && Number.isFinite(timestamp)) {
+      if (iso && days !== null && days >= 0 && timestamp !== null) {
         dated.push({ competition, days, iso, timestamp });
       } else {
         withoutCurrentDate.push(competition);
       }
     }
 
-    dated.sort((a, b) => a.timestamp - b.timestamp || a.competition.name.localeCompare(b.competition.name, "de"));
+    dated.sort(
+      (a, b) =>
+        a.timestamp - b.timestamp ||
+        a.competition.name.localeCompare(b.competition.name, "de"),
+    );
     withoutCurrentDate.sort((a, b) => {
       const statusDifference =
         (OPEN_STATUS_ORDER[a.nextDeadline?.status ?? "unbekannt"] ?? 4) -
@@ -260,113 +633,154 @@ export function ArchiveClient({ competitions }: { competitions: Competition[] })
     return { scheduled: dated, open: withoutCurrentDate };
   }, [competitions, savedIds]);
 
-  const total = scheduled.length + open.length;
+  const rows = useMemo<DashboardEntry[]>(
+    () => [
+      ...scheduled.map((entry) => ({
+        competition: entry.competition,
+        scheduled: entry,
+      })),
+      ...open.map((competition) => ({ competition, scheduled: null })),
+    ],
+    [open, scheduled],
+  );
+  const axis = useMemo(() => createAxis(scheduled), [scheduled]);
+  const overlapClusters = useMemo(
+    () => createOverlapClusters(scheduled, axis),
+    [axis, scheduled],
+  );
+  const overlapCounts = useMemo(
+    () =>
+      new Map(
+        overlapClusters.map((cluster) => [cluster.key, cluster.entries.length]),
+      ),
+    [overlapClusters],
+  );
+  const markerOffsets = useMemo(() => {
+    const offsets = new Map<string, number>();
+    for (const cluster of overlapClusters) {
+      const step =
+        cluster.entries.length > 1
+          ? Math.min(12, 36 / (cluster.entries.length - 1))
+          : 0;
+      cluster.entries.forEach((entry, index) => {
+        offsets.set(
+          entry.competition.id,
+          (index - (cluster.entries.length - 1) / 2) * step,
+        );
+      });
+    }
+    return offsets;
+  }, [overlapClusters]);
+
+  const selectedRow =
+    rows.find(({ competition }) => competition.id === requestedSelection) ??
+    rows[0] ??
+    null;
+  const selectedId = selectedRow?.competition.id ?? null;
+  const selectedScheduled = selectedRow?.scheduled ?? null;
+  const selectedOverlapCount = selectedScheduled
+    ? (overlapCounts.get(calendarWeekKey(selectedScheduled.iso)) ?? 1)
+    : 0;
+  const total = rows.length;
+
+  const selectCompetition = (competitionId: string) => {
+    setRequestedSelection(competitionId);
+    if (window.matchMedia("(max-width: 780px)").matches) {
+      window.requestAnimationFrame(() =>
+        focusPanelRef.current?.scrollIntoView({ block: "start" }),
+      );
+    }
+  };
 
   return (
     <main id="main-content" className={styles.page}>
-      <header className={styles.intro}>
-        <div className={styles.introCopy}>
-          <p className={styles.eyebrow}>Persönliche Ablage</p>
-          <h1>
-            Gespeicherte <span>Wettbewerbe.</span>
-          </h1>
-          <p className={styles.lede}>
-            Wettbewerbe mit einer veröffentlichten Frist werden nach Datum sortiert. Einträge ohne aktuelles
-            Datum bleiben separat sichtbar.
-          </p>
+      <header className={styles.dashboardHeader}>
+        <div>
+          <p>Persönliche Ablage</p>
+          <h1>Fristen im Blick.</h1>
+          <span>
+            Nächste Termine auf einer Skala; undatierte Phasen bleiben
+            ausdrücklich undatiert.
+          </span>
         </div>
-
-        <div className={styles.deskSummary} aria-live="polite">
-          <div className={styles.summaryLabel}>
-            <span>Ablage 04</span>
-            <span>{hydrated ? `${total} Wettbewerbe` : "Ablage wird geöffnet"}</span>
+        <dl aria-live="polite" className={styles.dashboardStats}>
+          <div>
+            <dt>Gespeichert</dt>
+            <dd>{hydrated ? total : "–"}</dd>
           </div>
-          <dl>
-            <div>
-              <dt>Mit Termin</dt>
-              <dd>{hydrated ? scheduled.length : "–"}</dd>
-            </div>
-            <div>
-              <dt>Termin offen</dt>
-              <dd>{hydrated ? open.length : "–"}</dd>
-            </div>
-          </dl>
-          <p>Diese Ablage wird lokal in diesem Browser gespeichert.</p>
-        </div>
+          <div>
+            <dt>Mit Termin</dt>
+            <dd>{hydrated ? scheduled.length : "–"}</dd>
+          </div>
+          <div>
+            <dt>Ohne Datum</dt>
+            <dd>{hydrated ? open.length : "–"}</dd>
+          </div>
+        </dl>
       </header>
 
       {!hydrated ? (
-        <div className={styles.loadingState} aria-busy="true" aria-label="Ablage wird geladen">
-          <span />
+        <div
+          className={styles.loadingState}
+          aria-busy="true"
+          aria-label="Ablage wird geladen"
+        >
           <span />
           <span />
         </div>
       ) : total === 0 ? (
         <EmptyArchive />
       ) : (
-        <div className={styles.filingDesk}>
-          <aside className={styles.drawerIndex} aria-label="Bereiche der Ablage">
-            <div className={styles.drawerHandle} aria-hidden="true" />
-            <p>Übersicht</p>
-            <nav>
-              <a href="#terminspur">
-                <span>01</span> Mit Termin <strong>{scheduled.length}</strong>
-              </a>
-              <a href="#wiedervorlage">
-                <span>02</span> Termin offen <strong>{open.length}</strong>
-              </a>
-            </nav>
-            <p className={styles.indexNote}>
-              Fristen werden beim Öffnen mit dem heutigen Datum abgeglichen.
-            </p>
-          </aside>
+        <>
+          <MasterAxis
+            axis={axis}
+            clusters={overlapClusters}
+            markerOffsets={markerOffsets}
+            onSelect={selectCompetition}
+            scheduled={scheduled}
+            selectedId={selectedId}
+          />
 
-          <div className={styles.archiveContents}>
-            <section id="terminspur" className={styles.archiveSection} aria-labelledby="scheduled-heading">
-              <header className={styles.sectionHeading}>
+          <div className={styles.workspace}>
+            <section
+              className={styles.listPanel}
+              aria-labelledby="saved-heading"
+            >
+              <header className={styles.listHeader}>
                 <div>
-                  <p className={styles.sectionIndex}>01 / Veröffentlichte Termine</p>
-                  <h2 id="scheduled-heading">Nach Frist sortiert.</h2>
+                  <p>Gespeicherte Spuren</p>
+                  <h2 id="saved-heading">Wettbewerbe auswählen</h2>
                 </div>
-                <span>{scheduled.length}</span>
+                <span>{total}</span>
               </header>
-              {scheduled.length > 0 ? (
-                <ol className={styles.timeline}>
-                  {scheduled.map((entry, index) => (
-                    <ScheduledFile entry={entry} index={index} key={entry.competition.id} />
-                  ))}
-                </ol>
-              ) : (
-                <p className={styles.groupEmpty}>
-                  Für deine gespeicherten Wettbewerbe ist derzeit keine zukünftige Frist veröffentlicht.
-                </p>
-              )}
+              <ol
+                className={styles.savedList}
+                aria-label="Gespeicherte Wettbewerbe"
+              >
+                {rows.map((entry, index) => (
+                  <CompactRow
+                    axis={axis}
+                    clusters={overlapClusters}
+                    entry={entry}
+                    index={index}
+                    key={entry.competition.id}
+                    onSelect={selectCompetition}
+                    selected={selectedId === entry.competition.id}
+                  />
+                ))}
+              </ol>
             </section>
 
-            <section id="wiedervorlage" className={styles.archiveSection} aria-labelledby="open-heading">
-              <header className={styles.sectionHeading}>
-                <div>
-                  <p className={styles.sectionIndex}>02 / Ohne aktuellen Termin</p>
-                  <h2 id="open-heading">Termin noch offen.</h2>
-                </div>
-                <span>{open.length}</span>
-              </header>
-              <p className={styles.sectionHelp}>
-                Diese Wettbewerbe laufen fortlaufend, ihr nächster Zyklus wurde noch nicht veröffentlicht
-                oder ein Termin wird gerade aktualisiert.
-              </p>
-              {open.length > 0 ? (
-                <ol className={styles.openList}>
-                  {open.map((competition, index) => (
-                    <OpenFile competition={competition} index={index} key={competition.id} />
-                  ))}
-                </ol>
-              ) : (
-                <p className={styles.groupEmpty}>Alle gespeicherten Wettbewerbe haben einen aktuellen Termin.</p>
-              )}
-            </section>
+            {selectedRow ? (
+              <FocusPanel
+                competition={selectedRow.competition}
+                entry={selectedScheduled}
+                overlapCount={selectedOverlapCount}
+                panelRef={focusPanelRef}
+              />
+            ) : null}
           </div>
-        </div>
+        </>
       )}
     </main>
   );

@@ -27,6 +27,7 @@ import {
   type FormatGroup,
   type SignalSpec,
 } from "./match-config";
+import { accessGateReason } from "./access";
 import type {
   AudienceRole,
   Competition,
@@ -41,7 +42,8 @@ const DAY_MS = 86_400_000;
 const SCHOOL_TARGETS = new Set(["grundschule", "sek1", "sek2", "oberstufe"]);
 const VALID_STAGES = new Set<ProjectStage>(STAGE_ORDER);
 
-export type DeadlineStatus = "unknown" | "closed" | "today" | "soon" | "open" | "ongoing";
+export type DeadlineStatus =
+  "unknown" | "closed" | "today" | "soon" | "open" | "ongoing";
 
 export type DeadlineState = {
   iso: string | null;
@@ -112,7 +114,9 @@ function aliasedToken(value: string) {
 function displaySignal(value: string) {
   const raw = normalizeMatchToken(value);
   const canonical = TOKEN_ALIASES[raw] ?? raw;
-  return PROFILE_SIGNAL_LABELS[raw] ?? PROFILE_SIGNAL_LABELS[canonical] ?? value;
+  return (
+    PROFILE_SIGNAL_LABELS[raw] ?? PROFILE_SIGNAL_LABELS[canonical] ?? value
+  );
 }
 
 function fitWeightStrength(tag: string, rawWeight: number | undefined) {
@@ -145,9 +149,15 @@ function strengthForSpec(
   options: { anchorToCategory?: boolean } = {},
 ) {
   let strength = 0;
-  const category = normalizeMatchToken(competition.cat || competition.category?.id || "");
-  const themes = new Set((competition.facets.themen ?? []).map(normalizeMatchToken));
-  const visibleTags = new Set((competition.tags ?? []).map(normalizeMatchToken));
+  const category = normalizeMatchToken(
+    competition.cat || competition.category?.id || "",
+  );
+  const themes = new Set(
+    (competition.facets.themen ?? []).map(normalizeMatchToken),
+  );
+  const visibleTags = new Set(
+    (competition.tags ?? []).map(normalizeMatchToken),
+  );
   const fitWeights = normalizedFitWeights(competition);
   const kind = normalizeMatchToken(competition.kind);
 
@@ -162,13 +172,18 @@ function strengthForSpec(
     strength = Math.max(strength, 0.9);
   }
 
-  if (spec.themes?.some((entry) => visibleTags.has(normalizeMatchToken(entry)))) {
+  if (
+    spec.themes?.some((entry) => visibleTags.has(normalizeMatchToken(entry)))
+  ) {
     strength = Math.max(strength, 0.82);
   }
 
   for (const tag of spec.fitTags ?? []) {
     const normalized = normalizeMatchToken(tag);
-    strength = Math.max(strength, fitWeightStrength(normalized, fitWeights.get(normalized)));
+    strength = Math.max(
+      strength,
+      fitWeightStrength(normalized, fitWeights.get(normalized)),
+    );
   }
 
   for (const tag of spec.supportingFitTags ?? []) {
@@ -196,23 +211,35 @@ function genericSignalStrength(competition: Competition, token: string) {
   const raw = normalizeMatchToken(token);
   const canonical = aliasedToken(token);
   const candidates = new Set([raw, canonical]);
-  const category = normalizeMatchToken(competition.cat || competition.category?.id || "");
+  const category = normalizeMatchToken(
+    competition.cat || competition.category?.id || "",
+  );
   if (candidates.has(category)) return 1;
 
-  const themes = new Set((competition.facets.themen ?? []).map(normalizeMatchToken));
+  const themes = new Set(
+    (competition.facets.themen ?? []).map(normalizeMatchToken),
+  );
   if ([...candidates].some((candidate) => themes.has(candidate))) return 0.9;
 
-  const visibleTags = new Set((competition.tags ?? []).map(normalizeMatchToken));
-  if ([...candidates].some((candidate) => visibleTags.has(candidate))) return 0.82;
+  const visibleTags = new Set(
+    (competition.tags ?? []).map(normalizeMatchToken),
+  );
+  if ([...candidates].some((candidate) => visibleTags.has(candidate)))
+    return 0.82;
 
   const weights = normalizedFitWeights(competition);
   return Math.max(
-    ...[...candidates].map((candidate) => fitWeightStrength(candidate, weights.get(candidate))),
+    ...[...candidates].map((candidate) =>
+      fitWeightStrength(candidate, weights.get(candidate)),
+    ),
     0,
   );
 }
 
-function specForToken(token: string, dictionary: Readonly<Record<string, SignalSpec>>) {
+function specForToken(
+  token: string,
+  dictionary: Readonly<Record<string, SignalSpec>>,
+) {
   const raw = normalizeMatchToken(token);
   return dictionary[raw] ?? dictionary[TOKEN_ALIASES[raw] ?? raw];
 }
@@ -258,7 +285,8 @@ function scoreTheme(competition: Competition, profile: MatchProfile) {
       : genericSignalStrength(competition, interest);
   });
   const maxScore = Math.max(...scores);
-  const meanScore = scores.reduce((sum, value) => sum + value, 0) / scores.length;
+  const meanScore =
+    scores.reduce((sum, value) => sum + value, 0) / scores.length;
   const score = 0.75 * maxScore + 0.25 * meanScore;
   const bestIndex = scores.indexOf(maxScore);
   const best = profile.interests[bestIndex];
@@ -266,7 +294,10 @@ function scoreTheme(competition: Competition, profile: MatchProfile) {
   return makeDimension("theme", profile, {
     score,
     known: true,
-    detail: maxScore >= 0.65 ? `Passt zu deinem Interesse: ${displaySignal(best)}` : undefined,
+    detail:
+      maxScore >= 0.65
+        ? `Passt zu deinem Interesse: ${displaySignal(best)}`
+        : undefined,
     matched: maxScore > 0 ? [best] : [],
   });
 }
@@ -311,7 +342,9 @@ function profileFormatGroup(value: string) {
 }
 
 function scoreFormat(competition: Competition, profile: MatchProfile) {
-  const wanted = profile.formats.map(profileFormatGroup).filter((value): value is FormatGroup => Boolean(value));
+  const wanted = profile.formats
+    .map(profileFormatGroup)
+    .filter((value): value is FormatGroup => Boolean(value));
   if (wanted.length === 0) return null;
 
   const offered = canonicalCompetitionFormats(competition);
@@ -344,14 +377,18 @@ function scoreOutcome(competition: Competition, profile: MatchProfile) {
 
   const scored = selected.map((token) => {
     const spec =
-      specForToken(token, PROJECT_TYPE_SIGNALS) ?? specForToken(token, OUTCOME_SIGNALS);
+      specForToken(token, PROJECT_TYPE_SIGNALS) ??
+      specForToken(token, OUTCOME_SIGNALS);
     return {
       token,
-      score: spec ? strengthForSpec(competition, spec) : genericSignalStrength(competition, token),
+      score: spec
+        ? strengthForSpec(competition, spec)
+        : genericSignalStrength(competition, token),
     };
   });
   const maxScore = Math.max(...scored.map((entry) => entry.score));
-  const meanScore = scored.reduce((sum, entry) => sum + entry.score, 0) / scored.length;
+  const meanScore =
+    scored.reduce((sum, entry) => sum + entry.score, 0) / scored.length;
   const score = 0.55 * maxScore + 0.45 * meanScore;
   const matched = scored
     .filter((entry) => entry.score >= 0.58)
@@ -387,9 +424,12 @@ function scoreStage(competition: Competition, profile: MatchProfile) {
 
   const desiredIndex = STAGE_ORDER.indexOf(desiredStage);
   const distance = Math.min(
-    ...accepted.map((stage) => Math.abs(STAGE_ORDER.indexOf(stage) - desiredIndex)),
+    ...accepted.map((stage) =>
+      Math.abs(STAGE_ORDER.indexOf(stage) - desiredIndex),
+    ),
   );
-  const score = distance === 0 ? 1 : distance === 1 ? 0.64 : distance === 2 ? 0.3 : 0;
+  const score =
+    distance === 0 ? 1 : distance === 1 ? 0.64 : distance === 2 ? 0.3 : 0;
 
   return makeDimension("stage", profile, {
     score,
@@ -461,17 +501,23 @@ function scoreCost(competition: Competition, profile: MatchProfile) {
 function acceptedRoles(competition: Competition) {
   const roles = new Set<AudienceRole>();
   const audience = (competition.audience ?? []).map(normalizeMatchToken);
-  const targets = (competition.facets.zielgruppe ?? []).map(normalizeMatchToken);
+  const targets = (competition.facets.zielgruppe ?? []).map(
+    normalizeMatchToken,
+  );
 
   for (const entry of audience) {
     if (entry === "schueler") roles.add("schueler");
-    if (["studi", "studis", "student", "studenten", "studierende"].includes(entry)) {
+    if (
+      ["studi", "studis", "student", "studenten", "studierende"].includes(entry)
+    ) {
       // The app export collapses both students and young adults into `studis`.
       roles.add("studis");
       roles.add("junge_erwachsene");
     }
-    if (["azubi", "azubis", "auszubildende"].includes(entry)) roles.add("azubi");
-    if (["junge_erwachsene", "young_adults"].includes(entry)) roles.add("junge_erwachsene");
+    if (["azubi", "azubis", "auszubildende"].includes(entry))
+      roles.add("azubi");
+    if (["junge_erwachsene", "young_adults"].includes(entry))
+      roles.add("junge_erwachsene");
   }
 
   for (const target of targets) {
@@ -492,11 +538,20 @@ function roleGateReason(roles: Set<AudienceRole>) {
   return `Dieser Wettbewerb richtet sich an ${labels.join(" / ")}`;
 }
 
-function validRange(from: number | null | undefined, to: number | null | undefined) {
-  const normalizedFrom = typeof from === "number" && Number.isFinite(from) ? from : null;
-  const normalizedTo = typeof to === "number" && Number.isFinite(to) ? to : null;
+function validRange(
+  from: number | null | undefined,
+  to: number | null | undefined,
+) {
+  const normalizedFrom =
+    typeof from === "number" && Number.isFinite(from) ? from : null;
+  const normalizedTo =
+    typeof to === "number" && Number.isFinite(to) ? to : null;
   if (normalizedFrom == null && normalizedTo == null) return null;
-  if (normalizedFrom != null && normalizedTo != null && normalizedFrom > normalizedTo) {
+  if (
+    normalizedFrom != null &&
+    normalizedTo != null &&
+    normalizedFrom > normalizedTo
+  ) {
     // `junior-ing` currently has klasseVon=9, klasseBis=8 for two alternative tracks.
     return null;
   }
@@ -516,12 +571,19 @@ function rangeReason(noun: "Klasse" | "Alter", range: NumericRange) {
       : `Nur für ${range.from}–${range.to} Jahre`;
   }
   if (range.from != null) {
-    return noun === "Klasse" ? `Erst ab Klasse ${range.from}` : `Erst ab ${range.from} Jahren`;
+    return noun === "Klasse"
+      ? `Erst ab Klasse ${range.from}`
+      : `Erst ab ${range.from} Jahren`;
   }
-  return noun === "Klasse" ? `Nur bis Klasse ${range.to}` : `Nur bis ${range.to} Jahre`;
+  return noun === "Klasse"
+    ? `Nur bis Klasse ${range.to}`
+    : `Nur bis ${range.to} Jahre`;
 }
 
-function rangesSuggestAlternativeTracks(classRange: NumericRange, ageRange: NumericRange) {
+function rangesSuggestAlternativeTracks(
+  classRange: NumericRange,
+  ageRange: NumericRange,
+) {
   const lowerConflict =
     classRange.from != null &&
     ageRange.from != null &&
@@ -534,10 +596,18 @@ function rangesSuggestAlternativeTracks(classRange: NumericRange, ageRange: Nume
 }
 
 function ageOrGradeGateReason(competition: Competition, profile: MatchProfile) {
-  const classRange = validRange(competition.facets.klasseVon, competition.facets.klasseBis);
-  const ageRange = validRange(competition.facets.alterVon, competition.facets.alterBis);
+  const classRange = validRange(
+    competition.facets.klasseVon,
+    competition.facets.klasseBis,
+  );
+  const ageRange = validRange(
+    competition.facets.alterVon,
+    competition.facets.alterBis,
+  );
   const alternativeTracks = Boolean(
-    classRange && ageRange && rangesSuggestAlternativeTracks(classRange, ageRange),
+    classRange &&
+    ageRange &&
+    rangesSuggestAlternativeTracks(classRange, ageRange),
   );
 
   if (profile.grade != null) {
@@ -546,7 +616,11 @@ function ageOrGradeGateReason(competition: Competition, profile: MatchProfile) {
       if (
         alternativeTracks &&
         ageRange &&
-        isInside(profile.grade + GRADE_TO_AGE_OFFSET, ageRange, GRADE_AGE_TOLERANCE)
+        isInside(
+          profile.grade + GRADE_TO_AGE_OFFSET,
+          ageRange,
+          GRADE_AGE_TOLERANCE,
+        )
       ) {
         return null;
       }
@@ -554,7 +628,11 @@ function ageOrGradeGateReason(competition: Competition, profile: MatchProfile) {
     }
     if (
       ageRange &&
-      !isInside(profile.grade + GRADE_TO_AGE_OFFSET, ageRange, GRADE_AGE_TOLERANCE)
+      !isInside(
+        profile.grade + GRADE_TO_AGE_OFFSET,
+        ageRange,
+        GRADE_AGE_TOLERANCE,
+      )
     ) {
       return rangeReason("Alter", ageRange);
     }
@@ -564,7 +642,11 @@ function ageOrGradeGateReason(competition: Competition, profile: MatchProfile) {
       if (
         alternativeTracks &&
         classRange &&
-        isInside(profile.age - GRADE_TO_AGE_OFFSET, classRange, GRADE_AGE_TOLERANCE)
+        isInside(
+          profile.age - GRADE_TO_AGE_OFFSET,
+          classRange,
+          GRADE_AGE_TOLERANCE,
+        )
       ) {
         return null;
       }
@@ -572,7 +654,11 @@ function ageOrGradeGateReason(competition: Competition, profile: MatchProfile) {
     }
     if (
       classRange &&
-      !isInside(profile.age - GRADE_TO_AGE_OFFSET, classRange, GRADE_AGE_TOLERANCE)
+      !isInside(
+        profile.age - GRADE_TO_AGE_OFFSET,
+        classRange,
+        GRADE_AGE_TOLERANCE,
+      )
     ) {
       return rangeReason("Klasse", classRange);
     }
@@ -593,9 +679,13 @@ export function evaluateEligibility(
 ): EligibilityResult {
   const reasons: string[] = [];
 
+  const entryReason = accessGateReason(competition);
+  if (entryReason) reasons.push(entryReason);
+
   if (profile.role) {
     const roles = acceptedRoles(competition);
-    if (roles.size > 0 && !roles.has(profile.role)) reasons.push(roleGateReason(roles));
+    if (roles.size > 0 && !roles.has(profile.role))
+      reasons.push(roleGateReason(roles));
   }
 
   const ageReason = ageOrGradeGateReason(competition, profile);
@@ -606,7 +696,8 @@ export function evaluateEligibility(
   // Bundesland is stronger evidence than the currently mis-derived `bundesweit`
   // regionScope on 20 state competitions in the export.
   if (competitionState && profileState && competitionState !== profileState) {
-    const label = BUNDESLAND_LABELS[competitionState] ?? competition.facets.bundesland;
+    const label =
+      BUNDESLAND_LABELS[competitionState] ?? competition.facets.bundesland;
     reasons.push(`Teilnahme nur in ${label}`);
   }
 
@@ -614,7 +705,9 @@ export function evaluateEligibility(
   // Europa accepts DE + EU, International accepts every scope.
   const reachRank = { de: 0, eu: 1, international: 2 } as const;
   if (profile.region && profile.region !== "egal") {
-    const competitionRegion = normalizeMatchToken(competition.region) as keyof typeof reachRank;
+    const competitionRegion = normalizeMatchToken(
+      competition.region,
+    ) as keyof typeof reachRank;
     if (
       competitionRegion in reachRank &&
       reachRank[competitionRegion] > reachRank[profile.region]
@@ -629,7 +722,8 @@ export function evaluateEligibility(
 
   if (
     profile.cost === "kostenlos" &&
-    (competition.facets.kosten === "gering" || competition.facets.kosten === "kostenpflichtig")
+    (competition.facets.kosten === "gering" ||
+      competition.facets.kosten === "kostenpflichtig")
   ) {
     reasons.push("Die Teilnahme ist nicht kostenlos");
   }
@@ -662,7 +756,8 @@ export function deriveDeadlineState(
 ): DeadlineState {
   const parsed = parseIsoDate(competition.nextDeadline?.iso);
   if (!parsed) {
-    const ongoing = normalizeMatchToken(competition.nextDeadline?.status ?? "") === "laufend";
+    const ongoing =
+      normalizeMatchToken(competition.nextDeadline?.status ?? "") === "laufend";
     return {
       iso: null,
       daysLeft: null,
@@ -671,7 +766,11 @@ export function deriveDeadlineState(
     };
   }
 
-  const today = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
+  const today = Date.UTC(
+    now.getUTCFullYear(),
+    now.getUTCMonth(),
+    now.getUTCDate(),
+  );
   const daysLeft = Math.round((parsed.timestamp - today) / DAY_MS);
   if (daysLeft < 0) {
     return { iso: parsed.iso, daysLeft, urgency: -1, status: "closed" };
@@ -680,7 +779,8 @@ export function deriveDeadlineState(
     return { iso: parsed.iso, daysLeft, urgency: 1, status: "today" };
   }
 
-  const markedOngoing = normalizeMatchToken(competition.nextDeadline?.status ?? "") === "laufend";
+  const markedOngoing =
+    normalizeMatchToken(competition.nextDeadline?.status ?? "") === "laufend";
   if (markedOngoing) {
     return { iso: parsed.iso, daysLeft, urgency: 0.35, status: "ongoing" };
   }
@@ -704,8 +804,13 @@ export function deriveDeadlineState(
   return { iso: parsed.iso, daysLeft, urgency: 0.15, status: "open" };
 }
 
-function tierFor(fit: number, coverage: number, knownDimensions: number): MatchResult["tier"] {
-  if (fit >= TIER_THRESHOLDS.top && coverage >= 0.6 && knownDimensions >= 2) return "top";
+function tierFor(
+  fit: number,
+  coverage: number,
+  knownDimensions: number,
+): MatchResult["tier"] {
+  if (fit >= TIER_THRESHOLDS.top && coverage >= 0.6 && knownDimensions >= 2)
+    return "top";
   if (fit >= TIER_THRESHOLDS.strong && coverage >= 0.45) return "strong";
   if (fit >= TIER_THRESHOLDS.solid) return "solid";
   if (fit >= TIER_THRESHOLDS.possible) return "possible";
@@ -741,7 +846,9 @@ export function scoreCompetition(
     scoreEffort(competition, profile),
     scoreMode(competition, profile),
     scoreCost(competition, profile),
-  ].filter((dimension): dimension is ExplainedDimensionScore => dimension != null);
+  ].filter(
+    (dimension): dimension is ExplainedDimensionScore => dimension != null,
+  );
   const familyId = competition.variantOf ?? competition.id;
 
   if (dimensions.length === 0) {
@@ -774,11 +881,14 @@ export function scoreCompetition(
     0,
   );
   const fit = clamp(
-    dimensions.reduce((sum, dimension) => sum + dimension.contribution, 0) / totalWeight,
+    dimensions.reduce((sum, dimension) => sum + dimension.contribution, 0) /
+      totalWeight,
   );
   const coverage = clamp(knownWeight / totalWeight);
   const rankingScore = clamp(fit - (1 - coverage) * MISSING_EVIDENCE_PENALTY);
-  const knownDimensions = dimensions.filter((dimension) => dimension.known).length;
+  const knownDimensions = dimensions.filter(
+    (dimension) => dimension.known,
+  ).length;
 
   return {
     competition,
@@ -811,8 +921,12 @@ const TIER_RANK: Readonly<Record<MatchResult["tier"], number>> = {
 };
 
 function browseRank(result: DetailedMatchResult) {
-  const deadlinePart = result.deadlineStatus === "closed" ? -0.5 : Math.max(0, result.urgency) * 0.5;
-  const effort = result.competition.facets.aufwandStufe ?? result.competition.effort ?? 3;
+  const deadlinePart =
+    result.deadlineStatus === "closed"
+      ? -0.5
+      : Math.max(0, result.urgency) * 0.5;
+  const effort =
+    result.competition.facets.aufwandStufe ?? result.competition.effort ?? 3;
   const effortPart = ((4 - clamp(effort, 1, 3)) / 3) * 0.4;
   const trustPart = result.competition.verified ? 0.1 : 0;
   return deadlinePart + effortPart + trustPart;
@@ -855,7 +969,9 @@ export function rankCompetitions(
   now = new Date(),
 ) {
   return sortMatchResults(
-    competitions.map((competition) => scoreCompetition(competition, profile, now)),
+    competitions.map((competition) =>
+      scoreCompetition(competition, profile, now),
+    ),
   );
 }
 

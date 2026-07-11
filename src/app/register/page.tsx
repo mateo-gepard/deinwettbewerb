@@ -18,11 +18,10 @@ export default async function RegisterPage({
       <header className="register-intro">
         <div>
           <p className="eyebrow">Alle Wettbewerbe</p>
-          <h1>Das Wettbewerbs&shy;register.</h1>
+          <h1>Wettbewerbs&shy;register</h1>
         </div>
         <p className="lede">
-          Filtere 300 Wettbewerbe nach Thema, Aufwand und Arbeitsweise. Mit deinem Suchpass kannst du zusätzlich
-          prüfen, welche davon zu deinen Teilnahmebedingungen und Zielen passen.
+          Filtere nach Thema, Aufwand und Arbeitsweise oder öffne eine Wettbewerbsakte direkt in der Karte.
         </p>
       </header>
       <RegisterClient competitions={primaryCompetitions} categories={categories} initialCategory={thema} />

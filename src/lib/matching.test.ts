@@ -11,6 +11,8 @@ import {
 } from "./matching";
 import type { Competition, CompetitionFacets, MatchProfile } from "./types";
 
+const competitionData = generatedCompetitions as unknown as Competition[];
+
 type CompetitionOverrides = Omit<
   Partial<Competition>,
   "category" | "facets" | "nextDeadline" | "prize" | "trust"
@@ -51,7 +53,12 @@ function makeCompetition(overrides: CompetitionOverrides = {}): Competition {
     audienceLabel: "Schüler:innen",
     gradeLabel: "Klasse 5–13",
     deadlineLabel: "Termin offen",
-    nextDeadline: { iso: null, daysLeft: null, status: "unbekannt", label: "Termin offen" },
+    nextDeadline: {
+      iso: null,
+      daysLeft: null,
+      status: "unbekannt",
+      label: "Termin offen",
+    },
     prize: { label: "Urkunde", types: ["sachpreis"] },
     format: "Projektwettbewerb",
     url: "https://example.org",
@@ -103,8 +110,38 @@ function makeProfile(overrides: Partial<MatchProfile> = {}): MatchProfile {
 }
 
 describe("eligibility gates", () => {
+  it("keeps selection stages out of direct matching and names their route", () => {
+    const aimo = competitionData.find(
+      (competition) => competition.id === "imo-auswahl",
+    )!;
+    const result = evaluateEligibility(
+      aimo,
+      makeProfile({ role: "schueler", grade: 12, interests: ["mathematik"] }),
+    );
+
+    expect(result.eligible).toBe(false);
+    expect(result.gateReasons.join(" ")).toMatch(/Nur über Qualifikation/);
+    expect(result.gateReasons.join(" ")).toMatch(/Mathematik-Olympiade/);
+  });
+
+  it("does not confuse an open first round with its later national-team stage", () => {
+    const ibo = competitionData.find(
+      (competition) => competition.id === "ibo",
+    )!;
+    const result = evaluateEligibility(
+      ibo,
+      makeProfile({ role: "schueler", grade: 11, interests: ["biologie"] }),
+    );
+
+    expect(result.gateReasons.join(" ")).not.toMatch(
+      /Qualifikation|Nationalteam|Nominierung/,
+    );
+  });
+
   it("excludes only when a valid class range proves the mismatch", () => {
-    const competition = makeCompetition({ facets: { klasseVon: 9, klasseBis: 13 } });
+    const competition = makeCompetition({
+      facets: { klasseVon: 9, klasseBis: 13 },
+    });
     const result = evaluateEligibility(
       competition,
       makeProfile({ role: "schueler", grade: 5 }),
@@ -119,7 +156,9 @@ describe("eligibility gates", () => {
       facets: { klasseVon: 9, klasseBis: 8, alterVon: null, alterBis: null },
     });
 
-    expect(evaluateEligibility(juniorIngShape, makeProfile({ grade: 5 })).eligible).toBe(true);
+    expect(
+      evaluateEligibility(juniorIngShape, makeProfile({ grade: 5 })).eligible,
+    ).toBe(true);
   });
 
   it("allows an alternative age/class track when the two ranges conflict", () => {
@@ -127,7 +166,10 @@ describe("eligibility gates", () => {
       facets: { klasseVon: 1, klasseBis: null, alterVon: 15, alterBis: 21 },
     });
 
-    expect(evaluateEligibility(youthResearchShape, makeProfile({ age: 10 })).eligible).toBe(true);
+    expect(
+      evaluateEligibility(youthResearchShape, makeProfile({ age: 10 }))
+        .eligible,
+    ).toBe(true);
   });
 
   it("treats Bundesland as stronger evidence than a mis-derived nationwide scope", () => {
@@ -143,7 +185,9 @@ describe("eligibility gates", () => {
       makeProfile({ bundesland: "Bayern" }),
     );
     expect(result.eligible).toBe(false);
-    expect(result.gateReasons).toContain("Teilnahme nur in Nordrhein-Westfalen");
+    expect(result.gateReasons).toContain(
+      "Teilnahme nur in Nordrhein-Westfalen",
+    );
   });
 
   it("uses exact Azubi targeting and blocks confirmed non-free entries", () => {
@@ -162,17 +206,23 @@ describe("eligibility gates", () => {
 
   it("treats reach as a cumulative practical limit", () => {
     const european = makeCompetition({ region: "eu", regionLabel: "EU-weit" });
-    expect(evaluateEligibility(european, makeProfile({ region: "de" })).eligible).toBe(false);
-    expect(evaluateEligibility(european, makeProfile({ region: "eu" })).eligible).toBe(true);
     expect(
-      evaluateEligibility(european, makeProfile({ region: "international" })).eligible,
+      evaluateEligibility(european, makeProfile({ region: "de" })).eligible,
+    ).toBe(false);
+    expect(
+      evaluateEligibility(european, makeProfile({ region: "eu" })).eligible,
+    ).toBe(true);
+    expect(
+      evaluateEligibility(european, makeProfile({ region: "international" }))
+        .eligible,
     ).toBe(true);
   });
 
   it("keeps unknown cost eligible instead of treating missing data as a no", () => {
     const unknownCost = makeCompetition({ facets: { kosten: "unbekannt" } });
     expect(
-      evaluateEligibility(unknownCost, makeProfile({ cost: "kostenlos" })).eligible,
+      evaluateEligibility(unknownCost, makeProfile({ cost: "kostenlos" }))
+        .eligible,
     ).toBe(true);
   });
 });
@@ -186,7 +236,9 @@ describe("format and semantic scoring", () => {
       fitWeights: { task_challenge: 5, logic: 2 },
     });
 
-    expect(canonicalCompetitionFormats(exportedProject)).toContain("own_project");
+    expect(canonicalCompetitionFormats(exportedProject)).toContain(
+      "own_project",
+    );
     expect(canonicalCompetitionFormats(exportedProject)).not.toContain("tasks");
 
     const projectResult = scoreCompetition(
@@ -198,8 +250,14 @@ describe("format and semantic scoring", () => {
       makeProfile({ formats: ["tasks"] }),
     );
 
-    expect(projectResult.dimensions.find((dimension) => dimension.key === "format")?.score).toBe(1);
-    expect(taskResult.dimensions.find((dimension) => dimension.key === "format")?.score).toBe(0);
+    expect(
+      projectResult.dimensions.find((dimension) => dimension.key === "format")
+        ?.score,
+    ).toBe(1);
+    expect(
+      taskResult.dimensions.find((dimension) => dimension.key === "format")
+        ?.score,
+    ).toBe(0);
   });
 
   it("ignores the synthetic logic=2 fallback on project records", () => {
@@ -216,7 +274,9 @@ describe("format and semantic scoring", () => {
       makeProfile({ interests: ["logik"] }),
     );
 
-    expect(result.dimensions.find((dimension) => dimension.key === "theme")?.score).toBe(0);
+    expect(
+      result.dimensions.find((dimension) => dimension.key === "theme")?.score,
+    ).toBe(0);
     expect(result.reasons).toEqual([]);
   });
 
@@ -227,7 +287,14 @@ describe("format and semantic scoring", () => {
       cat: "technik",
       kind: "projekt",
       tags: ["hardware", "startup"],
-      fitTags: ["hardware", "engineering", "prototype", "startup", "business_model", "pitch"],
+      fitTags: [
+        "hardware",
+        "engineering",
+        "prototype",
+        "startup",
+        "business_model",
+        "pitch",
+      ],
       fitWeights: {
         hardware: 5,
         engineering: 5,
@@ -269,8 +336,15 @@ describe("format and semantic scoring", () => {
 
   it("keeps absolute fit independent of the comparison set", () => {
     const competition = makeCompetition();
-    const distractor = makeCompetition({ id: "distractor", cat: "kunst", facets: { themen: ["kunst"] } });
-    const profile = makeProfile({ interests: ["technik"], formats: ["own_project"] });
+    const distractor = makeCompetition({
+      id: "distractor",
+      cat: "kunst",
+      facets: { themen: ["kunst"] },
+    });
+    const profile = makeProfile({
+      interests: ["technik"],
+      formats: ["own_project"],
+    });
 
     const direct = scoreCompetition(competition, profile).fit;
     const inList = rankCompetitions([competition, distractor], profile).find(
@@ -310,7 +384,10 @@ describe("explanations and sparse profiles", () => {
   });
 
   it("returns browse mode and no invented percentage when nothing was answered", () => {
-    const result = scoreCompetition(makeCompetition(), makeProfile({ path: "discover" }));
+    const result = scoreCompetition(
+      makeCompetition(),
+      makeProfile({ path: "discover" }),
+    );
     expect(result.fit).toBeNull();
     expect(result.percent).toBeNull();
     expect(result.tier).toBe("browse");
@@ -322,7 +399,9 @@ describe("explanations and sparse profiles", () => {
       makeCompetition({ facets: { kosten: "unbekannt" } }),
       makeProfile({ interests: ["technik"], cost: "kostenlos" }),
     );
-    const cost = result.dimensions.find((dimension) => dimension.key === "cost");
+    const cost = result.dimensions.find(
+      (dimension) => dimension.key === "cost",
+    );
     expect(cost?.known).toBe(false);
     expect(cost?.score).toBe(0.5);
     expect(result.coverage).toBeLessThan(1);
@@ -354,7 +433,10 @@ describe("deadline isolation", () => {
       id: "closed",
       nextDeadline: { iso: "2026-07-01", daysLeft: 2, status: "bald" },
     });
-    const profile = makeProfile({ interests: ["technik"], formats: ["own_project"] });
+    const profile = makeProfile({
+      interests: ["technik"],
+      formats: ["own_project"],
+    });
     const openResult = scoreCompetition(open, profile, now);
     const closedResult = scoreCompetition(closed, profile, now);
 
@@ -377,8 +459,15 @@ describe("deadline isolation", () => {
       facets: { themen: ["technik"], formate: ["projekt"] },
       nextDeadline: { iso: "2026-08-01", status: "offen" },
     });
-    const profile = makeProfile({ interests: ["technik"], formats: ["own_project"] });
-    const ranked = rankCompetitions([closedPerfect, openCrossCategory], profile, now);
+    const profile = makeProfile({
+      interests: ["technik"],
+      formats: ["own_project"],
+    });
+    const ranked = rankCompetitions(
+      [closedPerfect, openCrossCategory],
+      profile,
+      now,
+    );
 
     expect(ranked.every((result) => result.tier === "top")).toBe(true);
     expect(scoreCompetition(closedPerfect, profile, now).fit).toBeGreaterThan(
@@ -390,7 +479,12 @@ describe("deadline isolation", () => {
 
 describe("variants and data regressions", () => {
   it("keeps the strongest variant but only one card per family", () => {
-    const parent = makeCompetition({ id: "family", name: "Familie", kind: "aufgabe", facets: { formate: ["aufgaben"] } });
+    const parent = makeCompetition({
+      id: "family",
+      name: "Familie",
+      kind: "aufgabe",
+      facets: { formate: ["aufgaben"] },
+    });
     const variant = makeCompetition({
       id: "family-project",
       name: "Familie Projekt",
@@ -410,7 +504,9 @@ describe("variants and data regressions", () => {
 
   it("holds the real class-five mathematics gate regression", () => {
     const data = generatedCompetitions as unknown as Competition[];
-    const olympiad = data.find((competition) => competition.id === "mathematik-olympiade");
+    const olympiad = data.find(
+      (competition) => competition.id === "mathematik-olympiade",
+    );
     const bundeswettbewerb = data.find(
       (competition) => competition.id === "bundeswettbewerb-mathematik",
     );
@@ -426,16 +522,18 @@ describe("variants and data regressions", () => {
       mode: "solo",
     });
 
-    expect(scoreCompetition(olympiad as Competition, profile).eligible).toBe(true);
+    expect(scoreCompetition(olympiad as Competition, profile).eligible).toBe(
+      true,
+    );
     const gated = scoreCompetition(bundeswettbewerb as Competition, profile);
     expect(gated.eligible).toBe(false);
     expect(gated.gateReasons.join(" ")).toMatch(/Klasse 9/);
   });
 
   it("recognizes a real project despite its exported task_challenge=5", () => {
-    const youthResearch = (generatedCompetitions as unknown as Competition[]).find(
-      (competition) => competition.id === "jugend-forscht",
-    );
+    const youthResearch = (
+      generatedCompetitions as unknown as Competition[]
+    ).find((competition) => competition.id === "jugend-forscht");
     expect(youthResearch).toBeDefined();
     expect(youthResearch?.fitWeights.task_challenge).toBe(5);
 
@@ -447,8 +545,12 @@ describe("variants and data regressions", () => {
       youthResearch as Competition,
       makeProfile({ formats: ["tasks"], interests: ["forschung"] }),
     );
-    expect(project.dimensions.find((dimension) => dimension.key === "format")?.score).toBe(1);
-    expect(tasks.dimensions.find((dimension) => dimension.key === "format")?.score).toBe(0);
+    expect(
+      project.dimensions.find((dimension) => dimension.key === "format")?.score,
+    ).toBe(1);
+    expect(
+      tasks.dimensions.find((dimension) => dimension.key === "format")?.score,
+    ).toBe(0);
   });
 });
 
@@ -461,7 +563,10 @@ describe("five-profile dataset calibration", () => {
     id: string,
   ) {
     const index = ranked.findIndex((result) => result.competition.id === id);
-    expect(index, `${id} should be represented after family collapsing`).toBeGreaterThanOrEqual(0);
+    expect(
+      index,
+      `${id} should be represented after family collapsing`,
+    ).toBeGreaterThanOrEqual(0);
     return { result: ranked[index], rank: index + 1 };
   }
 
@@ -476,9 +581,9 @@ describe("five-profile dataset calibration", () => {
     const ranked = rankCompetitionFamilies(data, profile, now);
     const eligible = ranked.filter((result) => result.eligible);
 
-    expect(eligible.slice(0, 10).map((result) => result.competition.id)).toContain(
-      "kaenguru-der-mathematik",
-    );
+    expect(
+      eligible.slice(0, 10).map((result) => result.competition.id),
+    ).toContain("kaenguru-der-mathematik");
     const biber = resultById(ranked, "informatik-biber");
     expect(biber.rank).toBeLessThan(25);
     expect(["top", "strong"]).toContain(biber.result.tier);
@@ -521,7 +626,10 @@ describe("five-profile dataset calibration", () => {
         .slice(0, 15)
         .some((result) => result.competition.cat === "mathematik"),
     ).toBe(false);
-    for (const mathId of ["kaenguru-der-mathematik", "bundeswettbewerb-mathematik"]) {
+    for (const mathId of [
+      "kaenguru-der-mathematik",
+      "bundeswettbewerb-mathematik",
+    ]) {
       const math = resultById(ranked, mathId).result;
       expect(math.fit ?? 1).toBeLessThan(0.2);
       expect(math.tier).toBe("weak");
@@ -532,7 +640,7 @@ describe("five-profile dataset calibration", () => {
     expect(climate.rank).toBeGreaterThan(canSat.rank);
   });
 
-  it("P3 surfaces research competitions for students before unrelated low-effort entries", () => {
+  it("P3 surfaces accessible research competitions and gates nomination-only stages", () => {
     const profile = makeProfile({
       path: "discover",
       role: "studis",
@@ -543,10 +651,15 @@ describe("five-profile dataset calibration", () => {
     const ranked = rankCompetitionFamilies(data, profile, now);
     const eligible = ranked.filter((result) => result.eligible);
 
-    expect(eligible.slice(0, 6).every((result) => result.competition.cat === "forschung")).toBe(true);
-    expect(eligible.slice(0, 10).every((result) => (result.fit ?? 0) >= 0.8)).toBe(true);
+    expect(
+      eligible
+        .slice(0, 4)
+        .every((result) => result.competition.cat === "forschung"),
+    ).toBe(true);
+    expect(
+      eligible.slice(0, 10).every((result) => (result.fit ?? 0) >= 0.8),
+    ).toBe(true);
     for (const expectedId of [
-      "eucys",
       "international-astronomy-astrophysics-competition",
       "international-chemistry-tournament",
       "international-physics-tournament",
@@ -555,6 +668,9 @@ describe("five-profile dataset calibration", () => {
       expect(expected.result.eligible).toBe(true);
       expect(expected.rank).toBeLessThan(10);
     }
+    const eucys = resultById(ranked, "eucys").result;
+    expect(eucys.eligible).toBe(false);
+    expect(eucys.gateReasons.join(" ")).toMatch(/Nominierung/);
     for (const schoolQuiz of ["kaenguru-der-mathematik", "informatik-biber"]) {
       expect(resultById(ranked, schoolQuiz).result.eligible).toBe(false);
     }
@@ -574,14 +690,25 @@ describe("five-profile dataset calibration", () => {
 
     expect(firstFiveIds).toContain("bundescup-spielend-russisch-lernen");
     expect(firstFiveIds).toContain("team-schule-sprachenfest");
-    expect(firstFive.slice(0, 4).every((result) => result.dimensions.find((dimension) => dimension.key === "theme")?.score === 1)).toBe(true);
+    expect(
+      firstFive
+        .slice(0, 4)
+        .every(
+          (result) =>
+            result.dimensions.find((dimension) => dimension.key === "theme")
+              ?.score === 1,
+        ),
+    ).toBe(true);
 
     const debate = resultById(ranked, "jugend-debattiert");
     expect(debate.result.eligible).toBe(true);
     expect(debate.rank).toBeLessThan(40);
     expect(debate.result.fit ?? 0).toBeGreaterThan(0.8);
 
-    for (const mintId of ["kaenguru-der-mathematik", "bundeswettbewerb-informatik"]) {
+    for (const mintId of [
+      "kaenguru-der-mathematik",
+      "bundeswettbewerb-informatik",
+    ]) {
       const mint = resultById(ranked, mintId).result;
       expect(mint.fit ?? 1).toBeLessThan(0.5);
       expect(["possible", "weak"]).toContain(mint.tier);
@@ -589,16 +716,25 @@ describe("five-profile dataset calibration", () => {
   });
 
   it("P5 stays score-free and gives current, lower-effort browse options priority", () => {
-    const ranked = rankCompetitionFamilies(data, makeProfile({ path: "discover" }), now);
+    const ranked = rankCompetitionFamilies(
+      data,
+      makeProfile({ path: "discover" }),
+      now,
+    );
     const firstTen = ranked.filter((result) => result.eligible).slice(0, 10);
 
     expect(firstTen.every((result) => result.tier === "browse")).toBe(true);
-    expect(firstTen.every((result) => result.fit == null && result.percent == null)).toBe(true);
-    expect(firstTen.every((result) => result.deadlineStatus !== "closed")).toBe(true);
+    expect(
+      firstTen.every((result) => result.fit == null && result.percent == null),
+    ).toBe(true);
+    expect(firstTen.every((result) => result.deadlineStatus !== "closed")).toBe(
+      true,
+    );
     expect(
       firstTen.filter(
         (result) =>
-          (result.competition.facets.aufwandStufe ?? result.competition.effort) === 1,
+          (result.competition.facets.aufwandStufe ??
+            result.competition.effort) === 1,
       ).length,
     ).toBeGreaterThanOrEqual(2);
   });

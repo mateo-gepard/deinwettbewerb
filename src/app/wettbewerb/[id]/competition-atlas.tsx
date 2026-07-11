@@ -1,8 +1,10 @@
 "use client";
 
+import Link from "next/link";
 import type { CSSProperties, KeyboardEvent } from "react";
 import { useId, useRef, useState } from "react";
 import { SaveButton } from "@/components/save-button";
+import { entryRouteFor } from "@/lib/access";
 import { formatNumber } from "@/lib/format";
 import type { Competition } from "@/lib/types";
 import styles from "./competition-detail.module.css";
@@ -77,9 +79,8 @@ function selectionRatioLabel(competition: Competition) {
   const ratio = first / last;
   if (ratio < 3) return null;
 
-  const rounded = ratio >= 100
-    ? Math.round(ratio / 10) * 10
-    : Math.round(ratio);
+  const rounded =
+    ratio >= 100 ? Math.round(ratio / 10) * 10 : Math.round(ratio);
 
   return `Rechnerisch erreicht etwa 1 von ${formatNumber(rounded)} Teilnehmenden die letzte Runde.`;
 }
@@ -87,7 +88,12 @@ function selectionRatioLabel(competition: Competition) {
 function ExternalArrow() {
   return (
     <svg aria-hidden="true" viewBox="0 0 20 20" fill="none">
-      <path d="M7 4h9v9M16 4 8 12" stroke="currentColor" strokeWidth="1.7" strokeLinecap="square" />
+      <path
+        d="M7 4h9v9M16 4 8 12"
+        stroke="currentColor"
+        strokeWidth="1.7"
+        strokeLinecap="square"
+      />
       <path d="M13 10v6H4V7h6" stroke="currentColor" strokeWidth="1.7" />
     </svg>
   );
@@ -97,7 +103,10 @@ function PersonSymbol({ double = false }: { double?: boolean }) {
   return (
     <svg aria-hidden="true" viewBox="0 0 36 28" fill="none">
       <circle cx={double ? 12 : 18} cy="7" r="4" stroke="currentColor" />
-      <path d={double ? "M5 24v-5a7 7 0 0 1 14 0v5" : "M10 25v-6a8 8 0 0 1 16 0v6"} stroke="currentColor" />
+      <path
+        d={double ? "M5 24v-5a7 7 0 0 1 14 0v5" : "M10 25v-6a8 8 0 0 1 16 0v6"}
+        stroke="currentColor"
+      />
       {double && (
         <>
           <circle cx="25" cy="8" r="3.5" stroke="currentColor" />
@@ -111,17 +120,30 @@ function PersonSymbol({ double = false }: { double?: boolean }) {
 function PrizeSymbol() {
   return (
     <svg aria-hidden="true" viewBox="0 0 84 84" fill="none">
-      <path d="M28 14h28v15c0 10-6 18-14 18s-14-8-14-18z" stroke="currentColor" />
-      <path d="M28 20H17v7c0 8 5 13 14 13M56 20h11v7c0 8-5 13-14 13M42 47v12M31 69h22M35 59h14v10" stroke="currentColor" />
+      <path
+        d="M28 14h28v15c0 10-6 18-14 18s-14-8-14-18z"
+        stroke="currentColor"
+      />
+      <path
+        d="M28 20H17v7c0 8 5 13 14 13M56 20h11v7c0 8-5 13-14 13M42 47v12M31 69h22M35 59h14v10"
+        stroke="currentColor"
+      />
     </svg>
   );
 }
 
 function EffortMeter({ level, label }: { level: number; label: string }) {
   return (
-    <span className={styles.effortMeter} role="img" aria-label={`Aufwand: ${label}`}>
+    <span
+      className={styles.effortMeter}
+      role="img"
+      aria-label={`Aufwand: ${label}`}
+    >
       {[1, 2, 3].map((step) => (
-        <i key={step} className={step <= level ? styles.effortFilled : undefined} />
+        <i
+          key={step}
+          className={step <= level ? styles.effortFilled : undefined}
+        />
       ))}
     </span>
   );
@@ -132,7 +154,11 @@ function FlowJourney({ competition }: { competition: Competition }) {
 
   if (!phases.length) {
     return (
-      <div className={styles.emptyFlow} role="img" aria-label="Wettbewerbsphasen noch nicht ausgewiesen">
+      <div
+        className={styles.emptyFlow}
+        role="img"
+        aria-label="Wettbewerbsphasen noch nicht ausgewiesen"
+      >
         <span>?</span>
         <strong>Ablauf nicht veröffentlicht</strong>
       </div>
@@ -152,12 +178,18 @@ function FlowJourney({ competition }: { competition: Competition }) {
     >
       {phases.map((phase, index) => {
         const count = formatNumber(phase.count);
-        const previousCount = index > 0 ? formatNumber(phases[index - 1]?.count) : null;
+        const previousCount =
+          index > 0 ? formatNumber(phases[index - 1]?.count) : null;
         const isFirst = index === 0;
         const isLast = index === phases.length - 1;
-        const barWidth = phase.count != null && phase.count > 0 && maxCount
-          ? clamp((Math.log(phase.count + 1) / Math.log(maxCount + 1)) * 100, 6, 100)
-          : null;
+        const barWidth =
+          phase.count != null && phase.count > 0 && maxCount
+            ? clamp(
+                (Math.log(phase.count + 1) / Math.log(maxCount + 1)) * 100,
+                6,
+                100,
+              )
+            : null;
 
         return (
           <li key={`${phase.name}-${index}`} className={styles.journeyStop}>
@@ -166,19 +198,19 @@ function FlowJourney({ competition }: { competition: Competition }) {
             </div>
             <div className={styles.journeyCard}>
               {(isFirst || isLast) && phases.length > 1 && (
-                <span className={styles.journeyMilestone}>{isFirst ? "Einstieg" : "Finale"}</span>
+                <span className={styles.journeyMilestone}>
+                  {isFirst ? "Einstieg" : "Finale"}
+                </span>
               )}
               <strong>{phase.name}</strong>
-              <p className={styles.journeyCount}>
-                {count ? (
-                  <>
-                    <b>{count}</b> Teilnehmende
-                    {previousCount && count !== previousCount ? <small> · von {previousCount} zuvor</small> : null}
-                  </>
-                ) : (
-                  <small>Anzahl nicht veröffentlicht</small>
-                )}
-              </p>
+              {count ? (
+                <p className={styles.journeyCount}>
+                  <b>{count}</b> Teilnehmende
+                  {previousCount && count !== previousCount ? (
+                    <small> · von {previousCount} zuvor</small>
+                  ) : null}
+                </p>
+              ) : null}
               {barWidth != null && (
                 <span
                   className={styles.journeyBar}
@@ -206,7 +238,9 @@ export function CompetitionAtlas({
   const baseId = useId();
 
   const rawStages = new Set(competition.facets.reifegrad ?? []);
-  const acceptedStages = PROJECT_STAGES.filter((stage) => rawStages.has(stage.key));
+  const acceptedStages = PROJECT_STAGES.filter((stage) =>
+    rawStages.has(stage.key),
+  );
   const stageLabels = acceptedStages.length
     ? acceptedStages.map((stage) => stage.label).join(", ")
     : "Kein eigenes Projekt nötig";
@@ -219,68 +253,107 @@ export function CompetitionAtlas({
   const participantFinal = formatNumber(competition.participantsFinal);
   const ratioLabel = selectionRatioLabel(competition);
   const phaseCount = competition.funnel.length;
-  const proposedClassFrom = competition.facets.klasseVon ?? (competition.facets.klasseBis != null ? 1 : null);
-  const proposedClassTo = competition.facets.klasseBis ?? (competition.facets.klasseVon != null ? 13 : null);
-  const validClassRange = proposedClassFrom != null && proposedClassTo != null
-    && proposedClassFrom >= 1 && proposedClassTo <= 13 && proposedClassFrom <= proposedClassTo;
+  const proposedClassFrom =
+    competition.facets.klasseVon ??
+    (competition.facets.klasseBis != null ? 1 : null);
+  const proposedClassTo =
+    competition.facets.klasseBis ??
+    (competition.facets.klasseVon != null ? 13 : null);
+  const validClassRange =
+    proposedClassFrom != null &&
+    proposedClassTo != null &&
+    proposedClassFrom >= 1 &&
+    proposedClassTo <= 13 &&
+    proposedClassFrom <= proposedClassTo;
   const classFrom = validClassRange ? proposedClassFrom : null;
   const classTo = validClassRange ? proposedClassTo : null;
   const classRangeLabel = validClassRange
-    ? competition.facets.klasseVon == null ? `bis ${competition.facets.klasseBis}`
-      : competition.facets.klasseBis == null ? `ab ${competition.facets.klasseVon}`
+    ? competition.facets.klasseVon == null
+      ? `bis ${competition.facets.klasseBis}`
+      : competition.facets.klasseBis == null
+        ? `ab ${competition.facets.klasseVon}`
         : `${classFrom}–${classTo}`
     : "laut Ausschreibung";
-  const proposedAgeFrom = competition.facets.alterVon ?? (competition.facets.alterBis != null ? 6 : null);
-  const proposedAgeTo = competition.facets.alterBis ?? (competition.facets.alterVon != null ? 30 : null);
-  const validAgeRange = proposedAgeFrom != null && proposedAgeTo != null && proposedAgeFrom <= proposedAgeTo;
+  const proposedAgeFrom =
+    competition.facets.alterVon ??
+    (competition.facets.alterBis != null ? 6 : null);
+  const proposedAgeTo =
+    competition.facets.alterBis ??
+    (competition.facets.alterVon != null ? 30 : null);
+  const validAgeRange =
+    proposedAgeFrom != null &&
+    proposedAgeTo != null &&
+    proposedAgeFrom <= proposedAgeTo;
   const ageFrom = validAgeRange ? proposedAgeFrom : null;
   const ageTo = validAgeRange ? proposedAgeTo : null;
   const ageRangeLabel = validAgeRange
-    ? competition.facets.alterVon == null ? `bis ${competition.facets.alterBis} Jahre`
-      : competition.facets.alterBis == null ? `ab ${competition.facets.alterVon} Jahre`
+    ? competition.facets.alterVon == null
+      ? `bis ${competition.facets.alterBis} Jahre`
+      : competition.facets.alterBis == null
+        ? `ab ${competition.facets.alterVon} Jahre`
         : `${ageFrom}–${ageTo} Jahre`
     : "keine numerische Angabe";
-  const ageStyle = ageFrom != null && ageTo != null
-    ? {
-        "--age-start": `${((clamp(ageFrom, 6, 30) - 6) / 24) * 100}%`,
-        "--age-width": `${((clamp(ageTo, 6, 30) - clamp(ageFrom, 6, 30)) / 24) * 100}%`,
-      } as CSSProperties
-    : undefined;
-  const modeKey = competition.modus.includes("solo") && competition.modus.includes("team")
-    ? "flex"
-    : competition.modus.includes("team") ? "team" : "solo";
+  const ageStyle =
+    ageFrom != null && ageTo != null
+      ? ({
+          "--age-start": `${((clamp(ageFrom, 6, 30) - 6) / 24) * 100}%`,
+          "--age-width": `${((clamp(ageTo, 6, 30) - clamp(ageFrom, 6, 30)) / 24) * 100}%`,
+        } as CSSProperties)
+      : undefined;
+  const modeKey =
+    competition.modus.includes("solo") && competition.modus.includes("team")
+      ? "flex"
+      : competition.modus.includes("team")
+        ? "team"
+        : "solo";
   const reachOrder = ["regional", "bundesweit", "eu", "international"];
   const hasStateScope = Boolean(competition.facets.bundesland);
-  const fallbackReach = competition.region === "eu" || competition.region === "international"
-    ? competition.region
-    : "bundesweit";
+  const fallbackReach =
+    competition.region === "eu" || competition.region === "international"
+      ? competition.region
+      : "bundesweit";
   const reachIndex = hasStateScope
     ? 0
-    : Math.max(0, reachOrder.indexOf(competition.facets.regionScope ?? fallbackReach));
+    : Math.max(
+        0,
+        reachOrder.indexOf(competition.facets.regionScope ?? fallbackReach),
+      );
   const reachLabel = competition.facets.bundesland || competition.regionLabel;
   const reachStyle = {
     "--reach-progress": `${(reachIndex / (reachOrder.length - 1)) * 100}%`,
   } as CSSProperties;
   const costLabel = competition.facets.kosten
-    ? COST_LABELS[competition.facets.kosten] ?? competition.facets.kosten
+    ? (COST_LABELS[competition.facets.kosten] ?? competition.facets.kosten)
     : "Kosten nicht ausgewiesen";
   const presenceLabel = competition.facets.praesenz?.length
-    ? competition.facets.praesenz.map((value) => PRESENCE_LABELS[value] ?? value).join(" · ")
+    ? competition.facets.praesenz
+        .map((value) => PRESENCE_LABELS[value] ?? value)
+        .join(" · ")
     : "Durchführung nicht ausgewiesen";
   const deadlineDate = competition.nextDeadline?.iso
     ? new Date(`${competition.nextDeadline.iso}T12:00:00Z`)
     : null;
   const deadlineDay = deadlineDate
-    ? new Intl.DateTimeFormat("de-DE", { day: "2-digit", timeZone: "UTC" }).format(deadlineDate)
+    ? new Intl.DateTimeFormat("de-DE", {
+        day: "2-digit",
+        timeZone: "UTC",
+      }).format(deadlineDate)
     : "–";
   const deadlineMonth = deadlineDate
-    ? new Intl.DateTimeFormat("de-DE", { month: "long", timeZone: "UTC" }).format(deadlineDate)
+    ? new Intl.DateTimeFormat("de-DE", {
+        month: "long",
+        timeZone: "UTC",
+      }).format(deadlineDate)
     : "Termin offen";
   const deadlineYear = deadlineDate
-    ? new Intl.DateTimeFormat("de-DE", { year: "numeric", timeZone: "UTC" }).format(deadlineDate)
+    ? new Intl.DateTimeFormat("de-DE", {
+        year: "numeric",
+        timeZone: "UTC",
+      }).format(deadlineDate)
     : "";
   const daysLeft = competition.nextDeadline?.daysLeft;
   const deadlineSoon = daysLeft != null && daysLeft >= 0 && daysLeft <= 21;
+  const entryRoute = entryRouteFor(competition);
   const atlasStyle = {
     "--category-color": competition.category.color,
     "--category-tint": competition.category.tint,
@@ -294,7 +367,10 @@ export function CompetitionAtlas({
     tabRefs.current[nextIndex]?.focus();
   };
 
-  const handleTabKeyDown = (event: KeyboardEvent<HTMLButtonElement>, index: number) => {
+  const handleTabKeyDown = (
+    event: KeyboardEvent<HTMLButtonElement>,
+    index: number,
+  ) => {
     if (event.key === "ArrowRight") {
       event.preventDefault();
       focusTab(index + 1);
@@ -327,15 +403,23 @@ export function CompetitionAtlas({
           </p>
           <h1>{competition.name}</h1>
           <div className={styles.blurbLine}>
-            <p className={blurbExpanded ? styles.blurbExpanded : undefined}>{competition.blurb}</p>
+            <p className={blurbExpanded ? styles.blurbExpanded : undefined}>
+              {competition.blurb}
+            </p>
             {competition.blurb.length > 180 && (
-              <button type="button" aria-expanded={blurbExpanded} onClick={() => setBlurbExpanded((value) => !value)}>
+              <button
+                type="button"
+                aria-expanded={blurbExpanded}
+                onClick={() => setBlurbExpanded((value) => !value)}
+              >
                 {blurbExpanded ? "Weniger anzeigen" : "Mehr anzeigen"}
               </button>
             )}
           </div>
           <ul className={styles.tagLine} aria-label="Themen und Merkmale">
-            {competition.tags.map((tag) => <li key={tag}>{tag}</li>)}
+            {competition.tags.map((tag) => (
+              <li key={tag}>{tag}</li>
+            ))}
           </ul>
         </div>
 
@@ -346,7 +430,12 @@ export function CompetitionAtlas({
             className={styles.saveAction}
           />
           {sourceUrl ? (
-            <a className={styles.sourceAction} href={sourceUrl} target="_blank" rel="noreferrer">
+            <a
+              className={styles.sourceAction}
+              href={sourceUrl}
+              target="_blank"
+              rel="noreferrer"
+            >
               Offizielle Seite
               <ExternalArrow />
             </a>
@@ -355,14 +444,20 @@ export function CompetitionAtlas({
         </div>
       </header>
 
-      <div className={styles.tabs} role="tablist" aria-label="Ansichten der Wettbewerbsakte">
+      <div
+        className={styles.tabs}
+        role="tablist"
+        aria-label="Ansichten der Wettbewerbsakte"
+      >
         {TABS.map((tab, index) => {
           const selected = activeTab === tab.key;
 
           return (
             <button
               key={tab.key}
-              ref={(node) => { tabRefs.current[index] = node; }}
+              ref={(node) => {
+                tabRefs.current[index] = node;
+              }}
               id={`${baseId}-${tab.key}-tab`}
               type="button"
               role="tab"
@@ -382,7 +477,12 @@ export function CompetitionAtlas({
 
       <div className={styles.viewport}>
         {activeTab === "flow" && (
-          <section {...panelProps("flow")} className={`${styles.view} ${styles.flowView}`} role="tabpanel" tabIndex={0}>
+          <section
+            {...panelProps("flow")}
+            className={`${styles.view} ${styles.flowView}`}
+            role="tabpanel"
+            tabIndex={0}
+          >
             <div className={styles.viewHeading}>
               <div>
                 <span>Ablauf und Auswahl</span>
@@ -393,14 +493,26 @@ export function CompetitionAtlas({
                 </h2>
               </div>
               <dl className={styles.funnelTotals}>
-                {participantTotal && <div><dt>Start</dt><dd>{participantTotal}</dd></div>}
-                {participantFinal && <div><dt>Finale</dt><dd>{participantFinal}</dd></div>}
+                {participantTotal && (
+                  <div>
+                    <dt>Start</dt>
+                    <dd>{participantTotal}</dd>
+                  </div>
+                )}
+                {participantFinal && (
+                  <div>
+                    <dt>Finale</dt>
+                    <dd>{participantFinal}</dd>
+                  </div>
+                )}
               </dl>
             </div>
 
             <div className={styles.journeyViewport}>
               <FlowJourney competition={competition} />
-              {ratioLabel && <p className={styles.journeyRatio}>{ratioLabel}</p>}
+              {ratioLabel && (
+                <p className={styles.journeyRatio}>{ratioLabel}</p>
+              )}
             </div>
 
             <dl className={styles.flowFacts}>
@@ -411,13 +523,18 @@ export function CompetitionAtlas({
               <div>
                 <dt>Aufwand</dt>
                 <dd>
-                  <EffortMeter level={effortLevel} label={competition.effortLabel} />
+                  <EffortMeter
+                    level={effortLevel}
+                    label={competition.effortLabel}
+                  />
                   {competition.effortLabel}
                 </dd>
               </div>
               <div>
                 <dt>Arbeitsweise</dt>
-                <dd>{competition.modusLabel} · {teamSizeLabel(competition)}</dd>
+                <dd>
+                  {competition.modusLabel} · {teamSizeLabel(competition)}
+                </dd>
               </div>
               <div>
                 <dt>Projekteinstieg</dt>
@@ -428,7 +545,12 @@ export function CompetitionAtlas({
         )}
 
         {activeTab === "eligibility" && (
-          <section {...panelProps("eligibility")} className={`${styles.view} ${styles.eligibilityView}`} role="tabpanel" tabIndex={0}>
+          <section
+            {...panelProps("eligibility")}
+            className={`${styles.view} ${styles.eligibilityView}`}
+            role="tabpanel"
+            tabIndex={0}
+          >
             <div className={styles.viewHeading}>
               <div>
                 <span>Teilnahmebedingungen</span>
@@ -438,25 +560,97 @@ export function CompetitionAtlas({
             </div>
 
             <div className={styles.eligibilityCanvas}>
+              {entryRoute.mode !== "direct" ? (
+                <aside
+                  className={styles.accessRoute}
+                  aria-label="Zugangsweg zu diesem Wettbewerb"
+                >
+                  <div>
+                    <span>Zugangsweg</span>
+                    <strong>{entryRoute.label}</strong>
+                    <p>{entryRoute.note}</p>
+                  </div>
+                  {entryRoute.via.length > 0 ? (
+                    <ul>
+                      {entryRoute.via.map((step) => (
+                        <li
+                          key={`${step.competitionId ?? "route"}-${step.label}`}
+                        >
+                          {step.competitionId ? (
+                            <Link href={`/wettbewerb/${step.competitionId}`}>
+                              {step.label} <span aria-hidden="true">→</span>
+                            </Link>
+                          ) : (
+                            step.label
+                          )}
+                        </li>
+                      ))}
+                    </ul>
+                  ) : null}
+                </aside>
+              ) : null}
+
               <div className={styles.classSection}>
-                <div className={styles.bandLabel}><span>Klassen</span><strong>{classRangeLabel}</strong></div>
-                <ol className={styles.classBand} aria-label={`Zugelassene Klassen: ${competition.gradeLabel}`}>
-                  {Array.from({ length: 13 }, (_, index) => index + 1).map((grade) => {
-                    const active = classFrom != null && classTo != null && grade >= classFrom && grade <= classTo;
-                    return <li className={active ? styles.bandActive : undefined} key={grade}><span>{grade}</span></li>;
-                  })}
+                <div className={styles.bandLabel}>
+                  <span>Klassen</span>
+                  <strong>{classRangeLabel}</strong>
+                </div>
+                <ol
+                  className={styles.classBand}
+                  aria-label={`Zugelassene Klassen: ${competition.gradeLabel}`}
+                >
+                  {Array.from({ length: 13 }, (_, index) => index + 1).map(
+                    (grade) => {
+                      const active =
+                        classFrom != null &&
+                        classTo != null &&
+                        grade >= classFrom &&
+                        grade <= classTo;
+                      return (
+                        <li
+                          className={active ? styles.bandActive : undefined}
+                          key={grade}
+                        >
+                          <span>{grade}</span>
+                        </li>
+                      );
+                    },
+                  )}
                 </ol>
               </div>
 
               <div className={styles.ageSection}>
-                <div className={styles.bandLabel}><span>Alter</span><strong>{ageRangeLabel}</strong></div>
-                <div className={styles.ageTrack} style={ageStyle} role="img" aria-label={ageFrom != null && ageTo != null ? `Alter von ${ageFrom} bis ${ageTo} Jahren` : "Altersgrenze nicht numerisch ausgewiesen"}>
+                <div className={styles.bandLabel}>
+                  <span>Alter</span>
+                  <strong>{ageRangeLabel}</strong>
+                </div>
+                <div
+                  className={styles.ageTrack}
+                  style={ageStyle}
+                  role="img"
+                  aria-label={
+                    ageFrom != null && ageTo != null
+                      ? `Alter von ${ageFrom} bis ${ageTo} Jahren`
+                      : "Altersgrenze nicht numerisch ausgewiesen"
+                  }
+                >
                   {ageStyle ? (
                     <>
                       <span className={styles.ageRange} />
-                      {[6, 12, 18, 24, 30].map((age) => <i key={age} style={{ left: `${((age - 6) / 24) * 100}%` }}><b>{age}</b></i>)}
+                      {[6, 12, 18, 24, 30].map((age) => (
+                        <i
+                          key={age}
+                          style={{ left: `${((age - 6) / 24) * 100}%` }}
+                        >
+                          <b>{age}</b>
+                        </i>
+                      ))}
                     </>
-                  ) : <span className={styles.ageUnknown}>Keine numerische Grenze veröffentlicht</span>}
+                  ) : (
+                    <span className={styles.ageUnknown}>
+                      Keine numerische Grenze veröffentlicht
+                    </span>
+                  )}
                 </div>
               </div>
 
@@ -469,7 +663,12 @@ export function CompetitionAtlas({
                       { key: "flex", label: "Beides", double: true },
                       { key: "team", label: "Team", double: true },
                     ].map((mode) => (
-                      <span className={modeKey === mode.key ? styles.scaleActive : undefined} key={mode.key}>
+                      <span
+                        className={
+                          modeKey === mode.key ? styles.scaleActive : undefined
+                        }
+                        key={mode.key}
+                      >
                         <PersonSymbol double={mode.double} />
                         <b>{mode.label}</b>
                       </span>
@@ -482,7 +681,12 @@ export function CompetitionAtlas({
                   <div>
                     <i className={styles.reachProgress} />
                     {["Region", "DE", "EU", "Welt"].map((label, index) => (
-                      <span className={reachIndex === index ? styles.scaleActive : undefined} key={label}>
+                      <span
+                        className={
+                          reachIndex === index ? styles.scaleActive : undefined
+                        }
+                        key={label}
+                      >
                         <i />
                         <b>{label}</b>
                       </span>
@@ -491,17 +695,32 @@ export function CompetitionAtlas({
                 </div>
               </div>
 
-              <ul className={styles.eligibilityChips} aria-label="Kosten und Durchführung">
-                <li>{costLabel}{competition.facets.kostenDetail ? ` · ${competition.facets.kostenDetail}` : ""}</li>
+              <ul
+                className={styles.eligibilityChips}
+                aria-label="Kosten und Durchführung"
+              >
+                <li>
+                  {costLabel}
+                  {competition.facets.kostenDetail
+                    ? ` · ${competition.facets.kostenDetail}`
+                    : ""}
+                </li>
                 <li>{presenceLabel}</li>
-                {competition.facets.maedchenOnly && <li>Nur für Mädchen & junge Frauen</li>}
+                {competition.facets.maedchenOnly && (
+                  <li>Nur für Mädchen & junge Frauen</li>
+                )}
               </ul>
             </div>
           </section>
         )}
 
         {activeTab === "reward" && (
-          <section {...panelProps("reward")} className={`${styles.view} ${styles.rewardView}`} role="tabpanel" tabIndex={0}>
+          <section
+            {...panelProps("reward")}
+            className={`${styles.view} ${styles.rewardView}`}
+            role="tabpanel"
+            tabIndex={0}
+          >
             <div className={styles.viewHeading}>
               <div>
                 <span>Termin und Auszeichnungen</span>
@@ -511,11 +730,19 @@ export function CompetitionAtlas({
 
             <div className={styles.rewardComposition}>
               <div className={styles.calendarVisual}>
-                <div className={styles.calendarBinding} aria-hidden="true"><i /><i /><i /></div>
+                <div className={styles.calendarBinding} aria-hidden="true">
+                  <i />
+                  <i />
+                  <i />
+                </div>
                 <span>Nächster erfasster Termin</span>
                 <div className={styles.calendarDate}>
                   <strong>{deadlineDay}</strong>
-                  <p>{deadlineMonth}<br /><b>{deadlineYear}</b></p>
+                  <p>
+                    {deadlineMonth}
+                    <br />
+                    <b>{deadlineYear}</b>
+                  </p>
                 </div>
                 <time
                   className={deadlineSoon ? styles.deadlineSoon : undefined}
@@ -527,20 +754,50 @@ export function CompetitionAtlas({
               </div>
 
               <div className={styles.prizeVisual}>
-                <div className={styles.prizeDisc}><PrizeSymbol /></div>
+                <div className={styles.prizeDisc}>
+                  <PrizeSymbol />
+                </div>
                 <span>Auszeichnungen</span>
                 <blockquote>{competition.prize.label}</blockquote>
                 <ul>
-                  {competition.prize.types.map((type) => <li key={type}>{PRIZE_LABELS[type] ?? type}</li>)}
+                  {competition.prize.types.map((type) => (
+                    <li key={type}>{PRIZE_LABELS[type] ?? type}</li>
+                  ))}
                 </ul>
               </div>
             </div>
 
             <div className={styles.trustRibbon}>
-              <span><i className={competition.verified ? styles.statusGood : styles.statusCaution} />{competition.verified ? "Basisdaten geprüft" : "Basisdaten mit Vorbehalt"}</span>
-              <span><i className={competition.trust.hatDeadlineDatum ? styles.statusGood : styles.statusCaution} />{competition.trust.hatDeadlineDatum ? "Datum hinterlegt" : "Datum noch offen"}</span>
+              <span>
+                <i
+                  className={
+                    competition.verified
+                      ? styles.statusGood
+                      : styles.statusCaution
+                  }
+                />
+                {competition.verified
+                  ? "Basisdaten geprüft"
+                  : "Basisdaten mit Vorbehalt"}
+              </span>
+              <span>
+                <i
+                  className={
+                    competition.trust.hatDeadlineDatum
+                      ? styles.statusGood
+                      : styles.statusCaution
+                  }
+                />
+                {competition.trust.hatDeadlineDatum
+                  ? "Datum hinterlegt"
+                  : "Datum noch offen"}
+              </span>
               <span>Datenstand {reviewDate}</span>
-              {sourceUrl ? <a href={sourceUrl} target="_blank" rel="noreferrer">Quelle öffnen <ExternalArrow /></a> : null}
+              {sourceUrl ? (
+                <a href={sourceUrl} target="_blank" rel="noreferrer">
+                  Quelle öffnen <ExternalArrow />
+                </a>
+              ) : null}
             </div>
           </section>
         )}

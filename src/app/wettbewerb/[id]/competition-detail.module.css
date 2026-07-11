@@ -8,7 +8,8 @@
   grid-template-rows: auto minmax(0, 1fr);
   overflow: hidden;
   margin: 0 auto;
-  padding: clamp(12px, 1.8vw, 24px) clamp(14px, 2.4vw, 34px) clamp(14px, 2vw, 26px);
+  padding: clamp(12px, 1.8vw, 24px) clamp(14px, 2.4vw, 34px)
+    clamp(14px, 2vw, 26px);
 }
 
 .breadcrumb {
@@ -220,7 +221,9 @@
   background: transparent;
   font-size: 0.8rem;
   font-weight: 680;
-  transition: color 140ms ease, background-color 140ms ease;
+  transition:
+    color 140ms ease,
+    background-color 140ms ease;
 }
 
 .tabs button span {
@@ -268,8 +271,14 @@
 }
 
 @keyframes atlas-view-in {
-  from { opacity: 0; transform: translateY(7px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(7px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .viewHeading {
@@ -583,8 +592,79 @@
   grid-template-columns: 1fr 1fr;
   gap: 18px 24px;
   align-content: center;
+  overflow-y: auto;
   border-block: 1px solid var(--rule);
   padding: clamp(14px, 2vh, 24px) 0 12px;
+  scrollbar-width: thin;
+}
+
+.accessRoute {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: minmax(220px, 0.85fr) minmax(280px, 1.15fr);
+  align-items: center;
+  gap: 14px 24px;
+  border: 1px solid color-mix(in srgb, var(--category-color) 38%, var(--rule));
+  border-radius: 14px;
+  padding: 11px 14px;
+  background: color-mix(in srgb, var(--category-tint) 45%, var(--sheet));
+}
+
+.accessRoute > div {
+  min-width: 0;
+}
+
+.accessRoute > div > span {
+  display: block;
+  margin-bottom: 2px;
+  color: var(--muted);
+  font-size: 0.56rem;
+  font-weight: 750;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.accessRoute strong {
+  color: var(--category-color);
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+}
+
+.accessRoute p {
+  margin: 3px 0 0;
+  color: var(--muted);
+  font-size: 0.68rem;
+  line-height: 1.35;
+}
+
+.accessRoute ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 5px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.accessRoute li,
+.accessRoute a {
+  color: var(--ink);
+  font-size: 0.64rem;
+  font-weight: 680;
+}
+
+.accessRoute li {
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 5px 9px;
+  background: var(--sheet);
+}
+
+.accessRoute a:hover {
+  color: var(--cobalt-dark);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .classSection,
@@ -1012,8 +1092,12 @@
   border-radius: 50%;
 }
 
-.statusGood { background: var(--success); }
-.statusCaution { background: var(--coral); }
+.statusGood {
+  background: var(--success);
+}
+.statusCaution {
+  background: var(--coral);
+}
 
 @media (max-width: 1100px) {
   .atlasHeader {
@@ -1170,8 +1254,17 @@
   .classSection,
   .ageSection,
   .participationScales,
-  .eligibilityChips {
+  .eligibilityChips,
+  .accessRoute {
     grid-column: 1;
+  }
+
+  .accessRoute {
+    grid-template-columns: 1fr;
+  }
+
+  .accessRoute ul {
+    justify-content: flex-start;
   }
 
   .classBand {
